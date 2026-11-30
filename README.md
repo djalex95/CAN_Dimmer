@@ -57,6 +57,34 @@ Der gemeinsame ACT45B/SRF0504-Footprint hat Kupferpads fuer beide Gehaeuse, aber
 - **Layout:** Pad 15 und Thermal-Vias von Q1/Q2 auf die neuen Netze gesetzt. Die Versorgung läuft wieder über B.Cu-Flächen, jetzt kreuzungsfrei: „Power V_IN_B“ von den Vias an Q7 als ca. 5 mm breiter Streifen (x 141,5–146,6) hoch zu Q1, „Power V_IN_A“ von Q8 nach oben zu Q2. Drei GND-Stitching-Vias bei x 142 entfernt. Keine offenen V_IN-Verbindungen, keine Inseln.
 - **Offen (vorbestehend):** Die DEN_B-Bahn auf In2.Cu (y 103,65) läuft durch die V_IN_B-Vias an Q7 (Kurzschluss im DRC) und ist zu Via (149,3/106,35) nicht fertig; DSEL_B-Bahn zu nah an R39. Beides muss beim Fertigrouten der Q2-Steuerleitungen gelöst werden.
 
+## Rev – Routing SWD/Bluetooth, Polygone 45°, Fehlerbehebungen (01.12.2026)
+
+- **Polygone:** „Power V_IN_A“ und „Power V_IN_B“ (B.Cu) haben nur noch 45°-Fasen statt 90°-Ecken; ein schiefes Segment in der J6-Fläche begradigt.
+- **Schaltplan:** Die drei leeren Labels (`<NO NET>`) entfernt. Netze jetzt `EE_WC` (U1 Pin 7, U3 Pin 39) und `GPIO_BTN3` (U3 Pin 22, R26, R30, C13, D4). Layout entsprechend umbenannt. ERC: nur noch vorbestehende Meldungen.
+- **Designregeln:** Rule Area „IC1_Fanout“ (153,6/55,8 bis 164,0/69,6). Darin gelten für Bahnen und Vias 0,1 mm Bahnbreite und 0,1 mm Abstand (nicht gegenüber Flächen, damit keine Lötstoppbrücken entstehen). Ausserhalb gilt weiter 0,15/0,15. Grund: Die inneren Pads des WIRL-BTLE (1,2-mm-Raster) lassen sich nur mit 0,1-mm-Bahnen zwischen den Pads entflechten. Kein VIPPO/Via-in-Pad nötig; die Fertigung muss 0,1/0,1 mm können.
+- **Routing (F.Cu/In2/B.Cu):**
+  - J2 (SWD zum BLE-Modul IC1): SWDIO, SWCLK, RST und +3V3 (B.Cu zum C9-Via).
+  - Alle benötigten IC1-Pads zum STM32 U3: RX, TX/UART, PA9, RTS, CTS, MODE_0, MODE_1, RST und LED0/LED1 (über In2 weiter zu D15/D16).
+  - J1 (SWD des STM32): SWDIO, SWCLK, NRST, +3V3.
+  - Die U3-Pins 49–51 (links) werden über versetzte Vias angefahren.
+- **C21** (Abblockung U3 Pin 48) gedreht/verschoben auf (157,43/68,40); Topologie +3V3-Via → C21-Pad 2 → Pin 48, GND über eigenes Via. Referenz vom eigenen Umriss weg.
+- **IS_A:** Das vorbestehende Via (147,3/71,0) lag im Pad-Feld von J1 und wurde ersetzt (F.Cu von R18 Pad 2 → Via 143,9/71 → B.Cu nach 147,3/75,35).
+- **Entfernt:** isolierte +3V3/GND-Vias bei x 148/142 im neuen Routing-Kanal. Zwei GND-Vias bei x 163,6 wurden nach x 164,1 versetzt.
+- **Q2-Steuerleitungen:**
+  - Die DEN_B-Bahn auf In2, die durch die V_IN_B-Vias lief (Kurzschluss), ist entfernt.
+  - Ebenso das tote DSEL_B-Stück an R39.
+  - DEN_B, DSEL_B, IN0_B und IN1_B sind dort jetzt als Luftlinien offen und werden beim Routen der Q2-Steuerleitungen neu gezogen.
+- **Tasterblock:** C11–C14 um 0,15 mm und R24–R26 um 0,2 mm nach rechts, gegen sich berührende Bestückungsdruck-Umrisse. R27 bleibt wegen des Courtyards von Q8.
+- **DRC:**
+  - 189 Meldungen (vorher 208), davon 22 Fehler.
+  - Im BLE/SWD-Bereich gibt es keine Freiraum-, Kurzschluss- oder Lötstoppfehler.
+  - Die verbleibenden Fehler bestanden schon vorher:
+    - R19/C2 überlappen (IS_B-Kurzschluss mit GND).
+    - V_MCU-Via an C6 und bei 173,3/89,6.
+    - Courtyards R9/R10, Q12/R14, R5/R1, C4/Y1/C3, Q11/R14, R6/Q4.
+    - Doppel-Via 166/126.
+  - 78 offene Verbindungen (noch nicht geroutet: Tasterblock, I2C, CAN, Q1/Q2-Steuerleitungen u. a.).
+
 ## Sicherungen
 
 Git-Historie bleibt in `.git` erhalten. Alte lokale Dateihistorie, manuelle Sicherungen und veraltete Berichte liegen ausserhalb des Projekts unter `../KiCadProject-Archiv/`. Neue KiCad-Sicherungen weiterhin verwenden; sie wurden nicht deaktiviert.

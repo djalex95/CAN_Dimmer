@@ -10163,16 +10163,6 @@
 		)
 		(uuid "49e3eeeb-4525-4075-978a-61934d9fbe9f")
 	)
-	(label ""
-		(at 298.45 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5301e18b-dc74-4926-8524-7bd53d271586")
-	)
 	(label "EE_WC"
 		(at 298.45 123.19 0)
 		(effects
@@ -10243,16 +10233,6 @@
 		)
 		(uuid "7a04f774-7def-45bb-9710-437186297e24")
 	)
-	(label ""
-		(at 222.25 118.11 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8350960c-740d-49e4-adab-f4168c72e893")
-	)
 	(label "BTN1"
 		(at 111.76 90.17 180)
 		(effects
@@ -10262,16 +10242,6 @@
 			(justify right)
 		)
 		(uuid "83a3f80f-d10a-4bcf-b305-921c95faaf4c")
-	)
-	(label ""
-		(at 222.25 118.11 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "875f7f4a-2c65-4a7a-a4b0-3b545930e0f9")
 	)
 	(label "BLE_RTS"
 		(at 124.46 148.59 0)

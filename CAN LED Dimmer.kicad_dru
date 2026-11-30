@@ -4,3 +4,20 @@
   (condition "A.NetName == 'Net-(U4-SW)' && B.NetName == 'GND'")
   (constraint clearance (min 0.2mm))
 )
+
+# BLE-Modul IC1: Entflechtung der Innenpads (1,2-mm-Raster) mit 0,1/0,1 nur im Bereich IC1_Fanout
+(rule "IC1 Fanout 0.1/0.1"
+  (condition "A.intersectsArea('IC1_Fanout') && (A.Type == 'Track' || A.Type == 'Via') && B.Type != 'Zone'")
+  (constraint clearance (min 0.1mm))
+)
+
+(rule "IC1 Fanout Bahnbreite"
+  (condition "A.Type == 'Track' && A.intersectsArea('IC1_Fanout')")
+  (constraint track_width (min 0.1mm))
+)
+
+# ausserhalb von IC1_Fanout bleibt die Mindestbahnbreite 0,15 mm
+(rule "Bahnbreite min 0.15 ausserhalb IC1"
+  (condition "A.Type == 'Track' && !A.intersectsArea('IC1_Fanout')")
+  (constraint track_width (min 0.15mm))
+)
