@@ -51,6 +51,12 @@ Der gemeinsame ACT45B/SRF0504-Footprint hat Kupferpads fuer beide Gehaeuse, aber
 - **Schaltplanfehler (vorbestehend):** Das Label `<NO NET>` verbindet GPIO_BTN3 (R26/R30/C13/D4, U3 Pin 22) mit U3 Pin 39 und U1 Pin 7. Bitte prüfen und eigenes Netz `GPIO_BTN3` vergeben.
 - DRC: in den geänderten Bereichen keine Freiraum-/Kurzschlussfehler; die übrigen Meldungen (u. a. DSEL_B/IS_B_ADC-Kurzschluss, Courtyard-Überlappungen, C1 fehlt im Layout) bestanden schon vorher. ERC unverändert gegenüber Vorstand.
 
+## Rev – VIN A/B an den High-Side-Treibern getauscht (30.11.2026)
+
+- **Schaltplan (Alex):** VS (Pin 15) von Q1 jetzt an V_IN_B, von Q2 an V_IN_A. Kanal 1/2 werden damit aus Eingang B (J6 Pin 7/8, F2, Q7) versorgt, Kanal 3/4 aus Eingang A (J6 Pin 1/2, F1, Q8). Achtung Firmware: VIN1_ADC (R37) misst jetzt die Versorgung von Kanal 3/4, VIN2_ADC (R39) die von Kanal 1/2.
+- **Layout:** Pad 15 und Thermal-Vias von Q1/Q2 auf die neuen Netze gesetzt. Die Versorgung läuft wieder über B.Cu-Flächen, jetzt kreuzungsfrei: „Power V_IN_B“ von den Vias an Q7 als ca. 5 mm breiter Streifen (x 141,5–146,6) hoch zu Q1, „Power V_IN_A“ von Q8 nach oben zu Q2. Drei GND-Stitching-Vias bei x 142 entfernt. Keine offenen V_IN-Verbindungen, keine Inseln.
+- **Offen (vorbestehend):** Die DEN_B-Bahn auf In2.Cu (y 103,65) läuft durch die V_IN_B-Vias an Q7 (Kurzschluss im DRC) und ist zu Via (149,3/106,35) nicht fertig; DSEL_B-Bahn zu nah an R39. Beides muss beim Fertigrouten der Q2-Steuerleitungen gelöst werden.
+
 ## Sicherungen
 
 Git-Historie bleibt in `.git` erhalten. Alte lokale Dateihistorie, manuelle Sicherungen und veraltete Berichte liegen ausserhalb des Projekts unter `../KiCadProject-Archiv/`. Neue KiCad-Sicherungen weiterhin verwenden; sie wurden nicht deaktiviert.
