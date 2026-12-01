@@ -85,6 +85,23 @@ Der gemeinsame ACT45B/SRF0504-Footprint hat Kupferpads fuer beide Gehaeuse, aber
     - Doppel-Via 166/126.
   - 78 offene Verbindungen (noch nicht geroutet: Tasterblock, I2C, CAN, Q1/Q2-Steuerleitungen u. a.).
 
+## Rev – Entflechtung U3 links/unten: Treiber-Steuerleitungen, PWM, ADC, Quarz (01.12.2026)
+
+- **Geroutet (F.Cu, In2.Cu, B.Cu; 0,15 mm, 45°):**
+  - Q1 ↔ U3: IN0_A, IN1_A, DEN_A, DSEL_A, dazu IS_A (Q1 → R18 und R17).
+  - Q2 ↔ U3: IN0_B, IN1_B, DEN_B, DSEL_B. An Q2 sitzen die Vias in einer Reihe bei x 143,0 (kein Via-in-Pad), an U3 stehen sie versetzt im Bauteilkörper. IS_B ist neu geführt (Q2 → R19, Abzweig zu R20).
+  - PWM_0–PWM_3: U3 → Gate-Widerstand / Pull-down / LED-Vorwiderstand.
+  - Messleitungen IS_A_ADC, IS_B_ADC, VIN1_ADC und VIN2_ADC (U3 → R17, C2/R19, R37/R38, R39/R40).
+  - Quarz: PH0/PH1 kurz auf F.Cu zu Y1/C3/C4; C3 und C4 haben eigene GND-Vias.
+  - BOOT0 → R45.
+- **Entfernt:** die alten, fragmentierten Stücke dieser Netze aus dem Eagle-Import (u. a. Bahn auf In1/GND, Mikrosegmente).
+- **NRST:** Die B.Cu-Bahn endet jetzt an einem Via im U3-Körper (160,70/78,10); von dort geht es auf F.Cu zu Pin 7 und C24. Damit bleibt der Bereich unter den unteren U3-Pins frei.
+- **Platzierung:** C2 von y 106,55 nach 108,85 verschoben. Vorher überlappte C2 Pad 1 (GND) mit R19 Pad 2 (IS_B) – das war der Kurzschluss IS_B/GND im DRC. GND von C2 jetzt über ein eigenes Via.
+- **Abweichungen zur Regel „unter dem Quarz nur OSC“:** F.Cu unter Y1 ist frei. Auf In2/B.Cu laufen einige Signale unter dem Quarz, abgeschirmt durch die durchgehende GND-Lage In1. In2 wird im Bereich der +3V3-Fläche für Signale genutzt (Lage heißt „inner signals“); die +3V3-Fläche bleibt zusammenhängend.
+- **DRC:**
+  - 133 Meldungen (vorher 189), 12 Fehler, alle vorbestehend: V_MCU an C6/U4, Courtyards R9/R10, Q12/R14, R5/R1, C4/Y1/C3, Q11/R14, R6/Q4.
+  - Offene Verbindungen 78 → 33: Taster, I2C, CAN, +3V3-Anbindungen an U3, VCAP, DIAG_LED, LED_IND, +5V/V_MCU-Rest.
+
 ## Sicherungen
 
 Git-Historie bleibt in `.git` erhalten. Alte lokale Dateihistorie, manuelle Sicherungen und veraltete Berichte liegen ausserhalb des Projekts unter `../KiCadProject-Archiv/`. Neue KiCad-Sicherungen weiterhin verwenden; sie wurden nicht deaktiviert.
