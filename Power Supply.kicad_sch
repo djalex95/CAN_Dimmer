@@ -6090,7 +6090,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "1µF"
+		(property "Value" "4.7u/25V"
 			(at 248.92 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6123,7 +6123,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "4,7 uF 25 V X5R 0603, TDK C1608X5R1E475K080AC; Ausgang NCP730, wie Relaiskarte C5"
 			(at 246.38 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -7395,7 +7395,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "47µF"
+		(property "Value" "100u/10V"
 			(at 165.1 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7406,7 +7406,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:CAPC3216X135_C6"
+		(property "Footprint" "CAN_LED_Dimmer-layout:C_1210_TDK_C3225"
 			(at 162.56 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -7428,7 +7428,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "100 uF 10 V X5R 1210, TDK C3225X5R1A107M250AC; Ausgang LM5166 (Energiepaket 300-mA-Stufe, siehe README)"
 			(at 162.56 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -7450,7 +7450,7 @@
 				)
 			)
 		)
-		(property "PACKAGE_SIZE" "1206"
+		(property "PACKAGE_SIZE" "1210"
 			(at 162.56 208.788 0)
 			(hide yes)
 			(show_name no)
@@ -7620,7 +7620,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "4.7µF"
+		(property "Value" "4.7u/50V"
 			(at 96.52 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7653,7 +7653,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MLCC 4,7 uF 50 V X7R 1206; Eingang LM5166 (VIN Pin 2), wie Relaiskarte C1"
 			(at 93.98 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -8212,7 +8212,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "1µF"
+		(property "Value" "4.7u/25V"
 			(at 195.58 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8245,7 +8245,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "4,7 uF 25 V X5R 0603, TDK C1608X5R1E475K080AC; Eingang NCP730, wie Relaiskarte C4"
 			(at 193.04 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -8623,7 +8623,7 @@
 		(dnp no)
 		(uuid "88881c9a-016a-4273-a529-d08984940eed")
 		(property "Reference" "R23"
-			(at 99.06 198.12 0)
+			(at 99.06 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10081,6 +10081,285 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 83.82 185.42) (xy 93.98 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7afd3779-1c5e-43fc-9248-da6a21422aef")
+	)
+	(wire
+		(pts
+			(xy 83.82 185.42) (xy 83.82 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a02ff0b1-bff2-455d-a1a9-c88e75171822")
+	)
+	(wire
+		(pts
+			(xy 83.82 193.04) (xy 83.82 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7085698-1e66-432d-bbec-ee3c189df500")
+	)
+
+	(symbol
+		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
+		(at 83.82 190.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b971b4f6-49e1-44b7-8ed5-c65ab377ada4")
+		(property "Reference" "C26"
+			(at 81.28 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "100n/50V"
+			(at 86.36 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "CAN_LED_Dimmer-layout:C_0603_CAPC1608X85"
+			(at 83.82 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MLCC 100 nF 50 V X7R 0603; HF-Abblockung direkt an LM5166 VIN (Pin 2), wie Relaiskarte C2"
+			(at 83.82 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CATEGORY" "Capacitor"
+			(at 83.82 207.264 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_SIZE" "0603"
+			(at 83.82 208.788 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_TYPE" "Surface Mount"
+			(at 83.82 210.312 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SUBCATEGORY" "Ceramic Capacitors"
+			(at 83.82 211.836 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TYPE" "MLCC"
+			(at 83.82 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f95a87ed-abea-44cf-9ac6-c9c08aa25254")
+		)
+		(pin "1"
+			(uuid "e8554c47-baef-4b5c-8e66-3b12c2c40fc9")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/8170491a-fb32-44a3-b2d5-7fdd090eb7d9"
+					(reference "C26")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+	(symbol
+		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(at 83.82 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d30ec06b-8067-401b-aef2-ee6cd71f385e")
+		(property "Reference" "#SUPPLY88"
+			(at 83.82 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 83.82 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CATEGORY" "Supply"
+			(at 83.82 206.248 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e5aadcd0-49c5-469a-8f69-6b87a8e52547")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/8170491a-fb32-44a3-b2d5-7fdd090eb7d9"
+					(reference "#SUPPLY88")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "LM5166 VIN (Pin 2): C26 100 nF (HF, direkt am Pin) + C5 4,7 uF"
+		(exclude_from_sim no)
+		(at 78.74 223.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "421b452d-47bd-4bfa-b085-6b43787317f0")
+	)
+	(text "Ausgang: C6 100 uF/10 V (VOUT-Abgriff Pin 8 am C6)"
+		(exclude_from_sim no)
+		(at 152.4 223.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c9ae7f2a-f369-4cb0-bfe9-c8f1251cd56e")
 	)
 	(sheet_instances
 		(path "/"

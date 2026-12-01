@@ -126,6 +126,44 @@ Der gemeinsame ACT45B/SRF0504-Footprint hat Kupferpads fuer beide Gehaeuse, aber
   - Offen sind noch 5 Verbindungen, alle im Bereich +5V/V_MCU am Schaltregler U4 (Eagle-Reste); werden als Nächstes bereinigt.
   - ERC: 19 Meldungen, alle vorbestehend (vorher 21, PA2/PA3 jetzt beschaltet).
 
+## Rev – Schaltregler nach Relaiskarte, Bündelung Taster/ADC, 45°-Pad-Abgänge (02.12.2026)
+
+- **Kondensatoren LM5166 (U4) und NCP730 (B1), Abgleich mit der Relaiskarte:**
+  - C5: 4,7 µF, jetzt mit 50 V X7R 1206 spezifiziert (Eingang bis 24 V plus Transienten; wie Relaiskarte C1).
+  - **Neu C26: 100 nF 50 V X7R 0603** direkt an VIN (Pin 2), HF-Schleife Pin 2 → C26 → Pin 5/EP kurz auf F.Cu (wie Relaiskarte C2). C5 sitzt dahinter.
+  - C6: 47 µF/1206 → **100 µF/10 V X5R 1210** (TDK C3225X5R1A107M250AC, Footprint aus der Relaiskarte).
+    - Auslegung nach dem Energiepaket-Kriterium der Relaiskarte: Die 300-mA-PFM-Stufe (R23 = 56,2 kΩ bleibt, Lastbedarf hier < 300 mA) hat einen Spitzenstrom von max. 0,825 A.
+    - Daraus folgen rechnerisch ca. 18 µF wirksame Kapazität für ≤ 125 mV Schritt bei 30 V Eingang.
+    - Ein 100-µF-1210 liefert ca. 23 µF wirksam, also ca. 95 mV; das bisherige 47-µF-1206 hätte bei 5 V DC-Bias deutlich weniger gehabt.
+  - C7/C8 (LDO-Ein-/Ausgang): 1 µF → **4,7 µF/25 V X5R 0603** (wie Relaiskarte C4/C5, NCP730-Stabilität).
+  - Neue Footprints in `CAN_LED_Dimmer-layout.pretty`: `C_1210_TDK_C3225`, `C_0603_CAPC1608X85`; 3D-Modell `C_1210_3225Metric.step`.
+- **Layout Schaltregler neu (alle Eagle-Reste der Netze V_MCU, +5V, ILIM entfernt):**
+  - Eingang: Topologie Quelle → C5 → C26 → Pin 2. V_MCU kommt von D1/D2 über einen B.Cu-Stamm (x 173,6, 0,4 mm). EN (Pin 7) wird über die Oberkante von U4 und ein Via auf B.Cu versorgt.
+  - ILIM: Pin 3 → R23 kurz, zwischen den Pads von C26 und C5 hindurch. R23 ist jetzt rechts von C5 senkrecht angeordnet.
+  - Ausgang: I1 → +5V-Fläche → C6 (1210). VOUT-Abgriff (Pin 8) direkt am C6-Pad.
+  - Stamm C6 → C7 → B1. Zweig zum CAN-Transceiver per Via unter C6, B.Cu → C19 → U2 Pin 3.
+  - GND-Vias an C26, C5, C6, R23. Alte GND-Stitching-Vias am alten C5-Platz entfernt.
+  - Sperrfläche: keine fremden Signale mehr unter U4/I1/SW-Knoten.
+- **Tasterleitungen GPIO_BTN1–4 als Bus:**
+  - Vier parallele Bahnen auf In2 (Raster 0,5 mm, 45°) von U3 (Vias neben den Pins 20–23) über einen Kanal westlich des Reglers zum Tasterblock. Je Spalte ein Via unter dem Pull-up R24–R27.
+  - Die +3V3-Versorgung des Tasterblocks läuft parallel zum Bus.
+- **ADC-Leitungen** (IS_A/IS_B/VIN1/VIN2_ADC) neu, über Vias im U3-Körper auf B.Cu zusammengefasst. Lokale Verbindungen R39–R40, R38–R37, R19–C2 auf F.Cu.
+- **+3V3-Einspeisung** (C8-Via → Fläche In2) und +5V-Zweig zum CAN neu und kurz.
+- **45°-Regel an Pads:**
+  - CANL an L1 Pin 3: Der 90°-Knick ist ersetzt; die Bahn läuft senkrecht neben L1 hoch und verlässt Pad 3 unter 45° genau an der Padecke. CANH geht gerade in Pad 4.
+  - Alex hatte CANL in KiCad bereits angepasst; diese Variante ist durch die Eckenvariante ersetzt.
+  - +3V3 an U2/C18 bereinigt.
+  - 53 Null-/Doppelsegmente aus dem Eagle-Import gelöscht, verbliebene 90°-Ecken angefast.
+  - Totes CANL-Via (172/57) entfernt.
+- **Nicht umgesetzt / offen:**
+  - Die Bestückungsdruck-Umrisse von U4 und C26 berühren sich (Bibliotheksgrafik).
+  - Die übrigen Bestückungsdruck-Meldungen (vorbestehend) folgen im nächsten Schritt.
+  - Ecken an Vias (BLE_LED0/1, V_IN_A) sind belassen.
+- **DRC:**
+  - 92 Meldungen, 7 Fehler, alle vorbestehend: Courtyards R9/R10, Q12/R14, R5/R1, C4/Y1/C3, Q11/R14, R6/Q4. Keine Freiraum- oder Kurzschlussfehler.
+  - **0 offene Verbindungen.**
+  - ERC 19 (unverändert, vorbestehend).
+
 ## Sicherungen
 
 Git-Historie bleibt in `.git` erhalten. Alte lokale Dateihistorie, manuelle Sicherungen und veraltete Berichte liegen ausserhalb des Projekts unter `../KiCadProject-Archiv/`. Neue KiCad-Sicherungen weiterhin verwenden; sie wurden nicht deaktiviert.
