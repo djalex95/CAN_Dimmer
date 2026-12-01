@@ -102,6 +102,30 @@ Der gemeinsame ACT45B/SRF0504-Footprint hat Kupferpads fuer beide Gehaeuse, aber
   - 133 Meldungen (vorher 189), 12 Fehler, alle vorbestehend: V_MCU an C6/U4, Courtyards R9/R10, Q12/R14, R5/R1, C4/Y1/C3, Q11/R14, R6/Q4.
   - Offene Verbindungen 78 → 33: Taster, I2C, CAN, +3V3-Anbindungen an U3, VCAP, DIAG_LED, LED_IND, +5V/V_MCU-Rest.
 
+## Rev – UART-Debug J11, Routing Rest um U3, +3V3-Einspeisung (01.12.2026)
+
+- **UART-Debug wie auf der Relaiskarte:**
+  - J11, Stiftleiste 1×3, 2,54 mm. Belegung: 1 = GND, 2 = TX (PA2 = USART2_TX), 3 = RX (PA3 = USART2_RX), 3,3-V-Pegel.
+  - Schaltplan: Blatt „MCU – Bluetooth – CAN“, links neben U3, mit Labels `UART_TX`/`UART_RX`.
+  - Layout: rechts neben U3 bei (173/76), Beschriftung „GND TX RX“ und „UART“ im Bestückungsdruck.
+- **Geroutet:**
+  - Taster GPIO_BTN1–4: U3 → B.Cu/In2 → Pull-ups R24–R27.
+  - I2C (SDA/SCL mit R32/R33) und EE_WC zum EEPROM U1.
+  - CAN_TX, CAN_RX, CAN_STBY zum Transceiver U2.
+  - VCAP → C20, DIAG_LED → D17 → R36.
+  - LED_IND_1–4.
+  - UART → J11.
+- **Abblockung an U3:**
+  - Pins 64, 13, 19 und 32 gehen jeweils nur über ihren Kondensator (C22, C23, C16, C17).
+  - Jeder Kondensator hat ein eigenes +3V3-Via zur In2-Fläche.
+  - Die alten I2C/CAN-Stücke (u. a. Vias in Pads) wurden ersetzt.
+- **+3V3-Einspeisung:** B1 (LDO) → C8 → Via → B.Cu → Via in die +3V3-Fläche (In2). Die Fläche war vorher nicht mit dem Regler verbunden. Die Fläche hat zusätzlich eine 45°-Ausbuchtung über dem Via an C8. Die Pull-ups im Tasterblock werden aus diesem Knoten versorgt.
+- **GND-Vias ergänzt:** R40 (Spannungsteiler VIN2) hatte keine Masseverbindung mehr.
+- **DRC:**
+  - 126 Meldungen, 12 Fehler, alle vorbestehend (V_MCU/+5V-Bereich an U4/C6, Courtyards).
+  - Offen sind noch 5 Verbindungen, alle im Bereich +5V/V_MCU am Schaltregler U4 (Eagle-Reste); werden als Nächstes bereinigt.
+  - ERC: 19 Meldungen, alle vorbestehend (vorher 21, PA2/PA3 jetzt beschaltet).
+
 ## Sicherungen
 
 Git-Historie bleibt in `.git` erhalten. Alte lokale Dateihistorie, manuelle Sicherungen und veraltete Berichte liegen ausserhalb des Projekts unter `../KiCadProject-Archiv/`. Neue KiCad-Sicherungen weiterhin verwenden; sie wurden nicht deaktiviert.
