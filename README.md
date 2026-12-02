@@ -287,6 +287,35 @@ Der gemeinsame ACT45B/SRF0504-Footprint hat Kupferpads fuer beide Gehaeuse, aber
   - DRC: 20 Meldungen, 3 Fehler (die bekannten Courtyards R6/Q4, R14/Q11, R14/Q12), 0 offene Verbindungen. Neu ist 1 silk_overlap (Umriss R48 an R20, Bibliotheksgrafik).
   - Keine Inseln in GND, OUT_A0/A1/B0/B1, V_IN_A/B.
 
+## Rev – Review 02.12.2026 abgearbeitet (02.12.2026)
+
+Grundlage: `REVIEW_KICAD_2026-12-02.md` mit Nachweisen in `review_2026-12-02/`. Alex' parallele Änderungen (R17/R18/R40/R47 verschoben, IS_A neu geführt, VIN1_ADC/PWM/DSEL_A/IN*_A angepasst) sind übernommen.
+
+### Befunde
+
+- **R02-01 (isolierte IS_A-Segmente):** War durch Alex' Neuführung von IS_A bereits erledigt, die verwaisten Segmente sind weg. Der Messpfad IS_A bleibt unverändert.
+- **R02-02 (Werte/Felder):** Die PCB-Werte und -Beschreibungen sind aus der aktuellen Netzliste übernommen: C5 4.7u/50V, C7/C8 4.7u/25V sowie die Beschreibungen von C5–C8 und C26–C28. Bei C5–C8 und C26–C32 sind die fehlenden Felder CATEGORY, PACKAGE_SIZE, PACKAGE_TYPE, SUBCATEGORY und TYPE ergänzt. Der Schaltplan war bereits korrekt.
+- **R02-03 (Fremdsignale unter Y1):** PWM_2, PWM_3, IN0_B, IN1_B, VIN2_ADC und IS_B_ADC sind um eine Sperrfläche aus Y1, C3 und C4 herum neu geführt, auf allen Lagen. Unter dem Quarz liegen auf F/In2/B keine Fremdsignale und keine Vias mehr. Die +3V3-Fläche auf In2 reicht weiter unter Y1; als Versorgungsebene ist das gewollt.
+  - Die Neuführung von IS_B_ADC hatte zuerst die +3V3-Insel um C8/B1/C23/U3.13 von der In2-Fläche abgeschnitten (DRC: 1 offene Verbindung). Behoben: Der Lagenwechsel liegt jetzt bei (156.40/88.45) und die In2-Bahn bei x = 156.40, sodass die Fläche das Via (155.05/91.24) wieder anbindet.
+- **R02-04 (Breitensprung Net-(Q1-GND)):** Die Bahn ist durchgehend 0,18 mm breit, das 0,20-mm-Stück ist entfernt.
+- **R02-05 (Courtyard/Silk):**
+  - Die drei Courtyard-Überlappungen sind behoben. Dafür sind Q11 um x −0,2 und Q12 um x +0,2 verschoben, samt Tab-Vias und Bahnen. R6 ist um x +0,2 verschoben und Q5 neu ausgerichtet; Q4 bleibt, weil Pad 1 sonst OUT_A0 berührt.
+  - Die Referenzen von R8 (lag auf R47) und Q12 (lag auf D21) sind neu platziert.
+- **R02-06 (Mikrosegmente in Pads):** 137 Segmente, die vollständig in einem Pad desselben Netzes lagen, sind entfernt; am Kupfer ändert das nichts. Zwei davon (C8.2, +3V3) wurden nach der Netzprüfung zurückgeholt. Der 90°-Knick von PWM_1 im Pad R7.1 ist durch einen 45°-Abgang ersetzt.
+
+### Bewusst nicht geändert
+
+- Die +3V3-Brücken auf B.Cu (155.05/91.24 → 161.60/85.40 und 147.9/62.0 → 153.35/65.60), RGND/COUT und alle Leistungs-/Thermikanbindungen.
+- Die MOSFET-Padnummerierung (Pad 3 = Drain-Tab) und die Designregeln.
+
+### Verbleibende DRC-Warnungen (0 Fehler, 0 offene Verbindungen)
+
+- 14× silk_overlap: Konturen aus den Bibliotheksfootprints, die sich bei dichter 0402/0603-Bestückung berühren. Behebbar wären sie nur durch Ändern der Footprint-Grafik, und das ist nach Regel nicht erlaubt.
+- 2× silk_over_copper: Der Pin-1-Kreis von Q1 an R47.1 und der Kreis von Y1 an C4.2. KiCad schneidet diese Stellen beim Plot an der Lötstoppmaske ab.
+- 1× lib_footprint_mismatch U1: Pads und Grafik sind identisch mit `CAN_LED_Dimmer-layout.pretty`, die Abweichung liegt in Attributen bzw. Texten. Bei Bedarf in KiCad per „Footprint aus Bibliothek aktualisieren“ (nur U1) angleichen.
+
+Prüfung: DRC `_backup_vor_ki_aenderung/drc_r37.txt`, Netzlistenparität (488 Knoten, nur Unterschiede in der Schreibweise von „/“), alle Winkel 45° bis auf den bekannten Via-Abgang BLE_LED1.
+
 ## Sicherungen
 
 Git-Historie bleibt in `.git` erhalten. Alte lokale Dateihistorie, manuelle Sicherungen und veraltete Berichte liegen ausserhalb des Projekts unter `../KiCadProject-Archiv/`. Neue KiCad-Sicherungen weiterhin verwenden; sie wurden nicht deaktiviert.

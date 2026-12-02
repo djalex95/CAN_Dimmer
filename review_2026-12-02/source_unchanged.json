@@ -1,0 +1,9 @@
+{
+  "CAN LED Dimmer.kicad_pcb": true,
+  "CAN LED Dimmer.kicad_sch": true,
+  "LED Outputs.kicad_sch": true,
+  "MCU - Bluetooth - CAN.kicad_sch": true,
+  "Power Supply.kicad_sch": true,
+  "CAN LED Dimmer.kicad_pro": true,
+  "CAN LED Dimmer.kicad_dru": true
+}

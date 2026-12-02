@@ -1,0 +1,800 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-02T19:10:13",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [
+        {
+            "description": "Wert (C5) stimmt nicht mit Symbolwert (4.7µF) überein.",
+            "items": [
+                {
+                    "description": "Footprint C5",
+                    "pos": {
+                        "x": 172.2011,
+                        "y": 88.2286
+                    },
+                    "uuid": "3283a7ea-ed2c-4ce0-be35-11cc919cc85c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Feld \"Description\" weicht ab (PCB: \"\", Schaltplan: \"MLCC 4,7 uF 50 V X7R 1206; Eingang LM5166 (VIN Pin 2), wie Relaiskarte C1\")",
+            "items": [
+                {
+                    "description": "Footprint C5",
+                    "pos": {
+                        "x": 172.2011,
+                        "y": 88.2286
+                    },
+                    "uuid": "3283a7ea-ed2c-4ce0-be35-11cc919cc85c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Fehlendes Symbolfeld \"CATEGORY\" in Footprint",
+            "items": [
+                {
+                    "description": "Footprint C6",
+                    "pos": {
+                        "x": 163.4011,
+                        "y": 87.7036
+                    },
+                    "uuid": "6ad81794-2a4f-4d74-8de6-71a9d32a38f4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Wert (C7) stimmt nicht mit Symbolwert (1µF) überein.",
+            "items": [
+                {
+                    "description": "Footprint C7",
+                    "pos": {
+                        "x": 161.3511,
+                        "y": 92.991047
+                    },
+                    "uuid": "a876e1ae-97ee-462c-8781-000389e4c8fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Feld \"Description\" weicht ab (PCB: \"\", Schaltplan: \"4,7 uF 25 V X5R 0603, TDK C1608X5R1E475K080AC; Eingang NCP730, wie Relaiskarte C4\")",
+            "items": [
+                {
+                    "description": "Footprint C7",
+                    "pos": {
+                        "x": 161.3511,
+                        "y": 92.991047
+                    },
+                    "uuid": "a876e1ae-97ee-462c-8781-000389e4c8fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Wert (C8) stimmt nicht mit Symbolwert (1µF) überein.",
+            "items": [
+                {
+                    "description": "Footprint C8",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 93.041047
+                    },
+                    "uuid": "1bee7b0e-7a5f-4b9f-bb60-8ecb3699ced8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Feld \"Description\" weicht ab (PCB: \"\", Schaltplan: \"4,7 uF 25 V X5R 0603, TDK C1608X5R1E475K080AC; Ausgang NCP730, wie Relaiskarte C5\")",
+            "items": [
+                {
+                    "description": "Footprint C8",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 93.041047
+                    },
+                    "uuid": "1bee7b0e-7a5f-4b9f-bb60-8ecb3699ced8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Fehlendes Symbolfeld \"CATEGORY\" in Footprint",
+            "items": [
+                {
+                    "description": "Footprint C26",
+                    "pos": {
+                        "x": 169.9511,
+                        "y": 88.6782
+                    },
+                    "uuid": "c2433cea-53b2-4c0e-be99-6f668ff1a2e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Fehlendes Symbolfeld \"CATEGORY\" in Footprint",
+            "items": [
+                {
+                    "description": "Footprint C27",
+                    "pos": {
+                        "x": 139.0246,
+                        "y": 73.0
+                    },
+                    "uuid": "ee9b5488-2f1c-4ec3-8306-f4df8492c4c7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Fehlendes Symbolfeld \"CATEGORY\" in Footprint",
+            "items": [
+                {
+                    "description": "Footprint C28",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 106.5
+                    },
+                    "uuid": "12a4278c-323b-4d96-b512-77648cce2328"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Fehlendes Symbolfeld \"CATEGORY\" in Footprint",
+            "items": [
+                {
+                    "description": "Footprint C29",
+                    "pos": {
+                        "x": 134.25,
+                        "y": 78.5
+                    },
+                    "uuid": "9c83d0db-dac8-481e-b5be-96fd7ffd6148"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Fehlendes Symbolfeld \"CATEGORY\" in Footprint",
+            "items": [
+                {
+                    "description": "Footprint C30",
+                    "pos": {
+                        "x": 133.75,
+                        "y": 74.5
+                    },
+                    "uuid": "97e819b5-6fed-4ca1-a184-a6ba39e34446"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Fehlendes Symbolfeld \"CATEGORY\" in Footprint",
+            "items": [
+                {
+                    "description": "Footprint C31",
+                    "pos": {
+                        "x": 134.25,
+                        "y": 105.25
+                    },
+                    "uuid": "927fe25b-6160-4272-9fac-559ba22a018b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Fehlendes Symbolfeld \"CATEGORY\" in Footprint",
+            "items": [
+                {
+                    "description": "Footprint C32",
+                    "pos": {
+                        "x": 134.5,
+                        "y": 99.5
+                    },
+                    "uuid": "9cc9f344-0d69-434e-b1d3-1e34b919836e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        }
+    ],
+    "source": "CAN LED Dimmer.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Leiterbahn [/LED Outputs/IS_A] auf F.Cu, Länge 1,5320 mm",
+                    "pos": {
+                        "x": 141.6155,
+                        "y": 76.5
+                    },
+                    "uuid": "8f4ea413-923b-4421-be84-7decc055a9ea"
+                },
+                {
+                    "description": "Leiterbahn [/LED Outputs/IS_A] auf F.Cu, Länge 0,1465 mm",
+                    "pos": {
+                        "x": 143.0511,
+                        "y": 71.1036
+                    },
+                    "uuid": "e7ad8e73-1374-4fc0-8704-4f618a2df54d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint Q12",
+                    "pos": {
+                        "x": 136.0,
+                        "y": 112.0
+                    },
+                    "uuid": "4a8d7852-1338-4396-b563-8dcf324893a5"
+                },
+                {
+                    "description": "Footprint R14",
+                    "pos": {
+                        "x": 132.0,
+                        "y": 112.0
+                    },
+                    "uuid": "712cce3a-2791-4a22-b140-c84f0ececeac"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint Q11",
+                    "pos": {
+                        "x": 124.0,
+                        "y": 109.5
+                    },
+                    "uuid": "63cbc56a-4a92-4475-b34d-b22adf843c26"
+                },
+                {
+                    "description": "Footprint R14",
+                    "pos": {
+                        "x": 132.0,
+                        "y": 112.0
+                    },
+                    "uuid": "712cce3a-2791-4a22-b140-c84f0ececeac"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R6",
+                    "pos": {
+                        "x": 132.0,
+                        "y": 82.0
+                    },
+                    "uuid": "7e6e7836-e508-4330-9bf5-2aff0a974959"
+                },
+                {
+                    "description": "Footprint Q4",
+                    "pos": {
+                        "x": 124.0,
+                        "y": 79.5
+                    },
+                    "uuid": "8537862a-a7f9-4b46-963b-c8208893a293"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Leiterbahn [/LED Outputs/IS_A] auf F.Cu, Länge 0,0312 mm",
+                    "pos": {
+                        "x": 142.9475,
+                        "y": 71.0
+                    },
+                    "uuid": "2884e152-7be7-424c-8850-227bce7995b2"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Leiterbahn [/LED Outputs/IS_A] auf F.Cu, Länge 0,1465 mm",
+                    "pos": {
+                        "x": 143.0511,
+                        "y": 71.1036
+                    },
+                    "uuid": "e7ad8e73-1374-4fc0-8704-4f618a2df54d"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Footprint \"SON50P300X200X60-9T139N_U1\" stimmt nicht mit Kopie in Bibliothek \"CAN_LED_Dimmer-layout\" überein.",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 166.7511,
+                        "y": 60.3681
+                    },
+                    "uuid": "9d722f92-4322-459e-bcdb-b6bd0443afc4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Kreis von Q5 auf F.Silkscreen",
+                    "pos": {
+                        "x": 137.593682,
+                        "y": 84.063602
+                    },
+                    "uuid": "1bf37a32-a9fa-4631-99f8-ea6f7fa1f0e4"
+                },
+                {
+                    "description": "Abschnitt von D19 auf F.Silkscreen",
+                    "pos": {
+                        "x": 137.7011,
+                        "y": 84.0686
+                    },
+                    "uuid": "8a8de7d1-ae58-4127-9785-0b6f6e35b6e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Abschnitt von R42 auf F.Silkscreen",
+                    "pos": {
+                        "x": 140.85,
+                        "y": 83.9536
+                    },
+                    "uuid": "55757b97-23cf-4ce6-8481-4ec516c6c290"
+                },
+                {
+                    "description": "Abschnitt von R7 auf F.Silkscreen",
+                    "pos": {
+                        "x": 138.925,
+                        "y": 84.0701
+                    },
+                    "uuid": "f8f53137-2d3c-4419-a7d8-76a7e4c5d754"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Abschnitt von R20 auf F.Silkscreen",
+                    "pos": {
+                        "x": 140.85,
+                        "y": 107.6469
+                    },
+                    "uuid": "4c5a1b10-6e16-4e28-8837-1fa4a1acea82"
+                },
+                {
+                    "description": "Abschnitt von R48 auf F.Silkscreen",
+                    "pos": {
+                        "x": 140.7655,
+                        "y": 107.6031
+                    },
+                    "uuid": "c8b0fbfa-7556-434c-aae0-a42b6c150b21"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Abschnitt von U4 auf F.Silkscreen",
+                    "pos": {
+                        "x": 168.6511,
+                        "y": 90.9536
+                    },
+                    "uuid": "0f8ad9d2-0fdf-4305-8f02-dde644b0e326"
+                },
+                {
+                    "description": "Abschnitt von I1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 170.8511,
+                        "y": 90.9786
+                    },
+                    "uuid": "1f49195d-20bc-429f-927a-d3ab2267e7ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Abschnitt von R41 auf F.Silkscreen",
+                    "pos": {
+                        "x": 140.85,
+                        "y": 65.1036
+                    },
+                    "uuid": "0bb5b920-0be6-4a26-aafb-5629b96985aa"
+                },
+                {
+                    "description": "Abschnitt von R3 auf F.Silkscreen",
+                    "pos": {
+                        "x": 140.8511,
+                        "y": 65.2067
+                    },
+                    "uuid": "d3dc921b-9e30-48fc-9ec1-a26de0fd35a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Abschnitt von R2 auf F.Silkscreen",
+                    "pos": {
+                        "x": 138.925,
+                        "y": 66.9299
+                    },
+                    "uuid": "377715ba-4671-4b59-b44f-5c734a55f7a5"
+                },
+                {
+                    "description": "Abschnitt von R3 auf F.Silkscreen",
+                    "pos": {
+                        "x": 140.8511,
+                        "y": 66.9005
+                    },
+                    "uuid": "6c7aa10f-24fe-42b6-ba30-5451a64350c7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Abschnitt von C26 auf F.Silkscreen",
+                    "pos": {
+                        "x": 169.152,
+                        "y": 88.913845
+                    },
+                    "uuid": "27d09252-eccf-428b-9189-78e531630b04"
+                },
+                {
+                    "description": "Abschnitt von U4 auf F.Silkscreen",
+                    "pos": {
+                        "x": 169.0511,
+                        "y": 87.2536
+                    },
+                    "uuid": "6f1ce11f-e517-40e5-9b58-5ba9af93c66a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Abschnitt von C10 auf F.Silkscreen",
+                    "pos": {
+                        "x": 153.5261,
+                        "y": 63.7027
+                    },
+                    "uuid": "344a57aa-4fd5-4320-ad83-2e4b35d08885"
+                },
+                {
+                    "description": "Abschnitt von C9 auf F.Silkscreen",
+                    "pos": {
+                        "x": 153.5261,
+                        "y": 63.7045
+                    },
+                    "uuid": "6c763333-46c9-4e5b-ae0b-848b2be000f0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Abschnitt von C12 auf F.Silkscreen",
+                    "pos": {
+                        "x": 129.6491,
+                        "y": 120.2398
+                    },
+                    "uuid": "22bdfc8f-8851-4b8c-bd03-ff63c8171d93"
+                },
+                {
+                    "description": "Abschnitt von R25 auf F.Silkscreen",
+                    "pos": {
+                        "x": 129.6531,
+                        "y": 118.4742
+                    },
+                    "uuid": "72cee43f-8812-4505-aa51-6f0f4c5a95c7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Abschnitt von D4 auf F.Silkscreen",
+                    "pos": {
+                        "x": 131.3337,
+                        "y": 118.95
+                    },
+                    "uuid": "89282f96-8cfc-4a0d-9908-a898ebf2be8c"
+                },
+                {
+                    "description": "Abschnitt von R25 auf F.Silkscreen",
+                    "pos": {
+                        "x": 131.3469,
+                        "y": 118.4742
+                    },
+                    "uuid": "c094d8ca-d66a-44cf-b63a-c4e1a1d5b4ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Abschnitt von R24 auf F.Silkscreen",
+                    "pos": {
+                        "x": 124.4469,
+                        "y": 118.4742
+                    },
+                    "uuid": "c9e8adc2-d0f3-4b75-b697-f0bff6e89eba"
+                },
+                {
+                    "description": "Abschnitt von D6 auf F.Silkscreen",
+                    "pos": {
+                        "x": 124.4337,
+                        "y": 118.95
+                    },
+                    "uuid": "f036ad4a-6490-4059-8e74-0513cbefce22"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Abschnitt von D3 auf F.Silkscreen",
+                    "pos": {
+                        "x": 138.2337,
+                        "y": 118.95
+                    },
+                    "uuid": "526b402f-77f3-4bb2-bc46-a1b8610651f6"
+                },
+                {
+                    "description": "Abschnitt von R26 auf F.Silkscreen",
+                    "pos": {
+                        "x": 138.2469,
+                        "y": 118.4742
+                    },
+                    "uuid": "8dc78cc1-3e16-4884-a2f9-201cf63ac0bb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Abschnitt von R15 auf F.Silkscreen",
+                    "pos": {
+                        "x": 138.925,
+                        "y": 111.9299
+                    },
+                    "uuid": "393307af-5e55-4124-991b-88c32a788a21"
+                },
+                {
+                    "description": "Abschnitt von R16 auf F.Silkscreen",
+                    "pos": {
+                        "x": 140.8011,
+                        "y": 112.0005
+                    },
+                    "uuid": "ad2eb02b-6876-4ce3-903e-c1701f0a0ade"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Abschnitt von R44 auf F.Silkscreen",
+                    "pos": {
+                        "x": 140.9011,
+                        "y": 113.9536
+                    },
+                    "uuid": "2867e678-dbc8-495f-97bc-6c5334f026d8"
+                },
+                {
+                    "description": "Abschnitt von R15 auf F.Silkscreen",
+                    "pos": {
+                        "x": 138.925,
+                        "y": 114.0701
+                    },
+                    "uuid": "c077b4e0-7689-4580-9302-2ef110cbc6bb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Kreis von Q12 auf F.Silkscreen",
+                    "pos": {
+                        "x": 137.758328,
+                        "y": 113.98591
+                    },
+                    "uuid": "4176aa6c-219a-4f52-91e2-405e4a3f17d8"
+                },
+                {
+                    "description": "Abschnitt von D21 auf F.Silkscreen",
+                    "pos": {
+                        "x": 137.5511,
+                        "y": 114.0186
+                    },
+                    "uuid": "66faa04c-fb1f-448f-b1c4-8594d4abc884"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Referenzfeld von R8",
+                    "pos": {
+                        "x": 141.9511,
+                        "y": 80.7536
+                    },
+                    "uuid": "12c1855f-4e3c-4043-8b05-3bc347fcf5d0"
+                },
+                {
+                    "description": "Pad 1 [Net-(Q1-GND)] von R47 auf F.Cu",
+                    "pos": {
+                        "x": 142.4359,
+                        "y": 79.7536
+                    },
+                    "uuid": "0bceca71-279a-40e5-b415-6ce73e959a49"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Kreis von Q1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 141.867782,
+                        "y": 79.218203
+                    },
+                    "uuid": "a38f0369-135a-4413-8c72-729a47d0e2e0"
+                },
+                {
+                    "description": "Pad 1 [Net-(Q1-GND)] von R47 auf F.Cu",
+                    "pos": {
+                        "x": 142.4359,
+                        "y": 79.7536
+                    },
+                    "uuid": "0bceca71-279a-40e5-b415-6ce73e959a49"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Kreis von Y1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 143.530297,
+                        "y": 89.948582
+                    },
+                    "uuid": "70932ef7-76c5-40e5-8048-986630e73117"
+                },
+                {
+                    "description": "Pad 2 [Net-(U3-PH1)] von C4 auf F.Cu",
+                    "pos": {
+                        "x": 143.0746,
+                        "y": 89.81
+                    },
+                    "uuid": "757c3899-d5c6-4bad-b417-481f5fdea9f0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}
