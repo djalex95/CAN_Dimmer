@@ -164,6 +164,35 @@ Der gemeinsame ACT45B/SRF0504-Footprint hat Kupferpads fuer beide Gehaeuse, aber
   - **0 offene Verbindungen.**
   - ERC 19 (unverändert, vorbestehend).
 
+## Rev – Eingangs-Leistungspolygone, Bestückungsdruck (02.12.2026)
+
+- **Eingang J6 → Sicherung → Verpolschutz (beide Zweige):**
+  - Die J6-Flächen (Net-(J6-1.1), Net-(J6-4.1)) gibt es jetzt auf F.Cu **und** B.Cu, deckungsgleich. Die Sicherungen F1/F2 (THT) werden damit über beide Lagen gespeist (10 A).
+  - Den Hals der J6-1.1-Fläche zwischen F1 und J6 von ca. 3,8 mm auf ca. 4,9 mm verbreitert. Die Kanten bleiben 45°.
+- **TVS (D11/D12) und Entkopplungsdioden (D1/D2) an V_IN_A/V_IN_B:**
+  - Bisher hingen sie an langen 0,15–0,18-mm-Bahnen, sodass die TVS praktisch unwirksam waren. Diese Bahnen sind entfernt.
+  - **Neue Flächen** (Priorität 11/12, Kanten 45°):
+    - „Power V_IN_A TVS/D1“ (B.Cu): an „Power V_IN_A“ angeschlossen.
+    - „Power V_IN_B TVS/D2“ (B.Cu) und „Power V_IN_B TVS/D2 top“ (F.Cu): Die F.Cu-Fläche verbindet die Q7-Source-Fläche über den freien Streifen unter Q7 mit D12/D2.
+  - Jedes Anodenpad (D11.2, D12.2, D1.A, D2.A) hat einen 1-mm-Stummel und zwei Vias 0,6/0,3 auf die B.Cu-Fläche.
+  - Die GND-Pads der TVS haben je einen 1-mm-Stummel und zwei GND-Vias.
+  - D13.C ist per Via auf die V_IN_A-Fläche angebunden.
+- **Abtastung VIN2_ADC (R39):** Der Abgriff von V_IN_B an R39.2 geht jetzt kurz nach oben in die Q7-Source-Fläche (vorher über die entfernte TVS-Bahn).
+- **V_MCU-Stamm** (D1/D2 → U4) ab y 91 von B.Cu auf In2 verlegt, damit die B.Cu-Flächen unter J6/F1/F2 frei sind. Das VIN1_ADC-Bündel bleibt unverändert.
+- Doppeltes GND-Via (166/126 auf 166,1/125,75, Bohrung auf Bohrung) entfernt.
+- **Bestückungsdruck:**
+  - 29 Referenzen ohne Überlappung neu platziert, jeweils direkt am eigenen Bauteil: B1, C4, C6, C7, C9, C10, C15, C16, C18–C20, D14, D19, D21, L1, Q5, Q12, R7, R11, R15–R19, R21, R36, R41, R43, R45.
+  - Elf auf dem Kopf stehende Referenzen gedreht (D1, D2, D11, D12, D17, U1, U4, C17, C24, R32, R33), sodass alle waagerecht oder von unten lesbar sind.
+  - Neu: J6-Beschriftung „IN B / GND / IN A“ neben dem Stecker (F.Silkscreen) und je Pinreihe auf der Rückseite (B.Silkscreen, gespiegelt).
+  - Neu: Revisionstext „CAN LED Dimmer Rev 0.1 (12/2026)“ an der Unterkante.
+- **Nicht umgesetzt / offen:**
+  - 14 Hinweise „silk_overlap“ betreffen nur Bauteilumrisse aus der Bibliothek, die sich wegen dichter Platzierung berühren (R24–R26/D3/D4/D6/C12, R2/R3/R41, R7/R42, R15/R16/R44, Q5/D19, Q12/D21, C9/C10, U4/C26/I1). Die Footprint-Grafik wurde bewusst nicht geändert.
+  - 1 Hinweis „silk_over_copper“: Y1-Umriss an C3.2, wird nur von der Maske beschnitten.
+- **DRC:**
+  - 45 Meldungen, 7 Fehler, alle vorbestehend (Courtyards wie zuvor). 23 „lib_footprint_mismatch“ (vorbestehend).
+  - **0 offene Verbindungen**, keine Freiraumfehler.
+  - Keine Inseln in V_IN_A, V_IN_B, GND, J6-1.1 und J6-4.1 (Skriptprüfung der gefüllten Flächen).
+
 ## Sicherungen
 
 Git-Historie bleibt in `.git` erhalten. Alte lokale Dateihistorie, manuelle Sicherungen und veraltete Berichte liegen ausserhalb des Projekts unter `../KiCadProject-Archiv/`. Neue KiCad-Sicherungen weiterhin verwenden; sie wurden nicht deaktiviert.
