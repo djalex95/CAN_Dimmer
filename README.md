@@ -316,6 +316,47 @@ Grundlage: `REVIEW_KICAD_2026-12-02.md` mit Nachweisen in `review_2026-12-02/`. 
 
 Prüfung: DRC `_backup_vor_ki_aenderung/drc_r37.txt`, Netzlistenparität (488 Knoten, nur Unterschiede in der Schreibweise von „/“), alle Winkel 45° bis auf den bekannten Via-Abgang BLE_LED1.
 
+## Rev – Montagebohrungen, Bestückungsdruck, Logo, Lagenmarker (02.12.2026)
+
+### Montagebohrungen
+
+- **Befund:** Die vier M3-Bohrungen fehlten auf der Platine. Vorhanden waren nur die Sperrflächen „M3 screw clearance“ (Ø 6,4 mm). Die Bohrungen kamen aus dem Eagle-Import als Platzhalter-Footprints `UNK_HOLE_*` ohne Schaltplansymbol. Sie wurden vermutlich beim Aktualisieren der Platine aus dem Schaltplan entfernt.
+- **Neu:** H1–H4 als `MountingHole:MountingHole_3.2mm_M3` (NPTH Ø 3,2 mm, wie bei der Relaiskarte):
+  - Position jeweils mittig in den Sperrflächen, 4 mm vom Rand: (99,5/56,5), (191,5/56,5), (99,5/128,5), (191,5/128,5).
+  - Die Footprints sind als „nur Platine“ markiert und ohne Stückliste/Bestückdatei. So werden sie beim Aktualisieren aus dem Schaltplan nicht mehr gelöscht.
+  - Kein Konflikt mit Courtyards oder Kupfer. Die Klemmen J7–J10 liegen zwischen H1 und H3.
+
+### Bestückungsdruck
+
+- **Ausgänge:**
+  - „OUT n“ heißt jetzt „CHn OUT“.
+  - Neben jeder Pinreihe steht vorne „LED+“ bzw. „GND“, senkrecht zwischen Klemme und MOSFET.
+  - Hinten steht zwischen den Pinspalten „CHn LED+“ bzw. „GND“, gespiegelt.
+- **Eingang J6:**
+  - Vorne „+12V CH1/2“, „GND“, „+12V CH3/4“.
+  - Hinten „+12V B“ mit „CH1/2“ und „+12V A“ mit „CH3/4“.
+  - Zuordnung: Eingang B (Pin 7/8, F2) versorgt Kanal 1/2, Eingang A (Pin 1/2, F1) Kanal 3/4.
+- **LEDs:** „D18 CH1“ bis „D21 CH4“ (Kanalanzeigen), „D16 BLE0“, „D15 BLE1“, „D17 DIAG“. Die Einzelreferenzen dieser LEDs sind dafür ausgeblendet.
+- **Programmierschnittstellen:** „SWD MCU“ an J1 (U3), „SWD BLE“ an J2 (IC1).
+- **J5:** Vorne keine Pinbeschriftung, weil der Bereich vor den Pins unter dem Klemmengehäuse liegt. Es bleiben der Hinweis „J5: BTN1-4, GND“ und die Rückseitenbeschriftung.
+
+### Logo, Projektname, Revision
+
+- Das Camper-Logo `Camper_PCB_Logo_9mm` (9 × 6,23 mm) ist aus der Relaiskarte in `CAN_LED_Dimmer-layout.pretty` übernommen. Es sitzt als Footprint LOGO1 oben links bei (103,9/53,25), nur Platine.
+- Rechts daneben stehen „CAN LED Dimmer“ (1,2 mm) und „Rev 0.1  12/2026“ (1,0 mm). Der bisherige Schriftzug unten wurde entfernt.
+- Unter dem Logo liegen zwei abgedeckte GND-Stitching-Vias; das ist für den Druck unkritisch.
+
+### Lagenmarker
+
+- Die Ziffern „1“ bis „4“ stehen als Kupfertext auf F.Cu, In1.Cu, In2.Cu und B.Cu (B.Cu gespiegelt). Sie liegen oben rechts nebeneinander bei x 175,2/177,2/179,2/181,2, y 54,4, Höhe 1,5 mm.
+- Darum herum liegt die Sperrfläche „Lagenmarker“ (174,0–182,4 × 52,9–55,9) auf allen Lagen: keine Flächen, Bahnen oder Vias. So bleiben die Ziffern auch auf den Innenlagen frei stehen.
+- Die Stelle liegt außerhalb der Antennen-Sperrzone von IC1. Daneben steht der Bestückungsdruck „L1-4“.
+- Prüfung: Im Gerber bzw. Durchlicht muss jede Lage genau ihre Ziffer zeigen.
+
+### Prüfung
+
+DRC `_backup_vor_ki_aenderung/drc_r39.txt`: 0 Fehler, 0 offene Verbindungen. Es bleiben dieselben 17 Warnungen wie zuvor (14× Bibliotheks-Silk, 2× silk_over_copper Q1/Y1, U1 lib_footprint_mismatch). Die Zonen nach dem Laden in KiCad neu füllen (B).
+
 ## Sicherungen
 
 Git-Historie bleibt in `.git` erhalten. Alte lokale Dateihistorie, manuelle Sicherungen und veraltete Berichte liegen ausserhalb des Projekts unter `../KiCadProject-Archiv/`. Neue KiCad-Sicherungen weiterhin verwenden; sie wurden nicht deaktiviert.
