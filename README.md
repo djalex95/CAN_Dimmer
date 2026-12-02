@@ -219,6 +219,54 @@ Der gemeinsame ACT45B/SRF0504-Footprint hat Kupferpads fuer beide Gehaeuse, aber
   - 0 offene Verbindungen, keine Freiraumfehler.
   - Keine Inseln in GND, V_IN_A/B, J6-1.1/4.1, PH0/PH1.
 
+## Rev – Leistungsteil, EMV/Masse, DRC/ERC-Bereinigung (02.12.2026)
+
+- **Alex' Änderung übernommen:** Die J6-Flächen auf F.Cu (blau/orange) hast du in KiCad neu gezogen. Die B.Cu-Kopien sind auf deine Umrisse angeglichen.
+- **Leistungsteil:**
+  - **Neu C27/C28: 100 nF 50 V X7R 0603 an VS (Pin 15) von Q1/Q2** (CVS laut Datenblatt BTS7020-2EPA, Kap. 10; fehlte bisher).
+    - Schaltplan: LED Outputs, je eigener Zweig mit Notiz.
+    - Layout: C27 direkt über Q1, mit 0,5-mm-Bahn auf ein VS-Via in Pin 15. C28 unter Q2, per Via auf die V_IN_A-Fläche. GND jeweils mit eigenem Via.
+  - **LED_OUT_1–4 und Net-(Q8-D)** zusätzlich auf B.Cu als Flächenkopie. Unter den Drain-Laschen von Q3, Q4, Q6, Q11 und Q8 je 9 thermische Vias (0,6/0,3 mm, Raster 1,5 mm).
+    - Ergebnis: doppelter Kupferquerschnitt für 5 A je Kanal und Wärmeabfuhr der TO252 auf die Rückseite.
+    - Q7 hat keine Vias: Unter der Lasche liegt auf In2 der Tasterbus.
+  - Geprüft und belassen:
+    - VS-Viafelder von Q1/Q2: je 12 Vias.
+    - Engstelle der V_IN_B-Fläche auf B.Cu: ca. 5 mm bei 10 A, nach IPC-2221 etwa 20 K Erwärmung.
+    - OUT_A0/A1/B0/B1: nur F.Cu, 2,4–3 mm breit, kurz; auf B.Cu liegen dort Signale.
+- **EMV/Masse:**
+  - 85 zusätzliche GND-Stitching-Vias: überall dort, wo die GND-Flächen auf F.Cu, B.Cu und In2 mehr als 5 mm von einem GND-Via entfernt waren. Das betrifft vor allem den Rand hinter den RJ45-Buchsen, den Kanalbereich und die Längsseite der CAN-Leitungen. Mindestabstand der Vias 4 mm; Quarz und Regler sind ausgenommen.
+  - R45.1 (BOOT0-Pulldown) hatte eine F.Cu-GND-Insel; jetzt mit eigenem GND-Via.
+  - CAN: L1 → J3 läuft als Paar auf F.Cu (0,5 mm Raster). J3 → J4 ist CANH auf F.Cu und CANL auf B.Cu (je über die THT-Pins, ohne Vias). Das ist wegen der Pinreihenfolge der RJ45 so gelöst und für CAN bis 1 Mbit/s unkritisch.
+  - B.Cu-Leitungen über Aussparungen in In2 (ADC-Bündel, PWM_3, CAN_SHIELD) sind langsam beziehungsweise statisch. Sie bleiben, weil In1 als durchgehende Massefläche darunter liegt.
+- **DRC/ERC-Bereinigung:**
+  - **C1 (1 nF, IS_A_ADC-Filter) fehlte auf der Platine.** Er war beim Commit „moved STM32 to board“ verloren gegangen. Jetzt sitzt er neben R17 mit eigenem GND-Via; Netzliste Schaltplan ↔ Platine ist identisch.
+  - J3, J4 und C26 hatten keine Schaltplan-Verknüpfung (path); ergänzt.
+  - Courtyards: R10 und R5 um 0,2 mm nach unten verschoben; Überlappung mit R9/R1 ist behoben. Zuleitungen sind neu unter 45° geführt.
+  - Footprints aus der Bibliothek aktualisiert:
+    - 21 R/C (CAPC1608/RESC1608/CAPC3216): nur Courtyard und Grafik, Pads unverändert.
+    - U1 (EEPROM): Pad-Maskenrand 0,1 → 0,025 mm wie in der Bibliothek, EP mit 4 Pastenfenstern.
+    - IC1: Die Bibliothekskopie hatte die Antennen-Sperrfläche mit falschem Ursprung; dort korrigiert.
+  - ERC:
+    - 8 freie MCU-Pins (PA0, PA1, PB0, PB1, PB2, PB10, PC4, PC5) mit No-Connect markiert.
+    - PWR_FLAG an V_IN_A, V_IN_B, GND, V_MCU, +5V und +3V3 (Symbol in der Projektbibliothek).
+    - Pin-Matrix: Bidirectional ↔ Power output erlaubt (Eagle-Import typisiert Leistungspins als bidirectional).
+    - Zwei lose Drahtenden gekürzt.
+    - Die Symbole WIRL-BTLE, EEPROM und IND_SMMS0630 in der Projektbibliothek sind an die Schaltplankopien angeglichen.
+- **Offen / Hinweise:**
+  - **BTS7020-2EPA ist ein 12-V-Baustein:** VS max. 28 V, Betrieb 6–18 V (bis 28 V erweitert). Für 24-V-Bordnetze (Ladespannung bis 28,8 V) ist er nicht geeignet; bei 24 V den 24-V-Typ der PROFET-Familie vorsehen.
+  - **TVS SM6T27CA:** Standoff 23,1 V, Klemmspannung ca. 37,5 V. Das passt zu 12 V; bei 24 V würde die TVS im Ladebetrieb leiten.
+  - **Sicherung:** Jeder Eingang speist zwei Kanäle (bis 2 × 5 A). Nennstrom der Sicherung F1/F2 prüfen.
+  - Laut Datenblatt empfohlen, im Schaltplan nicht vorhanden: RGND 47 Ω in der GND-Leitung von Q1/Q2 und COUT 10 nF an den Ausgängen. Bei Bedarf nachrüsten.
+  - 3 Courtyard-Überlappungen von 0,19 mm (R6/Q4, R14/Q11, R14/Q12) bleiben: Ein Verschieben würde auf Q5/Q12 und deren Nachbarn durchschlagen. Für die Bestückung unkritisch.
+  - 14 Hinweise „silk_overlap“ (Bibliotheksumrisse bei dichter Platzierung), 1 „silk_over_copper“ (Y1 an C3).
+  - 1 „lib_footprint_mismatch“ (U1): geometrisch identisch, vermutlich nur Formatunterschied.
+  - BLE_LED1: 90°-Ecke am Via (kein Platz).
+- **Prüfstand:**
+  - DRC: 19 Meldungen, 3 Fehler (die genannten Courtyards), 0 offene Verbindungen, keine Freiraumfehler.
+  - ERC: 0.
+  - Netzliste: Schaltplan = Platine (129 Bauteile).
+  - Keine Inseln in GND, V_IN_A/B, +3V3, LED_OUT, J6-Netzen.
+
 ## Sicherungen
 
 Git-Historie bleibt in `.git` erhalten. Alte lokale Dateihistorie, manuelle Sicherungen und veraltete Berichte liegen ausserhalb des Projekts unter `../KiCadProject-Archiv/`. Neue KiCad-Sicherungen weiterhin verwenden; sie wurden nicht deaktiviert.
