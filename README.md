@@ -193,6 +193,32 @@ Der gemeinsame ACT45B/SRF0504-Footprint hat Kupferpads fuer beide Gehaeuse, aber
   - **0 offene Verbindungen**, keine Freiraumfehler.
   - Keine Inseln in V_IN_A, V_IN_B, GND, J6-1.1 und J6-4.1 (Skriptprüfung der gefüllten Flächen).
 
+## Rev – J6-Flächen neu, Quarz-Lastkondensatoren, Eckenbereinigung (02.12.2026)
+
+- **J6-Flächen neu gezeichnet** (Net-(J6-4.1) „blau“ und Net-(J6-1.1) „orange“, jeweils F.Cu und B.Cu deckungsgleich):
+  - Statt des schmalen Hakens läuft jetzt ein breites Band von der J6-Pinreihe zum Sicherungspin. Blau ist ca. 8,8 mm breit, Orange ca. 6,8 mm; alle Kanten 45°.
+  - Abstände zu den GND-Pins von J6 sowie zu den Vias an R46/C25, D1/D2 (V_MCU) und den GND-Vias jeweils ≥ 0,4 mm. Die Sicherungsbohrungen (NPTH) werden über den Zonenabstand ausgespart.
+  - Die bisher namenlosen Zonen heißen jetzt „Power Net-(J6-4.1)“ und „… bottom“.
+- **Quarz Y1:** C4 lag mitten unter dem 7×5-mm-Quarzgehäuse und war damit nicht bestückbar (Courtyard-Fehler).
+  - C4 sitzt jetzt links neben Pin 1 (Y1 → C4 auf einer Linie). C3 steht senkrecht neben Pin 3 (U3 → C3 → Y1 auf einer Linie).
+  - Beide GND-Pads haben ein eigenes Via.
+  - Die zwei GND-Vias unter dem Quarz sind entfernt (Regel: keine Vias unter dem Quarz).
+  - PH1 läuft jetzt unterhalb des Quarzgehäuses und geht senkrecht in Pin 1.
+  - Damit entfallen die Courtyard-Fehler C4/Y1 und Y1/C3.
+- **Ecken und Kleinstsegmente:**
+  - Gate-Leitungen Q4/Q11 neu gezogen: Q-Gate → R6/R14 → R4/R13 und D10 ohne µm-Segmente. Die Gate-Vias sind um 0,1 mm versetzt, damit B.Cu sauber unter 45° ankommt.
+  - R37-Abgriff (V_IN_A) mit 45°-Fase.
+  - BLE_LED0-Ecke am Via angefast.
+  - Doppelte F/B-Verbinder im V_IN_A-Viafeld (138–140/102–104) gelöscht; die B.Cu-Fläche verbindet die Vias.
+  - Überflüssiger V_IN_B-Stummel an R39 entfernt.
+- **Nicht umgesetzt / offen:**
+  - BLE_LED1: Die 90°-Ecke am Via bleibt, weil neben IC1 Pin 17/18 kein Platz für die Fase ist.
+  - 5 Courtyard-Überlappungen von 0,14–0,19 mm (R9/R10, R5/R1, R6/Q4, R14/Q11, R14/Q12) bleiben. Sie stammen aus der Kanalplatzierung. Ein Verschieben würde die 5-A-Leistungsführung der Kanäle verändern; für die Bestückung ist das unkritisch.
+- **DRC:**
+  - 43 Meldungen, 5 Fehler (die genannten Courtyards).
+  - 0 offene Verbindungen, keine Freiraumfehler.
+  - Keine Inseln in GND, V_IN_A/B, J6-1.1/4.1, PH0/PH1.
+
 ## Sicherungen
 
 Git-Historie bleibt in `.git` erhalten. Alte lokale Dateihistorie, manuelle Sicherungen und veraltete Berichte liegen ausserhalb des Projekts unter `../KiCadProject-Archiv/`. Neue KiCad-Sicherungen weiterhin verwenden; sie wurden nicht deaktiviert.
