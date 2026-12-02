@@ -28,7 +28,7 @@ Zielcontroller: STM32C552RET6 im LQFP64. Bibliotheksaenderungen werden nicht aut
 
 Das Projekt ist ein Arbeitsstand, keine Fertigungsfreigabe. Fruehere ERC-/DRC-Ergebnisse gelten nicht automatisch fuer aktuelle Aenderungen. Die Bereinigung hat weder Schaltung noch Layout geaendert.
 
-Vier LED-Kanaele, vorgesehen ca. 5 A je Kanal und 1 kHz PWM; Versorgung 12 V, optional 24 V. Transientenfestigkeit, thermische Belastung und Signalqualitaet am fertigen Entwurf verifizieren.
+Vier LED-Kanaele, vorgesehen ca. 5 A je Kanal und 1 kHz PWM; Versorgung **nur 12-V-Bordnetz** (BTS7020-2EPA: VS max. 28 V, TVS SM6T27CA). Sicherungen: Mini-Flachsicherung 15 A je Eingang (Halter 01530008Z, max. 15 A). Transientenfestigkeit, thermische Belastung und Signalqualitaet am fertigen Entwurf verifizieren.
 
 Der gemeinsame ACT45B/SRF0504-Footprint hat Kupferpads fuer beide Gehaeuse, aber Pastenfenster fuer TDK. Fuer automatische Bourns-Bestueckung ist die Pastenschablone anzupassen. Die Bauteile sind elektrisch nicht identisch.
 
@@ -266,6 +266,26 @@ Der gemeinsame ACT45B/SRF0504-Footprint hat Kupferpads fuer beide Gehaeuse, aber
   - ERC: 0.
   - Netzliste: Schaltplan = Platine (129 Bauteile).
   - Keine Inseln in GND, V_IN_A/B, +3V3, LED_OUT, J6-Netzen.
+
+## Rev – RGND/COUT an den High-Side-Schaltern, 12 V, Sicherungen (02.12.2026)
+
+- **Festlegung (Alex):**
+  - Einsatz nur im 12-V-Bordnetz; 24 V entfällt.
+  - Sicherungen 10 A oder 15 A. Gewählt sind 15 A je Eingang, weil jeder Eingang zwei Kanäle à 5 A speist; eine 10-A-Sicherung liefe bei Volllast an der Nenngrenze.
+  - Der Halter 01530008Z ist für Mini-Flachsicherungen bis max. 15 A / 32 V. Das steht im Feld „Description“ von F1/F2 (Schaltplan und Platine).
+- **Neu laut Datenblatt BTS7020-2EPA (Kap. 10):**
+  - **R47/R48: RGND 47 Ω (0603)** zwischen GND-Pin 1 von Q1/Q2 und Masse; neue Netze Net-(Q1-GND)/Net-(Q2-GND).
+    - R47 sitzt rechts unter Q1. Pin 1 ist zwischen den Steuerleitungen von Q1 und PWM_1 eingeschlossen, deshalb läuft die Verbindung (0,2 mm) unten um R42/PWM_1 herum. Das ist unkritisch, weil RGND nur den Ruhe-/Logikstrom führt.
+    - R48 sitzt unter Q2. Beide haben ein GND-Via am anderen Pad.
+  - **C29–C32: COUT 10 nF/50 V X7R (0603)** an OUT_A0, OUT_A1, OUT_B0, OUT_B1, jeweils direkt neben den Ausgangspins in der Ausgangsfläche, mit eigenem GND-Via.
+  - Schaltplan (LED Outputs): RGND waagerecht unter Pin 1, COUT als eigene Zweige mit Label und Notizen.
+  - Neuer Projekt-Footprint `R_0603_RESC1608X60`.
+- Eine überflüssige Verbindung im VS-Viafeld von Q1 (90°-Ecke) ist gelöscht.
+- **Prüfstand:**
+  - ERC 0.
+  - Netzliste Schaltplan = Platine (135 Bauteile).
+  - DRC: 20 Meldungen, 3 Fehler (die bekannten Courtyards R6/Q4, R14/Q11, R14/Q12), 0 offene Verbindungen. Neu ist 1 silk_overlap (Umriss R48 an R20, Bibliotheksgrafik).
+  - Keine Inseln in GND, OUT_A0/A1/B0/B1, V_IN_A/B.
 
 ## Sicherungen
 

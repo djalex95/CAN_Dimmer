@@ -5610,7 +5610,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Sicherungshalter Mini-Flachsicherung (ATM), max. 15 A / 32 V; Bestueckung: Mini-Flachsicherung 15 A (2 Kanaele x 5 A je Eingang)"
 			(at 132.08 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8201,7 +8201,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Sicherungshalter Mini-Flachsicherung (ATM), max. 15 A / 32 V; Bestueckung: Mini-Flachsicherung 15 A (2 Kanaele x 5 A je Eingang)"
 			(at 129.54 53.34 0)
 			(hide yes)
 			(show_name no)
