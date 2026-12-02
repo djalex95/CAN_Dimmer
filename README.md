@@ -357,6 +357,27 @@ Prüfung: DRC `_backup_vor_ki_aenderung/drc_r37.txt`, Netzlistenparität (488 Kn
 
 DRC `_backup_vor_ki_aenderung/drc_r39.txt`: 0 Fehler, 0 offene Verbindungen. Es bleiben dieselben 17 Warnungen wie zuvor (14× Bibliotheks-Silk, 2× silk_over_copper Q1/Y1, U1 lib_footprint_mismatch). Die Zonen nach dem Laden in KiCad neu füllen (B).
 
+## Rev – SMD-Attribute für Bestückungsexport ergänzt (02.12.2026)
+
+- Befund R2-01 aus `REVIEW_KICAD_2026-12-02_R2.md` behoben: 105 PCB-Footprints mit ausschließlich SMD-Kupferpads besitzen jetzt `(attr smd)`.
+- In den 89 betroffenen unterschiedlichen lokalen Bibliotheksdateien ist das Attribut ebenfalls ergänzt; mehrere Bauteile verwenden denselben Footprint. U1s Bibliothekskopie war bereits korrekt.
+- Ausschließlich Attributzeilen ergänzt. Bestehende Kupfergeometrie, Pads, Netze, Platzierung, Schaltplan und Designregeln unverändert; byteweiser Vergleich mit den gesicherten Ausgangsdateien bestätigt dies.
+- Der Positionsexport mit `--smd-only` enthält jetzt 122 statt 17 Bauteile; alle 105 zuvor fehlenden Referenzen sind enthalten.
+- Frischer DRC mit neu gefüllten Zonen und Parität: 0 Fehler, 0 offene Verbindungen, 17 DRC-Warnungen sowie 1 Paritätswarnung. Die U1-Bibliothekswarnung ist verschwunden. Offen bleiben Bestückungsdruck, der nicht gespiegelte B.Cu-Lagenmarker „4“ und C6s Datenblattfeld.
+- Nachweise, Diagnose-Positionsdatei und Sicherungen: `smd_attribute_fix/`. Der Export ist noch keine vollständige Bestückungsfreigabe.
+
+## Rev – BLE-UART: RTS/CTS gekreuzt für Hardware-Flusssteuerung (02.12.2026)
+
+- Grundlage: `REVIEW_BLE_RTS_CTS_HARDWARE_FLOW_CONTROL_2026-12-02.md`. Befund bestätigt: Vorher lag Modul-/RTS (Ausgang) auf PA12 und Modul-/CTS (Eingang) auf PA11. Mit USART1-AF7 wären das Ausgang an Ausgang und Eingang an Eingang gewesen.
+- **Schaltplan:** IC1 Pad 17 /RTS → U3 Pin 44 (PA11, USART1_CTS) und IC1 Pad 16 /CTS → U3 Pin 45 (PA12, USART1_RTS). Dafür sind nur die beiden Drahtzüge umgelegt; die bisherige Drahtkreuzung entfällt. ERC 0.
+- **PCB:**
+  - U3-Pads 44/45 haben ihre Netze getauscht.
+  - BLE_RTS läuft von Pad 17 östlich um die Padspalte 16–14 des Moduls herum (F.Cu, 0,1 mm, innerhalb IC1_Fanout, ohne Via). BLE_CTS geht direkt in die linke Spur.
+  - DRC: 0 Fehler, 0 offene Verbindungen; PCB-Padnetze stimmen mit der Netzliste überein.
+- **Firmware:** USART1 mit Hardware Flow Control RTS/CTS, PA11 = CTS, PA12 = RTS, beide AF7. Die Pinliste in `outputs/can_bom_pinout_20261202/` ist angepasst.
+- **Nebenbei:** Der Lagenmarker „4“ auf B.Cu ist wieder gespiegelt. Das Spiegelattribut war beim Speichern verloren gegangen, wie im Review R2 bemerkt.
+- **Offen:** Prüfung in CubeMX und Hardwaretest der Flusssteuerung in beide Richtungen am Prototyp.
+
 ## Sicherungen
 
 Git-Historie bleibt in `.git` erhalten. Alte lokale Dateihistorie, manuelle Sicherungen und veraltete Berichte liegen ausserhalb des Projekts unter `../KiCadProject-Archiv/`. Neue KiCad-Sicherungen weiterhin verwenden; sie wurden nicht deaktiviert.

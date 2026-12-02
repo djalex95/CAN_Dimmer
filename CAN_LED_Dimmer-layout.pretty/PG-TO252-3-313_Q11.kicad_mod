@@ -260,4 +260,5 @@
 		(layer "F.CrtYd")
 		(uuid "641440e0-b831-40ed-9ea0-3709f22d2493")
 	)
+	(attr smd)
 )
