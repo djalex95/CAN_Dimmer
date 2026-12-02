@@ -348,7 +348,7 @@ Prüfung: DRC `_backup_vor_ki_aenderung/drc_r37.txt`, Netzlistenparität (488 Kn
 
 ### Lagenmarker
 
-- Die Ziffern „1“ bis „4“ stehen als Kupfertext auf F.Cu, In1.Cu, In2.Cu und B.Cu (B.Cu gespiegelt). Sie liegen oben rechts nebeneinander bei x 175,2/177,2/179,2/181,2, y 54,4, Höhe 1,5 mm.
+- Die Ziffern „1“ bis „4“ stehen als Kupfertext auf F.Cu, In1.Cu, In2.Cu und B.Cu (alle gleich orientiert, B.Cu bewusst nicht gespiegelt). Sie liegen oben rechts nebeneinander bei x 175,2/177,2/179,2/181,2, y 54,4, Höhe 1,5 mm.
 - Darum herum liegt die Sperrfläche „Lagenmarker“ (174,0–182,4 × 52,9–55,9) auf allen Lagen: keine Flächen, Bahnen oder Vias. So bleiben die Ziffern auch auf den Innenlagen frei stehen.
 - Die Stelle liegt außerhalb der Antennen-Sperrzone von IC1. Daneben steht der Bestückungsdruck „L1-4“.
 - Prüfung: Im Gerber bzw. Durchlicht muss jede Lage genau ihre Ziffer zeigen.
@@ -375,7 +375,7 @@ DRC `_backup_vor_ki_aenderung/drc_r39.txt`: 0 Fehler, 0 offene Verbindungen. Es 
   - BLE_RTS läuft von Pad 17 östlich um die Padspalte 16–14 des Moduls herum (F.Cu, 0,1 mm, innerhalb IC1_Fanout, ohne Via). BLE_CTS geht direkt in die linke Spur.
   - DRC: 0 Fehler, 0 offene Verbindungen; PCB-Padnetze stimmen mit der Netzliste überein.
 - **Firmware:** USART1 mit Hardware Flow Control RTS/CTS, PA11 = CTS, PA12 = RTS, beide AF7. Die Pinliste in `outputs/can_bom_pinout_20261202/` ist angepasst.
-- **Nebenbei:** Der Lagenmarker „4“ auf B.Cu ist wieder gespiegelt. Das Spiegelattribut war beim Speichern verloren gegangen, wie im Review R2 bemerkt.
+- **Lagenmarker:** „4“ auf B.Cu bleibt bewusst ungespiegelt (Alex), damit alle vier Ziffern in Durchsicht/Gerber gleich orientiert sind. Der Hinweis aus Review R2 ist damit erledigt.
 - **Offen:** Prüfung in CubeMX und Hardwaretest der Flusssteuerung in beide Richtungen am Prototyp.
 
 ## Sicherungen
