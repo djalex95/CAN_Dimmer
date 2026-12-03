@@ -378,6 +378,24 @@ DRC `_backup_vor_ki_aenderung/drc_r39.txt`: 0 Fehler, 0 offene Verbindungen. Es 
 - **Lagenmarker:** „4“ auf B.Cu bleibt bewusst ungespiegelt (Alex), damit alle vier Ziffern in Durchsicht/Gerber gleich orientiert sind. Der Hinweis aus Review R2 ist damit erledigt.
 - **Offen:** Prüfung in CubeMX und Hardwaretest der Flusssteuerung in beide Richtungen am Prototyp.
 
+## Rev – Fehler-LED D22 „ERR“ an PB10 (03.12.2026)
+
+- **Schaltplan** (`MCU - Bluetooth - CAN.kicad_sch`):
+  - U3 Pin 29 / PB10 war unbenutzt; dort sitzt jetzt das Label ERR_LED statt des NC-Flags.
+  - Neuer Zweig unter der DIAG-LED, aufgebaut wie D17/R36: ERR_LED → D22 (rote Chip-LED 0603, wie D16) → R49 1 kΩ (0603) → GND.
+  - ERC 0.
+- **Layout:**
+  - D22 und R49 stehen senkrecht direkt rechts neben U3 in der bisher freien Lücke zwischen den Pins 24–29 und J11. Die Lücke liegt zwischen der VCAP-Bahn (y 73,25) und der BTN4-Bahn (y 76,75).
+  - PB10 führt mit einer 0,2-mm-Bahn auf kurzem Weg mit 45°-Knick zur Anode, die Kathode horizontal zu R49.
+  - R49 hat sein eigenes GND-Via (0,6/0,3) rechts oben bei (171,85/74,35), abseits der +5V-Bahn auf B.Cu.
+  - Kein bestehendes Bauteil und keine bestehende Bahn wurde verschoben.
+- **Bestückungsdruck:**
+  - Beschriftung „D22 ERR“ senkrecht zwischen R49/C16 und J11; R49-Referenz unter dem Bauteil.
+  - C16- und C17-Referenzen sind versetzt. Die J11-Referenz ist ausgeblendet und steckt jetzt im Text „J11 UART“.
+- **Firmware:** PB10 = GPIO_Output, Push-pull, aktiv HIGH, Start LOW. Die Pinliste (MD, CSV und Excel im Projektordner und unter `outputs/`) ist angepasst.
+- **Prüfung:** DRC `_backup_vor_ki_aenderung/drc_r44.txt` mit 0 Fehlern und 0 offenen Verbindungen; dieselben Warnungen wie vorher (14× Bibliotheks-Silk, 2× silk_over_copper, bewusst ungespiegelter Lagenmarker „4“). PCB-Padnetze gegen frische Netzliste: 485 Pads, 0 Abweichungen.
+- **BOM:** +1 rote Chip-LED 0603 (wie D16) und +1 Widerstand 1 kΩ 0603. Die Excel-BOM unter `outputs/` ist noch nicht nachgezogen.
+
 ## Sicherungen
 
 Git-Historie bleibt in `.git` erhalten. Alte lokale Dateihistorie, manuelle Sicherungen und veraltete Berichte liegen ausserhalb des Projekts unter `../KiCadProject-Archiv/`. Neue KiCad-Sicherungen weiterhin verwenden; sie wurden nicht deaktiviert.
