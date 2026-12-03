@@ -9,7 +9,7 @@
 	(paper "A4")
 	(title_block
 		(date "2026-12-03")
-		(rev "0.4")
+		(rev "0.5")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -40109,7 +40109,7 @@
 			)
 		)
 	)
-	(gr_text "Rev 0.4  12/2026"
+	(gr_text "Rev 0.5  12/2026"
 		(at 114.2 56.4 0)
 		(layer "F.SilkS")
 		(uuid "abc9006a-7366-404d-a778-98d4d267c543")

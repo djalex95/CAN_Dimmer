@@ -2,21 +2,16 @@
 
 KiCad-10-Projekt fuer einen vierkanaligen CAN-/Bluetooth-LED-Dimmer.
 
-**Lokaler Layout-Arbeitsstand vom 03.12.2026:** Klemmen zusätzlich vorne beschriftet, Lötstoppstege an Q1/Q2/U4 verbreitert und Bauteilreferenzen geordnet. [Review und aktuelle Vorschau](docs/design/REVIEW_LAYOUT_2026-12-03.md). Fünf neue Schrifthöhenwarnungen betreffen die kleinen Zusatztexte vor J5. Die nachfolgenden Rev.-0.4-Fertigungsdaten enthalten diese Änderungen noch nicht.
+![CAN LED Dimmer – 3D-Ansicht der Oberseite, Rev 0.5](docs/design/assets/pcb_render.png)
 
-![CAN LED Dimmer – 3D-Ansicht der Oberseite](docs/design/assets/pcb_render.png)
+## Aktueller Stand – Rev 0.5, 03.12.2026
 
-## Aktueller Prüfstand – Rev 0.4, 03.12.2026
+**Fertigungsdaten Rev 0.5:** [Gerber- und Bohrdaten als ZIP](manufacturing/2026-12-03_rev05/CAN_LED_Dimmer_Rev05_Gerber.zip) · [Fertigungshinweise](manufacturing/2026-12-03_rev05/README.md). Ersetzt Rev 0.4.
 
-**Bestückungsdruck Rev. 0.4:** Alle 16 Druckwarnungen behoben; der bewusst ungespiegelte Lagenmarker „4“ bleibt erhalten.
-
-**Via-Stand seit Rev. 0.3:** 137 Vias mit 0,45/0,3 mm, 301 Vias mit 0,6/0,3 mm; Review ohne neue blockierende Befunde.
-
-**RJ45 J3/J4 stehen jetzt 1 mm über die rechte Platinenkante.** Die CAN-/Schirmleitungen und der Bestückungsdruck sind angepasst. Platinenmaß und Designregeln bleiben unverändert.
-
-Neue Fehler-LED **D22 mit R49 (1 kΩ)** an **PB10**, aktiv High, ist im Schaltplan und Layout enthalten. ERC: 0 Verstöße. DRC nach Zonenfüllung: 0 Fehler, 0 offene Verbindungen; nur die gewünschte Warnung zum ungespiegelten Lagenmarker „4“ bleibt, separat das C6-Datenblattfeld. RTS/CTS sind für Hardware-Flusssteuerung gekreuzt.
-
-[PCB-Review mit Befunden und Prüfgrenzen](docs/design/REVIEW_SILK_REV04_2026-12-03.md) · [Gerber- und Bohrdaten als ZIP](manufacturing/2026-12-03_rev04/CAN_LED_Dimmer_Rev04_Gerber.zip) · [Fertigungshinweise](manufacturing/2026-12-03_rev04/README.md)
+- Ausgangs-FET-Beschaltung neu platziert: Z-Dioden D7–D10 direkt am FET, Gateführung nur auf F.Cu, COUT C29/C31/C32 versetzt.
+- Klemmen vorne beschriftet, Lötstoppstege an Q1/Q2/U4 verbreitert, Bestückungsdruck geordnet ([Layout-Review](docs/design/REVIEW_LAYOUT_2026-12-03.md)).
+- Vias: 125 × 0,45/0,3 mm, 300 × 0,6/0,3 mm. Fehler-LED D22/R49 an PB10, RTS/CTS für Hardware-Flusssteuerung gekreuzt.
+- ERC 0. DRC: 0 Fehler, 0 offene Verbindungen; 6 Warnungen (5 × Schrifthöhe 0,6 mm der Zusatztexte vor J5, bewusst ungespiegelte Lagenmarker-„4“).
 
 Der Export ist für unbestückte Prototyp-Platinen vorgesehen: **100 × 80 mm, 4 Lagen, 1,6 mm**. Betrieb weiterhin nur im **12-V-Bordnetz**. Die alte „24 V optional“-Notiz im Schaltplan ist keine Freigabe. Für die Bestückung D22/R49 in der bisherigen Einkaufs-BOM ergänzen. Sicherungsangaben (10 A im Schaltplan, 15 A in dieser README) vor Inbetriebnahme konsistent festlegen.
 

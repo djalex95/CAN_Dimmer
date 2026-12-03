@@ -1,0 +1,30 @@
+{
+  "revision": "0.5",
+  "date": "2026-12-03",
+  "tool": "KiCad 10.0.6",
+  "source_sha256": {
+    "CAN LED Dimmer.kicad_pcb": "af4a3e76b5f9440504be4781bae379ec36b81eeb33e9d5950d6604f5da3d51ef",
+    "CAN LED Dimmer.kicad_pro": "a255e210063278f1d8fbce3a4b25f013e7a1f48e5e7a97376d4b52a7c78dc8ee",
+    "CAN LED Dimmer.kicad_dru": "c559e82f6ddfbcbdc8f38f6e552365476534d985104808b98754dd0c256505c6",
+    "CAN LED Dimmer.kicad_sch": "c6d68820ce41020131c8de65223b4a1fd85351c309c41f3ddaec10f8906c4f83",
+    "LED Outputs.kicad_sch": "04fd007758498f47ac125e9d70c73eb4f14a937003472300230795ae1ae41e2c",
+    "MCU - Bluetooth - CAN.kicad_sch": "8b8fcd22985860e9657ca0ef475587d21b2c31fb2da2b2254999c896bf0d065d",
+    "Power Supply.kicad_sch": "3054b9ddbbdf07b56f71c4a106b4b98451b511d8cf9cd5d30ad33304250551dd"
+  },
+  "files_sha256": {
+    "CAN LED Dimmer-B_Cu.gbl": "80e51c127c4cdd4f0158efe37dc8d35e148d71d55ea7511702e21b452124fd15",
+    "CAN LED Dimmer-B_Mask.gbs": "ae3df85b7bc084f9f0d7baa6d83e33af65bf86468700d72e9440982be67e79ec",
+    "CAN LED Dimmer-B_Silkscreen.gbo": "2a80b81c699025980f98d2b5e70ca89b256bd37cdcba64f4f7bfa7c7071e6f03",
+    "CAN LED Dimmer-Edge_Cuts.gm1": "721a546a60eb0eb9c2de05d001e4e041cdca4bad04873095c151f88f8ebb85ec",
+    "CAN LED Dimmer-F_Cu.gtl": "a160df4e69c403c0c82c9d35c79455447dfda197176db3b129280cd61f159992",
+    "CAN LED Dimmer-F_Mask.gts": "121d025c4b448bd5174c5c3ce127f1530c3fc5b18cc9e097d0faecdff0b94282",
+    "CAN LED Dimmer-F_Silkscreen.gto": "3d662abba054d9015b122fd079272aa1921dadd9307f89985da327ac06e6a057",
+    "CAN LED Dimmer-In1_Cu.g1": "48510775cc3a57e1cc6be3add6d062aee8a69488931bd2a4427acc4872bcd940",
+    "CAN LED Dimmer-In2_Cu.g2": "8993309618ad83dc926b7b2e1aa563308f798ded3d1e7271a4524fd59ea75e77",
+    "CAN LED Dimmer-NPTH.drl": "39383ff0136885a9c34b5a164088c405d71cc55a20746b28a68f9cd271d5e439",
+    "CAN LED Dimmer-PTH.drl": "03e6d0bd772a78dd5148f0c743d37a1faa9edbe91c78df949a6311f990db0092",
+    "CAN LED Dimmer-job.gbrjob": "5cd41b60db87787438e603854d776e8536df2a1935aa3c1e07caae2cb9fa1f2f"
+  },
+  "zip_sha256": "1e61bfcf4cc4ec609392470f67423b9488433c2a1646f247ece89113556fa9af",
+  "zip_entries": 12
+}
