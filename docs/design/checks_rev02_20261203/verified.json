@@ -1,0 +1,20 @@
+{
+  "outline_unchanged": true,
+  "pad_numbers_nets_sizes_drills_unchanged": true,
+  "all_other_footprints_unchanged": true,
+  "track_widths_and_vias_unchanged": true,
+  "modified_tracks_45_degree": true,
+  "changed_track_count": 26,
+  "new_track_count": 0,
+  "connectors": {
+    "J3": {
+      "front_coordinate_mm": 196.5011,
+      "overhang_mm": 1.0
+    },
+    "J4": {
+      "front_coordinate_mm": 196.5011,
+      "overhang_mm": 1.0
+    }
+  },
+  "design_rules_unchanged": true
+}

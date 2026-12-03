@@ -2,6 +2,42 @@
 
 KiCad-10-Projekt fuer einen vierkanaligen CAN-/Bluetooth-LED-Dimmer.
 
+![CAN LED Dimmer – 3D-Ansicht der Oberseite](docs/design/assets/pcb_render.png)
+
+## Aktueller Prüfstand – Rev 0.2, 03.12.2026
+
+**RJ45 J3/J4 stehen jetzt 1 mm über die rechte Platinenkante.** Die CAN-/Schirmleitungen und der Bestückungsdruck sind angepasst. Platinenmaß und Designregeln bleiben unverändert.
+
+Neue Fehler-LED **D22 mit R49 (1 kΩ)** an **PB10**, aktiv High, ist im Schaltplan und Layout enthalten. ERC: 0 Verstöße. DRC nach Zonenfüllung: 0 Fehler, 0 offene Verbindungen; bekannte Druck-/Textwarnungen und das C6-Datenblattfeld bleiben dokumentiert. RTS/CTS sind für Hardware-Flusssteuerung gekreuzt.
+
+[PCB-Review mit Befunden und Prüfgrenzen](docs/design/REVIEW_RJ45_REV02_2026-12-03.md) · [Gerber- und Bohrdaten als ZIP](manufacturing/2026-12-03_rev02/CAN_LED_Dimmer_Rev02_Gerber.zip) · [Fertigungshinweise](manufacturing/2026-12-03_rev02/README.md)
+
+Der Export ist für unbestückte Prototyp-Platinen vorgesehen: **100 × 80 mm, 4 Lagen, 1,6 mm**. Betrieb weiterhin nur im **12-V-Bordnetz**. Die alte „24 V optional“-Notiz im Schaltplan ist keine Freigabe. Für die Bestückung D22/R49 in der bisherigen Einkaufs-BOM ergänzen. Sicherungsangaben (10 A im Schaltplan, 15 A in dieser README) vor Inbetriebnahme konsistent festlegen.
+
+<details>
+<summary>Rendering der Unterseite</summary>
+
+![CAN LED Dimmer – Unterseite](docs/design/assets/pcb_bottom.png)
+
+</details>
+
+## Schaltplan
+
+[![Controller, Bluetooth und CAN einschließlich neuer Fehler-LED](docs/design/assets/schematic/CAN%20LED%20Dimmer-MCU%20-%20Bluetooth%20-%20CAN.svg)](docs/design/assets/schematic/CAN%20LED%20Dimmer-MCU%20-%20Bluetooth%20-%20CAN.svg)
+
+[Hierarchieübersicht](docs/design/assets/schematic/CAN%20LED%20Dimmer.svg) · [Controller / Bluetooth / CAN](docs/design/assets/schematic/CAN%20LED%20Dimmer-MCU%20-%20Bluetooth%20-%20CAN.svg) · [Versorgung](docs/design/assets/schematic/CAN%20LED%20Dimmer-Power%20Supply.svg) · [LED-Ausgänge](docs/design/assets/schematic/CAN%20LED%20Dimmer-LED%20Outputs.svg)
+
+<details>
+<summary>Versorgung und Ausgangsstufen anzeigen</summary>
+
+![Versorgung](docs/design/assets/schematic/CAN%20LED%20Dimmer-Power%20Supply.svg)
+
+![LED-Ausgangsstufen](docs/design/assets/schematic/CAN%20LED%20Dimmer-LED%20Outputs.svg)
+
+</details>
+
+Die SVGs sind zoombare Exporte des aktuellen Schaltplans. Vorhandene Textüberlagerungen und historische Beschriftungen sind darin unverändert sichtbar.
+
 ## Projekt oeffnen
 
 `CAN LED Dimmer.kicad_pro` oeffnen. Bibliotheken und 3D-Modelle sind projektlokal ueber `${KIPRJMOD}` eingebunden.
@@ -26,11 +62,15 @@ KiCad-10-Projekt fuer einen vierkanaligen CAN-/Bluetooth-LED-Dimmer.
 
 Zielcontroller: STM32C552RET6 im LQFP64. Bibliotheksaenderungen werden nicht automatisch in bereits platzierte Symbole und Footprints uebernommen. Aktualisierungen gezielt aus den Bibliotheken uebernehmen, danach Verbindungen sowie ERC/DRC pruefen.
 
-Das Projekt ist ein Arbeitsstand, keine Fertigungsfreigabe. Fruehere ERC-/DRC-Ergebnisse gelten nicht automatisch fuer aktuelle Aenderungen. Die Bereinigung hat weder Schaltung noch Layout geaendert.
+Der aktuelle Prototyp-Fertigungsexport und seine Grenzen sind im Review vom 03.12.2026 dokumentiert. Fruehere ERC-/DRC-Ergebnisse gelten nicht automatisch fuer spaetere Aenderungen. Last-, Temperatur- und Transientenpruefungen am bestueckten Prototyp stehen aus.
 
 Vier LED-Kanaele, vorgesehen ca. 5 A je Kanal und 1 kHz PWM; Versorgung **nur 12-V-Bordnetz** (BTS7020-2EPA: VS max. 28 V, TVS SM6T27CA). Sicherungen: Mini-Flachsicherung 15 A je Eingang (Halter 01530008Z, max. 15 A). Transientenfestigkeit, thermische Belastung und Signalqualitaet am fertigen Entwurf verifizieren.
 
 Der gemeinsame ACT45B/SRF0504-Footprint hat Kupferpads fuer beide Gehaeuse, aber Pastenfenster fuer TDK. Fuer automatische Bourns-Bestueckung ist die Pastenschablone anzupassen. Die Bauteile sind elektrisch nicht identisch.
+
+## Historisches Änderungsprotokoll
+
+Die folgenden Abschnitte dokumentieren Zwischenstände. Dort als offen bezeichnete Routingprobleme sind nicht automatisch aktuelle Befunde; maßgebend ist das oben verlinkte Review.
 
 ## Rev – VE.Can-RJ45 statt Klemmen J3/J4 (30.11.2026)
 

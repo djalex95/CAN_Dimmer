@@ -1,0 +1,129 @@
+{
+  "revision": "0.2",
+  "date": "2026-12-03",
+  "tool": "KiCad 10.0.6",
+  "source_sha256": {
+    "CAN LED Dimmer.kicad_dru": "e7a8c6b76592ba8a12285e51d657e90cfa6ef6e4b37531173b94b56a86c9847b",
+    "CAN LED Dimmer.kicad_pcb": "162fe0667efc255e33797d03ee81ca02e2030a0043f3abcd89b536e4c1187f82",
+    "CAN LED Dimmer.kicad_pro": "87b345fde28843256dd8aef8b569e797f4276322b31159116d0879dcc08df226",
+    "CAN LED Dimmer.kicad_sch": "e2c0ad2f785e3f649465a514c23836d69790517b60ea89b0b56f04211889c3be",
+    "LED Outputs.kicad_sch": "e547527cc39b2684c5206cbe89090f6696113996852ebfde1a504ba2438761b8",
+    "MCU - Bluetooth - CAN.kicad_sch": "98deaf8d753fabb4e821cc005973a3da75c9318a8b85bfb7d5446b5181c185e2",
+    "Power Supply.kicad_sch": "4728e23805f9a677ec30bb35c7a597a2f99a90f6aa96e9961c299b34fbd43d15"
+  },
+  "files_sha256": {
+    "CAN LED Dimmer-B_Cu.gbl": "ee9dece95a5a327328912d0586823f04de2bf63ec6bd211a1fd246e3d9f7ccbf",
+    "CAN LED Dimmer-B_Mask.gbs": "a0e43bdb1dff537eb0f7c067657e836273964faa4733ed2164eec282fdc784ca",
+    "CAN LED Dimmer-B_Silkscreen.gbo": "0fbdf8383b130190473e784b6f07343c1ddc6ab306743901f73cac0be0ab5fb2",
+    "CAN LED Dimmer-Edge_Cuts.gm1": "471e981197f832781ce39cf5b1e4725f78cf2dc56750c86cd0851fe3209efe2c",
+    "CAN LED Dimmer-F_Cu.gtl": "c51d57845ae13da10ef43ea71df183e1c0ffed255987561645a1c504ef94c187",
+    "CAN LED Dimmer-F_Mask.gts": "c050e0228c2e18436f68214d8056fe30d13e69421033e681c2455c9fd195b6ff",
+    "CAN LED Dimmer-F_Silkscreen.gto": "6d9c111bb229747476eb320aee8368fde070b7ba7fbb479e443e170252c27409",
+    "CAN LED Dimmer-In1_Cu.g1": "576dd912fff912a65770457865549c559bb9a92cd04e2aafc876620f00d03c2c",
+    "CAN LED Dimmer-In2_Cu.g2": "50aa966bb71d7b5ba87cb3c4122b2a907dab9c4d7087fa4fa93827ba62b3cc6a",
+    "CAN LED Dimmer-job.gbrjob": "19f1d415f559b4764c5e1f14d5ecab29c029469087a324878accff1b806efbc7",
+    "CAN LED Dimmer-NPTH.drl": "082ec32b0c0b67e10ca1f05042554be65f94fea9ad15d45bbb7bca6b5a2c8175",
+    "CAN LED Dimmer-PTH.drl": "115d1e9c1cba824ffca77391b8ff28bedaa577824f5ed8de5b94dcfdb51b9184"
+  },
+  "zip_sha256": "d2c91d9907ab071e2e4d6bdeb5753c919cbccd8e18148435bfaea7ff2915a77e",
+  "commands": [
+    [
+      "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "pcb",
+      "export",
+      "gerbers",
+      "--check-zones",
+      "--layers",
+      "F.Cu,In1.Cu,In2.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,Edge.Cuts",
+      "--subtract-soldermask",
+      "--exclude-value",
+      "-o",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\rj45_overhang_20261203\\dimmer\\manufacturing\\2026-12-03_rev02\\gerbers",
+      "CAN LED Dimmer.kicad_pcb"
+    ],
+    [
+      "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "pcb",
+      "export",
+      "drill",
+      "--format",
+      "excellon",
+      "--drill-origin",
+      "absolute",
+      "--excellon-units",
+      "mm",
+      "--excellon-separate-th",
+      "--generate-report",
+      "--report-path",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\rj45_overhang_20261203\\dimmer\\manufacturing\\2026-12-03_rev02\\drill_report.txt",
+      "-o",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\rj45_overhang_20261203\\dimmer\\manufacturing\\2026-12-03_rev02\\gerbers",
+      "CAN LED Dimmer.kicad_pcb"
+    ],
+    [
+      "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "sch",
+      "export",
+      "svg",
+      "-o",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\rj45_overhang_20261203\\dimmer\\docs\\design\\assets\\schematic",
+      "CAN LED Dimmer.kicad_sch"
+    ],
+    [
+      "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "pcb",
+      "render",
+      "--width",
+      "1600",
+      "--height",
+      "1200",
+      "--quality",
+      "high",
+      "--background",
+      "opaque",
+      "--rotate",
+      "335,0,20",
+      "-o",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\rj45_overhang_20261203\\dimmer\\docs\\design\\assets\\pcb_render.png",
+      "CAN LED Dimmer.kicad_pcb"
+    ],
+    [
+      "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "pcb",
+      "render",
+      "--width",
+      "1500",
+      "--height",
+      "1100",
+      "--quality",
+      "basic",
+      "--background",
+      "opaque",
+      "--side",
+      "bottom",
+      "-o",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\rj45_overhang_20261203\\dimmer\\docs\\design\\assets\\pcb_bottom.png",
+      "CAN LED Dimmer.kicad_pcb"
+    ]
+  ],
+  "checked": {
+    "outline_unchanged": true,
+    "pad_numbers_nets_sizes_drills_unchanged": true,
+    "all_other_footprints_unchanged": true,
+    "track_widths_and_vias_unchanged": true,
+    "modified_tracks_45_degree": true,
+    "changed_track_count": 26,
+    "new_track_count": 0,
+    "connectors": {
+      "J3": {
+        "front_coordinate_mm": 196.5011,
+        "overhang_mm": 1.0
+      },
+      "J4": {
+        "front_coordinate_mm": 196.5011,
+        "overhang_mm": 1.0
+      }
+    },
+    "design_rules_unchanged": true
+  }
+}
