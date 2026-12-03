@@ -99,8 +99,8 @@
 		(uuid "08bfda4d-bfa4-40d4-a1b7-78e7c09b7351")
 	)
 	(fp_circle
-		(center -4.469703 1.948582)
-		(end -4.249703 1.948582)
+		(center -4.469703 0.948582)
+		(end -4.249703 0.948582)
 		(stroke
 			(width 0)
 			(type default)

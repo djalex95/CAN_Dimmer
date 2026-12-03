@@ -4,15 +4,17 @@ KiCad-10-Projekt fuer einen vierkanaligen CAN-/Bluetooth-LED-Dimmer.
 
 ![CAN LED Dimmer – 3D-Ansicht der Oberseite](docs/design/assets/pcb_render.png)
 
-## Aktueller Prüfstand – Rev 0.3, 03.12.2026
+## Aktueller Prüfstand – Rev 0.4, 03.12.2026
 
-**Via-Stand Rev. 0.3:** 137 Vias mit 0,45/0,3 mm, 301 Vias mit 0,6/0,3 mm; Review ohne neue blockierende Befunde.
+**Bestückungsdruck Rev. 0.4:** Alle 16 Druckwarnungen behoben; der bewusst ungespiegelte Lagenmarker „4“ bleibt erhalten.
+
+**Via-Stand seit Rev. 0.3:** 137 Vias mit 0,45/0,3 mm, 301 Vias mit 0,6/0,3 mm; Review ohne neue blockierende Befunde.
 
 **RJ45 J3/J4 stehen jetzt 1 mm über die rechte Platinenkante.** Die CAN-/Schirmleitungen und der Bestückungsdruck sind angepasst. Platinenmaß und Designregeln bleiben unverändert.
 
-Neue Fehler-LED **D22 mit R49 (1 kΩ)** an **PB10**, aktiv High, ist im Schaltplan und Layout enthalten. ERC: 0 Verstöße. DRC nach Zonenfüllung: 0 Fehler, 0 offene Verbindungen; bekannte Druck-/Textwarnungen und das C6-Datenblattfeld bleiben dokumentiert. RTS/CTS sind für Hardware-Flusssteuerung gekreuzt.
+Neue Fehler-LED **D22 mit R49 (1 kΩ)** an **PB10**, aktiv High, ist im Schaltplan und Layout enthalten. ERC: 0 Verstöße. DRC nach Zonenfüllung: 0 Fehler, 0 offene Verbindungen; nur die gewünschte Warnung zum ungespiegelten Lagenmarker „4“ bleibt, separat das C6-Datenblattfeld. RTS/CTS sind für Hardware-Flusssteuerung gekreuzt.
 
-[PCB-Review mit Befunden und Prüfgrenzen](docs/design/REVIEW_VIAS_REV03_2026-12-03.md) · [Gerber- und Bohrdaten als ZIP](manufacturing/2026-12-03_rev03/CAN_LED_Dimmer_Rev03_Gerber.zip) · [Fertigungshinweise](manufacturing/2026-12-03_rev03/README.md)
+[PCB-Review mit Befunden und Prüfgrenzen](docs/design/REVIEW_SILK_REV04_2026-12-03.md) · [Gerber- und Bohrdaten als ZIP](manufacturing/2026-12-03_rev04/CAN_LED_Dimmer_Rev04_Gerber.zip) · [Fertigungshinweise](manufacturing/2026-12-03_rev04/README.md)
 
 Der Export ist für unbestückte Prototyp-Platinen vorgesehen: **100 × 80 mm, 4 Lagen, 1,6 mm**. Betrieb weiterhin nur im **12-V-Bordnetz**. Die alte „24 V optional“-Notiz im Schaltplan ist keine Freigabe. Für die Bestückung D22/R49 in der bisherigen Einkaufs-BOM ergänzen. Sicherungsangaben (10 A im Schaltplan, 15 A in dieser README) vor Inbetriebnahme konsistent festlegen.
 

@@ -68,16 +68,7 @@
 		(layer "F.SilkS")
 		(uuid "2b2a6639-f4db-4370-8128-945e0edf176b")
 	)
-	(fp_line
-		(start 0.85 0.8469)
-		(end -0.85 0.8469)
-		(stroke
-			(width 0.12)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "9ea76f62-03d3-4e25-941b-b8ba27d07f06")
-	)
+
 	(fp_line
 		(start -0.85 -0.475)
 		(end 0.85 -0.475)

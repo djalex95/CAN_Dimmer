@@ -1,0 +1,137 @@
+{
+  "only_front_silkscreen_graphics_changed": true,
+  "copper_tracks_vias_pads_zones_unchanged": true,
+  "fab_courtyard_geometry_unchanged": true,
+  "back_layer_marker_4_unchanged": true,
+  "design_rules_unchanged": true,
+  "library_non_silkscreen_contents_unchanged": true,
+  "removed_redundant_lines": 13,
+  "moved_pin1_markers": [
+    "Q1",
+    "Q5",
+    "Y1"
+  ],
+  "changes": [
+    {
+      "ref": "R41",
+      "library": "CAN_LED_Dimmer-layout.pretty\\RESC1608X60_R41.kicad_mod",
+      "uuid": "0bb5b920-0be6-4a26-aafb-5629b96985aa",
+      "action": "remove redundant silk segment",
+      "delta_mm": null
+    },
+    {
+      "ref": "R44",
+      "library": "CAN_LED_Dimmer-layout.pretty\\RESC1608X60_R44.kicad_mod",
+      "uuid": "2867e678-dbc8-495f-97bc-6c5334f026d8",
+      "action": "remove redundant silk segment",
+      "delta_mm": null
+    },
+    {
+      "ref": "U4",
+      "library": "CAN_LED_Dimmer-layout.pretty\\VSON-10-EP_U4.kicad_mod",
+      "uuid": "0f8ad9d2-0fdf-4305-8f02-dde644b0e326",
+      "action": "remove redundant silk segment",
+      "delta_mm": null
+    },
+    {
+      "ref": "U4",
+      "library": "CAN_LED_Dimmer-layout.pretty\\VSON-10-EP_U4.kicad_mod",
+      "uuid": "6f1ce11f-e517-40e5-9b58-5ba9af93c66a",
+      "action": "remove redundant silk segment",
+      "delta_mm": null
+    },
+    {
+      "ref": "D3",
+      "library": "CAN_LED_Dimmer-layout.pretty\\SOT95P237X110-3N_D3.kicad_mod",
+      "uuid": "526b402f-77f3-4bb2-bc46-a1b8610651f6",
+      "action": "remove redundant silk segment",
+      "delta_mm": null
+    },
+    {
+      "ref": "D6",
+      "library": "CAN_LED_Dimmer-layout.pretty\\SOT95P237X110-3N_D6.kicad_mod",
+      "uuid": "f036ad4a-6490-4059-8e74-0513cbefce22",
+      "action": "remove redundant silk segment",
+      "delta_mm": null
+    },
+    {
+      "ref": "R3",
+      "library": "CAN_LED_Dimmer-layout.pretty\\RESC1608X60_R3.kicad_mod",
+      "uuid": "6c7aa10f-24fe-42b6-ba30-5451a64350c7",
+      "action": "remove redundant silk segment",
+      "delta_mm": null
+    },
+    {
+      "ref": "R20",
+      "library": "CAN_LED_Dimmer-layout.pretty\\RESC1608X60_R20.kicad_mod",
+      "uuid": "4c5a1b10-6e16-4e28-8837-1fa4a1acea82",
+      "action": "remove redundant silk segment",
+      "delta_mm": null
+    },
+    {
+      "ref": "R16",
+      "library": "CAN_LED_Dimmer-layout.pretty\\RESC1608X60_R16.kicad_mod",
+      "uuid": "ad2eb02b-6876-4ce3-903e-c1701f0a0ade",
+      "action": "remove redundant silk segment",
+      "delta_mm": null
+    },
+    {
+      "ref": "Y1",
+      "library": "CAN_LED_Dimmer-layout.pretty\\OSCCC720X520X130N_7X5X1.3_Y1.kicad_mod",
+      "uuid": "70932ef7-76c5-40e5-8048-986630e73117",
+      "action": "move pin-1 marker",
+      "delta_mm": [
+        0,
+        -1.0
+      ]
+    },
+    {
+      "ref": "C10",
+      "library": "CAN_LED_Dimmer-layout.pretty\\CAPC1608X85_C10.kicad_mod",
+      "uuid": "344a57aa-4fd5-4320-ad83-2e4b35d08885",
+      "action": "remove redundant silk segment",
+      "delta_mm": null
+    },
+    {
+      "ref": "R42",
+      "library": "CAN_LED_Dimmer-layout.pretty\\RESC1608X60_R42.kicad_mod",
+      "uuid": "55757b97-23cf-4ce6-8481-4ec516c6c290",
+      "action": "remove redundant silk segment",
+      "delta_mm": null
+    },
+    {
+      "ref": "Q1",
+      "library": "CAN_LED_Dimmer-layout.pretty\\SOP65P600X114-15T265X400N_Q1.kicad_mod",
+      "uuid": "a38f0369-135a-4413-8c72-729a47d0e2e0",
+      "action": "move pin-1 marker",
+      "delta_mm": [
+        -0.5,
+        0.1
+      ]
+    },
+    {
+      "ref": "C12",
+      "library": "CAN_LED_Dimmer-layout.pretty\\CAPC1608X85_C12.kicad_mod",
+      "uuid": "22bdfc8f-8851-4b8c-bd03-ff63c8171d93",
+      "action": "remove redundant silk segment",
+      "delta_mm": null
+    },
+    {
+      "ref": "D4",
+      "library": "CAN_LED_Dimmer-layout.pretty\\SOT95P237X110-3N_D4.kicad_mod",
+      "uuid": "89282f96-8cfc-4a0d-9908-a898ebf2be8c",
+      "action": "remove redundant silk segment",
+      "delta_mm": null
+    },
+    {
+      "ref": "Q5",
+      "library": "CAN_LED_Dimmer-layout.pretty\\SOT95P237X110-3N_Q5.kicad_mod",
+      "uuid": "1bf37a32-a9fa-4631-99f8-ea6f7fa1f0e4",
+      "action": "move pin-1 marker",
+      "delta_mm": [
+        -0.45,
+        -0.1
+      ]
+    }
+  ]
+}
