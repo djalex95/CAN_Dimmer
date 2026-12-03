@@ -58,16 +58,7 @@
 	(sheetname "MCU - Bluetooth - CAN")
 	(sheetfile "CAN_LED_Dimmer_MCU.kicad_sch")
 	(duplicate_pad_numbers_are_jumpers no)
-	(fp_line
-		(start 0.875 -0.7991)
-		(end -0.875 -0.7991)
-		(stroke
-			(width 0.12)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "7ea05556-68d5-4207-92e9-298b400fd4b5")
-	)
+
 	(fp_line
 		(start 0.875 0.7991)
 		(end -0.875 0.7991)
@@ -179,4 +170,5 @@
 		(layer "F.CrtYd")
 		(uuid "2ef03fb9-032b-4f14-8e15-ff3d205b3663")
 	)
+	(attr smd)
 )

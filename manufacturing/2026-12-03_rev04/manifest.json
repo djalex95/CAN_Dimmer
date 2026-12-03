@@ -1,0 +1,246 @@
+{
+  "revision": "0.4",
+  "date": "2026-12-03",
+  "tool": "KiCad 10.0.6",
+  "source_sha256": {
+    "CAN LED Dimmer.kicad_dru": "e7a8c6b76592ba8a12285e51d657e90cfa6ef6e4b37531173b94b56a86c9847b",
+    "CAN LED Dimmer.kicad_pcb": "a3e4327c728528687a2f1da671d1505ee12ce8a5b8419f0fca6d765072475520",
+    "CAN LED Dimmer.kicad_pro": "a255e210063278f1d8fbce3a4b25f013e7a1f48e5e7a97376d4b52a7c78dc8ee",
+    "CAN LED Dimmer.kicad_sch": "ee4a9926c1178659b59880e5a23032d9a7b63f1b13c4dd38bc6f74f82963c378",
+    "LED Outputs.kicad_sch": "18856c253ff1255e16dbeb58e55339c0adf22ba5fc80434eb9e6a84402e9a34b",
+    "MCU - Bluetooth - CAN.kicad_sch": "e717d41bc23ff51d0064d9ea027cf80a9ba9a78a65adfe14dbcbfe2f7c42a079",
+    "Power Supply.kicad_sch": "c573cc14098109637ab032d962640c99cd5eb1db387bc9a6b6342f417759a74c"
+  },
+  "files_sha256": {
+    "CAN LED Dimmer-B_Cu.gbl": "9985ce9c63c99c14ac46098d8c53b87ac6cc141e54d68d32fc39c3177691b09b",
+    "CAN LED Dimmer-B_Mask.gbs": "dac5cdc850005a7c2997d6713db9bcc04abbabbf8e03043e8ae96bcb518be393",
+    "CAN LED Dimmer-B_Silkscreen.gbo": "5fac9fac558bcf850c45a75d4957b7ebc4c27ba91b5221de519e88b4daa2d0b4",
+    "CAN LED Dimmer-Edge_Cuts.gm1": "610e5d79e6c7e8db6d72b08f5fe3d55fb00ca14cf3fed3e81161ad5506a776a9",
+    "CAN LED Dimmer-F_Cu.gtl": "3c3aa84d115d98cccef720778b5f1c8b3adb301b6f55b9e47e814b3e6d50cad5",
+    "CAN LED Dimmer-F_Mask.gts": "b533bc7708a62551a55ce23c18bb2d8cdc731c12d46190c993157fa4d53c0230",
+    "CAN LED Dimmer-F_Silkscreen.gto": "0114d56d5c59bc692a222344d21225ca95fbb052a53cde260595c2504ea769a0",
+    "CAN LED Dimmer-In1_Cu.g1": "890ac54fc016810a4b846d0712d56b1b3d9e280b1c292e3c3bc15ecf38c94ac2",
+    "CAN LED Dimmer-In2_Cu.g2": "e2f0e5cdd07a04d6316ee335160051e772b02ac31f2ffb085ad856c3a15c8511",
+    "CAN LED Dimmer-job.gbrjob": "5a6466ad2f46135f880c5744d61571ad5f72a3ac1f7c16e241db3c18be583bc3",
+    "CAN LED Dimmer-NPTH.drl": "ad545079a5f4d158b6593303a1a9654d1319efc0cc39dba37e18b62605b37ab6",
+    "CAN LED Dimmer-PTH.drl": "2241a30792e6487a907a1688e8652cf37d489bd25164e33ef055dc6665ad3824"
+  },
+  "zip_sha256": "814402a4c3387d9472d96cd1ac61da0fbcb9bddba3e02ed2f8dfc6c47329b88d",
+  "commands": [
+    [
+      "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "pcb",
+      "export",
+      "gerbers",
+      "--check-zones",
+      "--layers",
+      "F.Cu,In1.Cu,In2.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,Edge.Cuts",
+      "--subtract-soldermask",
+      "--exclude-value",
+      "-o",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\silk_rev04\\manufacturing\\2026-12-03_rev04\\gerbers",
+      "CAN LED Dimmer.kicad_pcb"
+    ],
+    [
+      "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "pcb",
+      "export",
+      "drill",
+      "--format",
+      "excellon",
+      "--drill-origin",
+      "absolute",
+      "--excellon-units",
+      "mm",
+      "--excellon-separate-th",
+      "--generate-report",
+      "--report-path",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\silk_rev04\\manufacturing\\2026-12-03_rev04\\drill_report.txt",
+      "-o",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\silk_rev04\\manufacturing\\2026-12-03_rev04\\gerbers",
+      "CAN LED Dimmer.kicad_pcb"
+    ],
+    [
+      "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "sch",
+      "export",
+      "svg",
+      "-o",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\silk_rev04\\docs\\design\\assets\\schematic",
+      "CAN LED Dimmer.kicad_sch"
+    ],
+    [
+      "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "pcb",
+      "render",
+      "--width",
+      "1600",
+      "--height",
+      "1200",
+      "--quality",
+      "high",
+      "--background",
+      "opaque",
+      "--rotate",
+      "335,0,20",
+      "-o",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\silk_rev04\\docs\\design\\assets\\pcb_render.png",
+      "CAN LED Dimmer.kicad_pcb"
+    ],
+    [
+      "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "pcb",
+      "render",
+      "--width",
+      "1500",
+      "--height",
+      "1100",
+      "--quality",
+      "basic",
+      "--background",
+      "opaque",
+      "--side",
+      "bottom",
+      "-o",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\silk_rev04\\docs\\design\\assets\\pcb_bottom.png",
+      "CAN LED Dimmer.kicad_pcb"
+    ]
+  ],
+  "checked": {
+    "only_front_silkscreen_graphics_changed": true,
+    "copper_tracks_vias_pads_zones_unchanged": true,
+    "fab_courtyard_geometry_unchanged": true,
+    "back_layer_marker_4_unchanged": true,
+    "design_rules_unchanged": true,
+    "library_non_silkscreen_contents_unchanged": true,
+    "removed_redundant_lines": 13,
+    "moved_pin1_markers": [
+      "Q1",
+      "Q5",
+      "Y1"
+    ],
+    "changes": [
+      {
+        "ref": "R41",
+        "library": "CAN_LED_Dimmer-layout.pretty\\RESC1608X60_R41.kicad_mod",
+        "uuid": "0bb5b920-0be6-4a26-aafb-5629b96985aa",
+        "action": "remove redundant silk segment",
+        "delta_mm": null
+      },
+      {
+        "ref": "R44",
+        "library": "CAN_LED_Dimmer-layout.pretty\\RESC1608X60_R44.kicad_mod",
+        "uuid": "2867e678-dbc8-495f-97bc-6c5334f026d8",
+        "action": "remove redundant silk segment",
+        "delta_mm": null
+      },
+      {
+        "ref": "U4",
+        "library": "CAN_LED_Dimmer-layout.pretty\\VSON-10-EP_U4.kicad_mod",
+        "uuid": "0f8ad9d2-0fdf-4305-8f02-dde644b0e326",
+        "action": "remove redundant silk segment",
+        "delta_mm": null
+      },
+      {
+        "ref": "U4",
+        "library": "CAN_LED_Dimmer-layout.pretty\\VSON-10-EP_U4.kicad_mod",
+        "uuid": "6f1ce11f-e517-40e5-9b58-5ba9af93c66a",
+        "action": "remove redundant silk segment",
+        "delta_mm": null
+      },
+      {
+        "ref": "D3",
+        "library": "CAN_LED_Dimmer-layout.pretty\\SOT95P237X110-3N_D3.kicad_mod",
+        "uuid": "526b402f-77f3-4bb2-bc46-a1b8610651f6",
+        "action": "remove redundant silk segment",
+        "delta_mm": null
+      },
+      {
+        "ref": "D6",
+        "library": "CAN_LED_Dimmer-layout.pretty\\SOT95P237X110-3N_D6.kicad_mod",
+        "uuid": "f036ad4a-6490-4059-8e74-0513cbefce22",
+        "action": "remove redundant silk segment",
+        "delta_mm": null
+      },
+      {
+        "ref": "R3",
+        "library": "CAN_LED_Dimmer-layout.pretty\\RESC1608X60_R3.kicad_mod",
+        "uuid": "6c7aa10f-24fe-42b6-ba30-5451a64350c7",
+        "action": "remove redundant silk segment",
+        "delta_mm": null
+      },
+      {
+        "ref": "R20",
+        "library": "CAN_LED_Dimmer-layout.pretty\\RESC1608X60_R20.kicad_mod",
+        "uuid": "4c5a1b10-6e16-4e28-8837-1fa4a1acea82",
+        "action": "remove redundant silk segment",
+        "delta_mm": null
+      },
+      {
+        "ref": "R16",
+        "library": "CAN_LED_Dimmer-layout.pretty\\RESC1608X60_R16.kicad_mod",
+        "uuid": "ad2eb02b-6876-4ce3-903e-c1701f0a0ade",
+        "action": "remove redundant silk segment",
+        "delta_mm": null
+      },
+      {
+        "ref": "Y1",
+        "library": "CAN_LED_Dimmer-layout.pretty\\OSCCC720X520X130N_7X5X1.3_Y1.kicad_mod",
+        "uuid": "70932ef7-76c5-40e5-8048-986630e73117",
+        "action": "move pin-1 marker",
+        "delta_mm": [
+          0,
+          -1.0
+        ]
+      },
+      {
+        "ref": "C10",
+        "library": "CAN_LED_Dimmer-layout.pretty\\CAPC1608X85_C10.kicad_mod",
+        "uuid": "344a57aa-4fd5-4320-ad83-2e4b35d08885",
+        "action": "remove redundant silk segment",
+        "delta_mm": null
+      },
+      {
+        "ref": "R42",
+        "library": "CAN_LED_Dimmer-layout.pretty\\RESC1608X60_R42.kicad_mod",
+        "uuid": "55757b97-23cf-4ce6-8481-4ec516c6c290",
+        "action": "remove redundant silk segment",
+        "delta_mm": null
+      },
+      {
+        "ref": "Q1",
+        "library": "CAN_LED_Dimmer-layout.pretty\\SOP65P600X114-15T265X400N_Q1.kicad_mod",
+        "uuid": "a38f0369-135a-4413-8c72-729a47d0e2e0",
+        "action": "move pin-1 marker",
+        "delta_mm": [
+          -0.5,
+          0.1
+        ]
+      },
+      {
+        "ref": "C12",
+        "library": "CAN_LED_Dimmer-layout.pretty\\CAPC1608X85_C12.kicad_mod",
+        "uuid": "22bdfc8f-8851-4b8c-bd03-ff63c8171d93",
+        "action": "remove redundant silk segment",
+        "delta_mm": null
+      },
+      {
+        "ref": "D4",
+        "library": "CAN_LED_Dimmer-layout.pretty\\SOT95P237X110-3N_D4.kicad_mod",
+        "uuid": "89282f96-8cfc-4a0d-9908-a898ebf2be8c",
+        "action": "remove redundant silk segment",
+        "delta_mm": null
+      },
+      {
+        "ref": "Q5",
+        "library": "CAN_LED_Dimmer-layout.pretty\\SOT95P237X110-3N_Q5.kicad_mod",
+        "uuid": "1bf37a32-a9fa-4631-99f8-ea6f7fa1f0e4",
+        "action": "move pin-1 marker",
+        "delta_mm": [
+          -0.45,
+          -0.1
+        ]
+      }
+    ]
+  }
+}

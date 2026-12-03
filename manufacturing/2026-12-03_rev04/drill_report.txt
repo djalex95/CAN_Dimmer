@@ -1,0 +1,35 @@
+Drill report for CAN LED Dimmer.kicad_pcb
+Created on 2026-12-03T12:33:43
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  In1.Cu                    in1
+    L3 :  In2.Cu                    in2
+    L4 :  B.Cu                      back
+
+
+Drill file 'CAN LED Dimmer-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (438 holes))
+    T2  0.890mm  0.0350"  (16 holes))
+    T3  1.000mm  0.0394"  (3 holes))
+    T4  1.270mm  0.0500"  (4 holes))
+    T5  1.300mm  0.0512"  (24 holes))
+    T6  1.400mm  0.0551"  (5 holes))
+    T7  1.570mm  0.0618"  (4 holes))
+
+    Total plated holes count 494
+
+
+Drill file 'CAN LED Dimmer-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  0.889mm  0.0350"  (6 holes))
+    T2  2.375mm  0.0935"  (8 holes))
+    T3  3.200mm  0.1260"  (4 holes))
+    T4  3.250mm  0.1280"  (4 holes))
+    T5  3.785mm  0.1490"  (2 holes))
+
+    Total unplated holes count 24

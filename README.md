@@ -1,47 +1,463 @@
 # CAN LED Dimmer
 
-Vierkanaliger LED-Dimmer mit CAN-Bus und Bluetooth LE, entwickelt in KiCad 10.
+KiCad-10-Projekt fuer einen vierkanaligen CAN-/Bluetooth-LED-Dimmer.
 
-## Eckdaten
+![CAN LED Dimmer – 3D-Ansicht der Oberseite](docs/design/assets/pcb_render.png)
 
-- 4 LED-KanÃ¤le mit je etwa 5 A, PWM 1 kHz (strombegrenzte LED-Streifen als Last angenommen)
-- Versorgung 12 V nominal, 24 V optional; zwei Eingangszweige mit je 10-A-Sicherung und TVS-Schutz
-- Steuerung: STM32G0B1CEU6 (UFQFPN48, 7 x 7 mm, 512 KB Flash) mit externem 8-MHz-Quarz
-- Kommunikation: CAN (TLT9251VLE, externe Terminierung) und Bluetooth LE (WÃ¼rth Proteus-IV 2621011024000)
-- High-Side-Schalter BTS70202 (je zwei KanÃ¤le) mit Stromdiagnose, P-Kanal-MOSFETs fÃ¼r die Lastzweige
-- Spannungsversorgung: LM5166X (5 V) und NCP730 (3,3 V)
-- 4 TastereingÃ¤nge (J5), EEPROM M24C04, Programmierung Ã¼ber Tag-Connect TC2030 (J1, J2)
-- Platine 100 Ã— 75 mm, 4 Lagen, 1,6 mm, nur Oberseite bestÃ¼ckt, vier Montagebohrungen Ã˜ 3,2 mm
+## Aktueller Prüfstand – Rev 0.4, 03.12.2026
 
-## Aufbau des Projekts
+**Bestückungsdruck Rev. 0.4:** Alle 16 Druckwarnungen behoben; der bewusst ungespiegelte Lagenmarker „4“ bleibt erhalten.
+
+**Via-Stand seit Rev. 0.3:** 137 Vias mit 0,45/0,3 mm, 301 Vias mit 0,6/0,3 mm; Review ohne neue blockierende Befunde.
+
+**RJ45 J3/J4 stehen jetzt 1 mm über die rechte Platinenkante.** Die CAN-/Schirmleitungen und der Bestückungsdruck sind angepasst. Platinenmaß und Designregeln bleiben unverändert.
+
+Neue Fehler-LED **D22 mit R49 (1 kΩ)** an **PB10**, aktiv High, ist im Schaltplan und Layout enthalten. ERC: 0 Verstöße. DRC nach Zonenfüllung: 0 Fehler, 0 offene Verbindungen; nur die gewünschte Warnung zum ungespiegelten Lagenmarker „4“ bleibt, separat das C6-Datenblattfeld. RTS/CTS sind für Hardware-Flusssteuerung gekreuzt.
+
+[PCB-Review mit Befunden und Prüfgrenzen](docs/design/REVIEW_SILK_REV04_2026-12-03.md) · [Gerber- und Bohrdaten als ZIP](manufacturing/2026-12-03_rev04/CAN_LED_Dimmer_Rev04_Gerber.zip) · [Fertigungshinweise](manufacturing/2026-12-03_rev04/README.md)
+
+Der Export ist für unbestückte Prototyp-Platinen vorgesehen: **100 × 80 mm, 4 Lagen, 1,6 mm**. Betrieb weiterhin nur im **12-V-Bordnetz**. Die alte „24 V optional“-Notiz im Schaltplan ist keine Freigabe. Für die Bestückung D22/R49 in der bisherigen Einkaufs-BOM ergänzen. Sicherungsangaben (10 A im Schaltplan, 15 A in dieser README) vor Inbetriebnahme konsistent festlegen.
+
+<details>
+<summary>Rendering der Unterseite</summary>
+
+![CAN LED Dimmer – Unterseite](docs/design/assets/pcb_bottom.png)
+
+</details>
+
+## Schaltplan
+
+[![Controller, Bluetooth und CAN einschließlich neuer Fehler-LED](docs/design/assets/schematic/CAN%20LED%20Dimmer-MCU%20-%20Bluetooth%20-%20CAN.svg)](docs/design/assets/schematic/CAN%20LED%20Dimmer-MCU%20-%20Bluetooth%20-%20CAN.svg)
+
+[Hierarchieübersicht](docs/design/assets/schematic/CAN%20LED%20Dimmer.svg) · [Controller / Bluetooth / CAN](docs/design/assets/schematic/CAN%20LED%20Dimmer-MCU%20-%20Bluetooth%20-%20CAN.svg) · [Versorgung](docs/design/assets/schematic/CAN%20LED%20Dimmer-Power%20Supply.svg) · [LED-Ausgänge](docs/design/assets/schematic/CAN%20LED%20Dimmer-LED%20Outputs.svg)
+
+<details>
+<summary>Versorgung und Ausgangsstufen anzeigen</summary>
+
+![Versorgung](docs/design/assets/schematic/CAN%20LED%20Dimmer-Power%20Supply.svg)
+
+![LED-Ausgangsstufen](docs/design/assets/schematic/CAN%20LED%20Dimmer-LED%20Outputs.svg)
+
+</details>
+
+Die SVGs sind zoombare Exporte des aktuellen Schaltplans. Vorhandene Textüberlagerungen und historische Beschriftungen sind darin unverändert sichtbar.
+
+## Projekt oeffnen
+
+`CAN LED Dimmer.kicad_pro` oeffnen. Bibliotheken und 3D-Modelle sind projektlokal ueber `${KIPRJMOD}` eingebunden.
+
+## Dateien
 
 | Datei / Ordner | Inhalt |
 |---|---|
-| `CAN LED Dimmer.kicad_pro` | Projektdatei, hier Ã¶ffnen |
-| `CAN LED Dimmer.kicad_sch` | Schaltplan-Ãœbersicht (hierarchisch) |
-| `CAN_LED_Dimmer_MCU.kicad_sch` | Blatt MCU, Bluetooth, CAN |
-| `CAN_LED_Dimmer_2.kicad_sch` | Blatt Spannungsversorgung |
-| `CAN_LED_Dimmer_3.kicad_sch` | Blatt LED-AusgÃ¤nge |
-| `CAN LED Dimmer.kicad_pcb` | Platinenlayout |
-| `CAN LED Dimmer-eagle-import.kicad_sym` | Symbolbibliothek (aus Eagle/Fusion importiert) |
-| `CAN_LED_Dimmer-layout.pretty` | angepasste Footprint-Varianten fÃ¼r dieses Layout |
-| `3dmodels/` | 3D-Modelle, Herkunft siehe `3dmodels/README-3D.md` |
+| CAN LED Dimmer.kicad_sch | Hauptblatt / Hierarchie |
+| MCU - Bluetooth - CAN.kicad_sch | Controller und Kommunikation |
+| Power Supply.kicad_sch | Spannungsversorgung |
+| LED Outputs.kicad_sch | Ausgangsstufen |
+| CAN LED Dimmer.kicad_pcb | Aktueller Layoutstand |
+| CAN LED Dimmer.kicad_dru | Benutzerdefinierte Designregeln |
+| CAN LED Dimmer-eagle-import.kicad_sym | Bauteilbibliothek, aus Import weiterentwickelt |
+| CAN_LED_Dimmer-MCU.kicad_sym | STM32C552RET6_GROUPED |
+| CAN_LED_Dimmer-layout.pretty | Projekt-Footprints |
+| 3dmodels | Modelle fuer Platine und Bibliotheks-Footprints |
+| sym-lib-table / fp-lib-table | Bibliothekszuordnungen |
 
-Alle Bibliotheken und 3D-Modelle liegen im Projekt und sind Ã¼ber `${KIPRJMOD}` eingebunden. Nach dem Klonen reicht eine KiCad-10-Installation, es mÃ¼ssen keine Bibliothekspfade angepasst werden.
+## Weiterbearbeitung
 
-## Ã–ffnen
+Zielcontroller: STM32C552RET6 im LQFP64. Bibliotheksaenderungen werden nicht automatisch in bereits platzierte Symbole und Footprints uebernommen. Aktualisierungen gezielt aus den Bibliotheken uebernehmen, danach Verbindungen sowie ERC/DRC pruefen.
 
-1. Repository klonen oder als ZIP herunterladen.
-2. In KiCad 10 die Datei `CAN LED Dimmer.kicad_pro` Ã¶ffnen.
+Der aktuelle Prototyp-Fertigungsexport und seine Grenzen sind im Review vom 03.12.2026 dokumentiert. Fruehere ERC-/DRC-Ergebnisse gelten nicht automatisch fuer spaetere Aenderungen. Last-, Temperatur- und Transientenpruefungen am bestueckten Prototyp stehen aus.
 
-## Stand
+Vier LED-Kanaele, vorgesehen ca. 5 A je Kanal und 1 kHz PWM; Versorgung **nur 12-V-Bordnetz** (BTS7020-2EPA: VS max. 28 V, TVS SM6T27CA). Sicherungen: Mini-Flachsicherung 15 A je Eingang (Halter 01530008Z, max. 15 A). Transientenfestigkeit, thermische Belastung und Signalqualitaet am fertigen Entwurf verifizieren.
 
-Arbeitsstand, noch keine Fertigungsfreigabe:
+Der gemeinsame ACT45B/SRF0504-Footprint hat Kupferpads fuer beide Gehaeuse, aber Pastenfenster fuer TDK. Fuer automatische Bourns-Bestueckung ist die Pastenschablone anzupassen. Die Bauteile sind elektrisch nicht identisch.
 
-- Layout vollstÃ¤ndig geroutet, DRC zuletzt ohne Fehler und offene Verbindungen; bekannte Bibliotheks- und Silkscreen-Warnungen sind noch offen.
-- ERC hat noch offene Meldungen, vor allem durch importierte Pin-Typen.
-- Strombelastbarkeit, Thermik bei viermal 5 A und Schaltflanken sind am Prototyp zu prÃ¼fen.
-- Lagenaufbau und Kupferdicke sind mit dem Hersteller festzulegen.
-- Eingangsschutz fÃ¼r 24 V und Transienten ist bewusst zurÃ¼ckgestellt.
+## Historisches Änderungsprotokoll
 
-Historische Reviews, Zwischenstände und unbenutzte Importdateien wurden separat außerhalb des Projektordners archiviert. Die aktive Footprint-Bibliothek ist `CAN_LED_Dimmer-layout.pretty`.
+Die folgenden Abschnitte dokumentieren Zwischenstände. Dort als offen bezeichnete Routingprobleme sind nicht automatisch aktuelle Befunde; maßgebend ist das oben verlinkte Review.
+
+## Rev – VE.Can-RJ45 statt Klemmen J3/J4 (30.11.2026)
+
+**Aktueller Stand:** Platine 100 × 80 mm (vorher 100 × 75 mm, nach unten verlängert). CAN-Anschluss wie bei der CAN-Relaiskarte über zwei RJ45-Buchsen (VE.Can, Victron).
+
+### Änderungen
+- **Schaltplan (MCU - Bluetooth - CAN):** J3/J4 (TBP02R2-381-02BE) ersetzt durch RJ45 `RJ45_8P8C` (Amphenol RJHSE-5380, ohne Magnetics), Symbol aus der Relaiskarte in `CAN LED Dimmer-eagle-import.kicad_sym` übernommen (SHIELD-Pin seitlich versetzt, damit kein Pinname überlappt). Belegung VE.Can: Pin 7 = CAN-H, Pin 8 = CAN-L, Pin 3 = GND, Pins 1/2/4/5/6 offen (NC). J3/J4 parallel zum Durchschleifen. Symbol-UUIDs von J3/J4 beibehalten.
+- **Schirm:** neues Netz `CAN_SHIELD`, R46 1 MΩ ∥ C25 4,7 nF/100 V (0603) auf GND – wie Relaiskarte (R8/C19).
+- **Layout:** Footprint `RJ45_Amphenol_RJHSE5380` und 3D-Modell `RJHSE5380_kicad.step` aus der Relaiskarte übernommen. J3 (187,0/66,25) und J4 (187,0/86,05), Rotation −90°, Öffnung nach Osten bündig zur Platinenkante.
+- **CAN-Routing:** L1 → J3 als Paar auf F.Cu (0,25 mm), Zuführung zu Pin 7/8 von unten. CAN-H weiter auf F.Cu zu J4, CAN-L über die Durchkontaktierung von J3 auf B.Cu zu J4 – die topologisch unvermeidbare Kreuzung liegt im Lagenwechsel (wie Relaiskarte). Schirmpads beider Buchsen auf B.Cu verbunden (Bahn vor den Kontaktreihen, Geometrie wie Relaiskarte), Anbindung an R46/C25 links unter J4.
+- **Platine +5 mm:** Unterkante 127,5 → 132,5 mm, untere Befestigungs-Sperrflächen und alle GND-Flächen mitgezogen, J6 (Versorgung) samt Stitching-Vias um 5 mm nach unten, Zonen J6-1.1/J6-4.1 angepasst. Neue GND-Stitching-Vias im unteren Streifen.
+- **J5 (Taster BTN1–4) an die Südkante** (123,7/128,6, Öffnung nach Süden) – an der Ostkante ist neben zwei RJ45 und J6 kein Platz mehr. Der komplette Eingangsblock (Serien-R R28–R31, Pull-ups R24–R27, C11–C14, ESD D5/D6/D4/D3) sitzt direkt darüber, je Kanal eine Spalte, lokal fertig geroutet; +3V3 als Schiene oberhalb.
+- Bestückungsdruck: „VE.Can“ zwischen den Buchsen, Rückseite „H7 L8 G3“ und Pinbezeichnungen BTN1…GND unter J5, Legende links neben J5. U2-Referenz verschoben.
+
+### Nicht umgesetzt / offen
+- **GPIO_BTN1–4 und +3V3 zum Eingangsblock sind noch nicht geroutet** (Luftlinien zum MCU, Pins 20–23). Vorher waren die GPIO-Leitungen ebenfalls offen, die +3V3-Zuführung ist neu offen.
+- Referenzen der 0603-Teile und der BAV99 im Eingangsblock nur auf F.Fab (zu dicht für Bestückungsdruck), stattdessen Legende auf F.Silkscreen. Footprint-Grafiken von BAV99 und C berühren sich (5 silk_overlap-Warnungen).
+- **Schaltplanfehler (vorbestehend):** Das Label `<NO NET>` verbindet GPIO_BTN3 (R26/R30/C13/D4, U3 Pin 22) mit U3 Pin 39 und U1 Pin 7. Bitte prüfen und eigenes Netz `GPIO_BTN3` vergeben.
+- DRC: in den geänderten Bereichen keine Freiraum-/Kurzschlussfehler; die übrigen Meldungen (u. a. DSEL_B/IS_B_ADC-Kurzschluss, Courtyard-Überlappungen, C1 fehlt im Layout) bestanden schon vorher. ERC unverändert gegenüber Vorstand.
+
+## Rev – VIN A/B an den High-Side-Treibern getauscht (30.11.2026)
+
+- **Schaltplan (Alex):** VS (Pin 15) von Q1 jetzt an V_IN_B, von Q2 an V_IN_A. Kanal 1/2 werden damit aus Eingang B (J6 Pin 7/8, F2, Q7) versorgt, Kanal 3/4 aus Eingang A (J6 Pin 1/2, F1, Q8). Achtung Firmware: VIN1_ADC (R37) misst jetzt die Versorgung von Kanal 3/4, VIN2_ADC (R39) die von Kanal 1/2.
+- **Layout:** Pad 15 und Thermal-Vias von Q1/Q2 auf die neuen Netze gesetzt. Die Versorgung läuft wieder über B.Cu-Flächen, jetzt kreuzungsfrei: „Power V_IN_B“ von den Vias an Q7 als ca. 5 mm breiter Streifen (x 141,5–146,6) hoch zu Q1, „Power V_IN_A“ von Q8 nach oben zu Q2. Drei GND-Stitching-Vias bei x 142 entfernt. Keine offenen V_IN-Verbindungen, keine Inseln.
+- **Offen (vorbestehend):** Die DEN_B-Bahn auf In2.Cu (y 103,65) läuft durch die V_IN_B-Vias an Q7 (Kurzschluss im DRC) und ist zu Via (149,3/106,35) nicht fertig; DSEL_B-Bahn zu nah an R39. Beides muss beim Fertigrouten der Q2-Steuerleitungen gelöst werden.
+
+## Rev – Routing SWD/Bluetooth, Polygone 45°, Fehlerbehebungen (01.12.2026)
+
+- **Polygone:** „Power V_IN_A“ und „Power V_IN_B“ (B.Cu) haben nur noch 45°-Fasen statt 90°-Ecken; ein schiefes Segment in der J6-Fläche begradigt.
+- **Schaltplan:** Die drei leeren Labels (`<NO NET>`) entfernt. Netze jetzt `EE_WC` (U1 Pin 7, U3 Pin 39) und `GPIO_BTN3` (U3 Pin 22, R26, R30, C13, D4). Layout entsprechend umbenannt. ERC: nur noch vorbestehende Meldungen.
+- **Designregeln:** Rule Area „IC1_Fanout“ (153,6/55,8 bis 164,0/69,6). Darin gelten für Bahnen und Vias 0,1 mm Bahnbreite und 0,1 mm Abstand (nicht gegenüber Flächen, damit keine Lötstoppbrücken entstehen). Ausserhalb gilt weiter 0,15/0,15. Grund: Die inneren Pads des WIRL-BTLE (1,2-mm-Raster) lassen sich nur mit 0,1-mm-Bahnen zwischen den Pads entflechten. Kein VIPPO/Via-in-Pad nötig; die Fertigung muss 0,1/0,1 mm können.
+- **Routing (F.Cu/In2/B.Cu):**
+  - J2 (SWD zum BLE-Modul IC1): SWDIO, SWCLK, RST und +3V3 (B.Cu zum C9-Via).
+  - Alle benötigten IC1-Pads zum STM32 U3: RX, TX/UART, PA9, RTS, CTS, MODE_0, MODE_1, RST und LED0/LED1 (über In2 weiter zu D15/D16).
+  - J1 (SWD des STM32): SWDIO, SWCLK, NRST, +3V3.
+  - Die U3-Pins 49–51 (links) werden über versetzte Vias angefahren.
+- **C21** (Abblockung U3 Pin 48) gedreht/verschoben auf (157,43/68,40); Topologie +3V3-Via → C21-Pad 2 → Pin 48, GND über eigenes Via. Referenz vom eigenen Umriss weg.
+- **IS_A:** Das vorbestehende Via (147,3/71,0) lag im Pad-Feld von J1 und wurde ersetzt (F.Cu von R18 Pad 2 → Via 143,9/71 → B.Cu nach 147,3/75,35).
+- **Entfernt:** isolierte +3V3/GND-Vias bei x 148/142 im neuen Routing-Kanal. Zwei GND-Vias bei x 163,6 wurden nach x 164,1 versetzt.
+- **Q2-Steuerleitungen:**
+  - Die DEN_B-Bahn auf In2, die durch die V_IN_B-Vias lief (Kurzschluss), ist entfernt.
+  - Ebenso das tote DSEL_B-Stück an R39.
+  - DEN_B, DSEL_B, IN0_B und IN1_B sind dort jetzt als Luftlinien offen und werden beim Routen der Q2-Steuerleitungen neu gezogen.
+- **Tasterblock:** C11–C14 um 0,15 mm und R24–R26 um 0,2 mm nach rechts, gegen sich berührende Bestückungsdruck-Umrisse. R27 bleibt wegen des Courtyards von Q8.
+- **DRC:**
+  - 189 Meldungen (vorher 208), davon 22 Fehler.
+  - Im BLE/SWD-Bereich gibt es keine Freiraum-, Kurzschluss- oder Lötstoppfehler.
+  - Die verbleibenden Fehler bestanden schon vorher:
+    - R19/C2 überlappen (IS_B-Kurzschluss mit GND).
+    - V_MCU-Via an C6 und bei 173,3/89,6.
+    - Courtyards R9/R10, Q12/R14, R5/R1, C4/Y1/C3, Q11/R14, R6/Q4.
+    - Doppel-Via 166/126.
+  - 78 offene Verbindungen (noch nicht geroutet: Tasterblock, I2C, CAN, Q1/Q2-Steuerleitungen u. a.).
+
+## Rev – Entflechtung U3 links/unten: Treiber-Steuerleitungen, PWM, ADC, Quarz (01.12.2026)
+
+- **Geroutet (F.Cu, In2.Cu, B.Cu; 0,15 mm, 45°):**
+  - Q1 ↔ U3: IN0_A, IN1_A, DEN_A, DSEL_A, dazu IS_A (Q1 → R18 und R17).
+  - Q2 ↔ U3: IN0_B, IN1_B, DEN_B, DSEL_B. An Q2 sitzen die Vias in einer Reihe bei x 143,0 (kein Via-in-Pad), an U3 stehen sie versetzt im Bauteilkörper. IS_B ist neu geführt (Q2 → R19, Abzweig zu R20).
+  - PWM_0–PWM_3: U3 → Gate-Widerstand / Pull-down / LED-Vorwiderstand.
+  - Messleitungen IS_A_ADC, IS_B_ADC, VIN1_ADC und VIN2_ADC (U3 → R17, C2/R19, R37/R38, R39/R40).
+  - Quarz: PH0/PH1 kurz auf F.Cu zu Y1/C3/C4; C3 und C4 haben eigene GND-Vias.
+  - BOOT0 → R45.
+- **Entfernt:** die alten, fragmentierten Stücke dieser Netze aus dem Eagle-Import (u. a. Bahn auf In1/GND, Mikrosegmente).
+- **NRST:** Die B.Cu-Bahn endet jetzt an einem Via im U3-Körper (160,70/78,10); von dort geht es auf F.Cu zu Pin 7 und C24. Damit bleibt der Bereich unter den unteren U3-Pins frei.
+- **Platzierung:** C2 von y 106,55 nach 108,85 verschoben. Vorher überlappte C2 Pad 1 (GND) mit R19 Pad 2 (IS_B) – das war der Kurzschluss IS_B/GND im DRC. GND von C2 jetzt über ein eigenes Via.
+- **Abweichungen zur Regel „unter dem Quarz nur OSC“:** F.Cu unter Y1 ist frei. Auf In2/B.Cu laufen einige Signale unter dem Quarz, abgeschirmt durch die durchgehende GND-Lage In1. In2 wird im Bereich der +3V3-Fläche für Signale genutzt (Lage heißt „inner signals“); die +3V3-Fläche bleibt zusammenhängend.
+- **DRC:**
+  - 133 Meldungen (vorher 189), 12 Fehler, alle vorbestehend: V_MCU an C6/U4, Courtyards R9/R10, Q12/R14, R5/R1, C4/Y1/C3, Q11/R14, R6/Q4.
+  - Offene Verbindungen 78 → 33: Taster, I2C, CAN, +3V3-Anbindungen an U3, VCAP, DIAG_LED, LED_IND, +5V/V_MCU-Rest.
+
+## Rev – UART-Debug J11, Routing Rest um U3, +3V3-Einspeisung (01.12.2026)
+
+- **UART-Debug wie auf der Relaiskarte:**
+  - J11, Stiftleiste 1×3, 2,54 mm. Belegung: 1 = GND, 2 = TX (PA2 = USART2_TX), 3 = RX (PA3 = USART2_RX), 3,3-V-Pegel.
+  - Schaltplan: Blatt „MCU – Bluetooth – CAN“, links neben U3, mit Labels `UART_TX`/`UART_RX`.
+  - Layout: rechts neben U3 bei (173/76), Beschriftung „GND TX RX“ und „UART“ im Bestückungsdruck.
+- **Geroutet:**
+  - Taster GPIO_BTN1–4: U3 → B.Cu/In2 → Pull-ups R24–R27.
+  - I2C (SDA/SCL mit R32/R33) und EE_WC zum EEPROM U1.
+  - CAN_TX, CAN_RX, CAN_STBY zum Transceiver U2.
+  - VCAP → C20, DIAG_LED → D17 → R36.
+  - LED_IND_1–4.
+  - UART → J11.
+- **Abblockung an U3:**
+  - Pins 64, 13, 19 und 32 gehen jeweils nur über ihren Kondensator (C22, C23, C16, C17).
+  - Jeder Kondensator hat ein eigenes +3V3-Via zur In2-Fläche.
+  - Die alten I2C/CAN-Stücke (u. a. Vias in Pads) wurden ersetzt.
+- **+3V3-Einspeisung:** B1 (LDO) → C8 → Via → B.Cu → Via in die +3V3-Fläche (In2). Die Fläche war vorher nicht mit dem Regler verbunden. Die Fläche hat zusätzlich eine 45°-Ausbuchtung über dem Via an C8. Die Pull-ups im Tasterblock werden aus diesem Knoten versorgt.
+- **GND-Vias ergänzt:** R40 (Spannungsteiler VIN2) hatte keine Masseverbindung mehr.
+- **DRC:**
+  - 126 Meldungen, 12 Fehler, alle vorbestehend (V_MCU/+5V-Bereich an U4/C6, Courtyards).
+  - Offen sind noch 5 Verbindungen, alle im Bereich +5V/V_MCU am Schaltregler U4 (Eagle-Reste); werden als Nächstes bereinigt.
+  - ERC: 19 Meldungen, alle vorbestehend (vorher 21, PA2/PA3 jetzt beschaltet).
+
+## Rev – Schaltregler nach Relaiskarte, Bündelung Taster/ADC, 45°-Pad-Abgänge (02.12.2026)
+
+- **Kondensatoren LM5166 (U4) und NCP730 (B1), Abgleich mit der Relaiskarte:**
+  - C5: 4,7 µF, jetzt mit 50 V X7R 1206 spezifiziert (Eingang bis 24 V plus Transienten; wie Relaiskarte C1).
+  - **Neu C26: 100 nF 50 V X7R 0603** direkt an VIN (Pin 2), HF-Schleife Pin 2 → C26 → Pin 5/EP kurz auf F.Cu (wie Relaiskarte C2). C5 sitzt dahinter.
+  - C6: 47 µF/1206 → **100 µF/10 V X5R 1210** (TDK C3225X5R1A107M250AC, Footprint aus der Relaiskarte).
+    - Auslegung nach dem Energiepaket-Kriterium der Relaiskarte: Die 300-mA-PFM-Stufe (R23 = 56,2 kΩ bleibt, Lastbedarf hier < 300 mA) hat einen Spitzenstrom von max. 0,825 A.
+    - Daraus folgen rechnerisch ca. 18 µF wirksame Kapazität für ≤ 125 mV Schritt bei 30 V Eingang.
+    - Ein 100-µF-1210 liefert ca. 23 µF wirksam, also ca. 95 mV; das bisherige 47-µF-1206 hätte bei 5 V DC-Bias deutlich weniger gehabt.
+  - C7/C8 (LDO-Ein-/Ausgang): 1 µF → **4,7 µF/25 V X5R 0603** (wie Relaiskarte C4/C5, NCP730-Stabilität).
+  - Neue Footprints in `CAN_LED_Dimmer-layout.pretty`: `C_1210_TDK_C3225`, `C_0603_CAPC1608X85`; 3D-Modell `C_1210_3225Metric.step`.
+- **Layout Schaltregler neu (alle Eagle-Reste der Netze V_MCU, +5V, ILIM entfernt):**
+  - Eingang: Topologie Quelle → C5 → C26 → Pin 2. V_MCU kommt von D1/D2 über einen B.Cu-Stamm (x 173,6, 0,4 mm). EN (Pin 7) wird über die Oberkante von U4 und ein Via auf B.Cu versorgt.
+  - ILIM: Pin 3 → R23 kurz, zwischen den Pads von C26 und C5 hindurch. R23 ist jetzt rechts von C5 senkrecht angeordnet.
+  - Ausgang: I1 → +5V-Fläche → C6 (1210). VOUT-Abgriff (Pin 8) direkt am C6-Pad.
+  - Stamm C6 → C7 → B1. Zweig zum CAN-Transceiver per Via unter C6, B.Cu → C19 → U2 Pin 3.
+  - GND-Vias an C26, C5, C6, R23. Alte GND-Stitching-Vias am alten C5-Platz entfernt.
+  - Sperrfläche: keine fremden Signale mehr unter U4/I1/SW-Knoten.
+- **Tasterleitungen GPIO_BTN1–4 als Bus:**
+  - Vier parallele Bahnen auf In2 (Raster 0,5 mm, 45°) von U3 (Vias neben den Pins 20–23) über einen Kanal westlich des Reglers zum Tasterblock. Je Spalte ein Via unter dem Pull-up R24–R27.
+  - Die +3V3-Versorgung des Tasterblocks läuft parallel zum Bus.
+- **ADC-Leitungen** (IS_A/IS_B/VIN1/VIN2_ADC) neu, über Vias im U3-Körper auf B.Cu zusammengefasst. Lokale Verbindungen R39–R40, R38–R37, R19–C2 auf F.Cu.
+- **+3V3-Einspeisung** (C8-Via → Fläche In2) und +5V-Zweig zum CAN neu und kurz.
+- **45°-Regel an Pads:**
+  - CANL an L1 Pin 3: Der 90°-Knick ist ersetzt; die Bahn läuft senkrecht neben L1 hoch und verlässt Pad 3 unter 45° genau an der Padecke. CANH geht gerade in Pad 4.
+  - Alex hatte CANL in KiCad bereits angepasst; diese Variante ist durch die Eckenvariante ersetzt.
+  - +3V3 an U2/C18 bereinigt.
+  - 53 Null-/Doppelsegmente aus dem Eagle-Import gelöscht, verbliebene 90°-Ecken angefast.
+  - Totes CANL-Via (172/57) entfernt.
+- **Nicht umgesetzt / offen:**
+  - Die Bestückungsdruck-Umrisse von U4 und C26 berühren sich (Bibliotheksgrafik).
+  - Die übrigen Bestückungsdruck-Meldungen (vorbestehend) folgen im nächsten Schritt.
+  - Ecken an Vias (BLE_LED0/1, V_IN_A) sind belassen.
+- **DRC:**
+  - 92 Meldungen, 7 Fehler, alle vorbestehend: Courtyards R9/R10, Q12/R14, R5/R1, C4/Y1/C3, Q11/R14, R6/Q4. Keine Freiraum- oder Kurzschlussfehler.
+  - **0 offene Verbindungen.**
+  - ERC 19 (unverändert, vorbestehend).
+
+## Rev – Eingangs-Leistungspolygone, Bestückungsdruck (02.12.2026)
+
+- **Eingang J6 → Sicherung → Verpolschutz (beide Zweige):**
+  - Die J6-Flächen (Net-(J6-1.1), Net-(J6-4.1)) gibt es jetzt auf F.Cu **und** B.Cu, deckungsgleich. Die Sicherungen F1/F2 (THT) werden damit über beide Lagen gespeist (10 A).
+  - Den Hals der J6-1.1-Fläche zwischen F1 und J6 von ca. 3,8 mm auf ca. 4,9 mm verbreitert. Die Kanten bleiben 45°.
+- **TVS (D11/D12) und Entkopplungsdioden (D1/D2) an V_IN_A/V_IN_B:**
+  - Bisher hingen sie an langen 0,15–0,18-mm-Bahnen, sodass die TVS praktisch unwirksam waren. Diese Bahnen sind entfernt.
+  - **Neue Flächen** (Priorität 11/12, Kanten 45°):
+    - „Power V_IN_A TVS/D1“ (B.Cu): an „Power V_IN_A“ angeschlossen.
+    - „Power V_IN_B TVS/D2“ (B.Cu) und „Power V_IN_B TVS/D2 top“ (F.Cu): Die F.Cu-Fläche verbindet die Q7-Source-Fläche über den freien Streifen unter Q7 mit D12/D2.
+  - Jedes Anodenpad (D11.2, D12.2, D1.A, D2.A) hat einen 1-mm-Stummel und zwei Vias 0,6/0,3 auf die B.Cu-Fläche.
+  - Die GND-Pads der TVS haben je einen 1-mm-Stummel und zwei GND-Vias.
+  - D13.C ist per Via auf die V_IN_A-Fläche angebunden.
+- **Abtastung VIN2_ADC (R39):** Der Abgriff von V_IN_B an R39.2 geht jetzt kurz nach oben in die Q7-Source-Fläche (vorher über die entfernte TVS-Bahn).
+- **V_MCU-Stamm** (D1/D2 → U4) ab y 91 von B.Cu auf In2 verlegt, damit die B.Cu-Flächen unter J6/F1/F2 frei sind. Das VIN1_ADC-Bündel bleibt unverändert.
+- Doppeltes GND-Via (166/126 auf 166,1/125,75, Bohrung auf Bohrung) entfernt.
+- **Bestückungsdruck:**
+  - 29 Referenzen ohne Überlappung neu platziert, jeweils direkt am eigenen Bauteil: B1, C4, C6, C7, C9, C10, C15, C16, C18–C20, D14, D19, D21, L1, Q5, Q12, R7, R11, R15–R19, R21, R36, R41, R43, R45.
+  - Elf auf dem Kopf stehende Referenzen gedreht (D1, D2, D11, D12, D17, U1, U4, C17, C24, R32, R33), sodass alle waagerecht oder von unten lesbar sind.
+  - Neu: J6-Beschriftung „IN B / GND / IN A“ neben dem Stecker (F.Silkscreen) und je Pinreihe auf der Rückseite (B.Silkscreen, gespiegelt).
+  - Neu: Revisionstext „CAN LED Dimmer Rev 0.1 (12/2026)“ an der Unterkante.
+- **Nicht umgesetzt / offen:**
+  - 14 Hinweise „silk_overlap“ betreffen nur Bauteilumrisse aus der Bibliothek, die sich wegen dichter Platzierung berühren (R24–R26/D3/D4/D6/C12, R2/R3/R41, R7/R42, R15/R16/R44, Q5/D19, Q12/D21, C9/C10, U4/C26/I1). Die Footprint-Grafik wurde bewusst nicht geändert.
+  - 1 Hinweis „silk_over_copper“: Y1-Umriss an C3.2, wird nur von der Maske beschnitten.
+- **DRC:**
+  - 45 Meldungen, 7 Fehler, alle vorbestehend (Courtyards wie zuvor). 23 „lib_footprint_mismatch“ (vorbestehend).
+  - **0 offene Verbindungen**, keine Freiraumfehler.
+  - Keine Inseln in V_IN_A, V_IN_B, GND, J6-1.1 und J6-4.1 (Skriptprüfung der gefüllten Flächen).
+
+## Rev – J6-Flächen neu, Quarz-Lastkondensatoren, Eckenbereinigung (02.12.2026)
+
+- **J6-Flächen neu gezeichnet** (Net-(J6-4.1) „blau“ und Net-(J6-1.1) „orange“, jeweils F.Cu und B.Cu deckungsgleich):
+  - Statt des schmalen Hakens läuft jetzt ein breites Band von der J6-Pinreihe zum Sicherungspin. Blau ist ca. 8,8 mm breit, Orange ca. 6,8 mm; alle Kanten 45°.
+  - Abstände zu den GND-Pins von J6 sowie zu den Vias an R46/C25, D1/D2 (V_MCU) und den GND-Vias jeweils ≥ 0,4 mm. Die Sicherungsbohrungen (NPTH) werden über den Zonenabstand ausgespart.
+  - Die bisher namenlosen Zonen heißen jetzt „Power Net-(J6-4.1)“ und „… bottom“.
+- **Quarz Y1:** C4 lag mitten unter dem 7×5-mm-Quarzgehäuse und war damit nicht bestückbar (Courtyard-Fehler).
+  - C4 sitzt jetzt links neben Pin 1 (Y1 → C4 auf einer Linie). C3 steht senkrecht neben Pin 3 (U3 → C3 → Y1 auf einer Linie).
+  - Beide GND-Pads haben ein eigenes Via.
+  - Die zwei GND-Vias unter dem Quarz sind entfernt (Regel: keine Vias unter dem Quarz).
+  - PH1 läuft jetzt unterhalb des Quarzgehäuses und geht senkrecht in Pin 1.
+  - Damit entfallen die Courtyard-Fehler C4/Y1 und Y1/C3.
+- **Ecken und Kleinstsegmente:**
+  - Gate-Leitungen Q4/Q11 neu gezogen: Q-Gate → R6/R14 → R4/R13 und D10 ohne µm-Segmente. Die Gate-Vias sind um 0,1 mm versetzt, damit B.Cu sauber unter 45° ankommt.
+  - R37-Abgriff (V_IN_A) mit 45°-Fase.
+  - BLE_LED0-Ecke am Via angefast.
+  - Doppelte F/B-Verbinder im V_IN_A-Viafeld (138–140/102–104) gelöscht; die B.Cu-Fläche verbindet die Vias.
+  - Überflüssiger V_IN_B-Stummel an R39 entfernt.
+- **Nicht umgesetzt / offen:**
+  - BLE_LED1: Die 90°-Ecke am Via bleibt, weil neben IC1 Pin 17/18 kein Platz für die Fase ist.
+  - 5 Courtyard-Überlappungen von 0,14–0,19 mm (R9/R10, R5/R1, R6/Q4, R14/Q11, R14/Q12) bleiben. Sie stammen aus der Kanalplatzierung. Ein Verschieben würde die 5-A-Leistungsführung der Kanäle verändern; für die Bestückung ist das unkritisch.
+- **DRC:**
+  - 43 Meldungen, 5 Fehler (die genannten Courtyards).
+  - 0 offene Verbindungen, keine Freiraumfehler.
+  - Keine Inseln in GND, V_IN_A/B, J6-1.1/4.1, PH0/PH1.
+
+## Rev – Leistungsteil, EMV/Masse, DRC/ERC-Bereinigung (02.12.2026)
+
+- **Alex' Änderung übernommen:** Die J6-Flächen auf F.Cu (blau/orange) hast du in KiCad neu gezogen. Die B.Cu-Kopien sind auf deine Umrisse angeglichen.
+- **Leistungsteil:**
+  - **Neu C27/C28: 100 nF 50 V X7R 0603 an VS (Pin 15) von Q1/Q2** (CVS laut Datenblatt BTS7020-2EPA, Kap. 10; fehlte bisher).
+    - Schaltplan: LED Outputs, je eigener Zweig mit Notiz.
+    - Layout: C27 direkt über Q1, mit 0,5-mm-Bahn auf ein VS-Via in Pin 15. C28 unter Q2, per Via auf die V_IN_A-Fläche. GND jeweils mit eigenem Via.
+  - **LED_OUT_1–4 und Net-(Q8-D)** zusätzlich auf B.Cu als Flächenkopie. Unter den Drain-Laschen von Q3, Q4, Q6, Q11 und Q8 je 9 thermische Vias (0,6/0,3 mm, Raster 1,5 mm).
+    - Ergebnis: doppelter Kupferquerschnitt für 5 A je Kanal und Wärmeabfuhr der TO252 auf die Rückseite.
+    - Q7 hat keine Vias: Unter der Lasche liegt auf In2 der Tasterbus.
+  - Geprüft und belassen:
+    - VS-Viafelder von Q1/Q2: je 12 Vias.
+    - Engstelle der V_IN_B-Fläche auf B.Cu: ca. 5 mm bei 10 A, nach IPC-2221 etwa 20 K Erwärmung.
+    - OUT_A0/A1/B0/B1: nur F.Cu, 2,4–3 mm breit, kurz; auf B.Cu liegen dort Signale.
+- **EMV/Masse:**
+  - 85 zusätzliche GND-Stitching-Vias: überall dort, wo die GND-Flächen auf F.Cu, B.Cu und In2 mehr als 5 mm von einem GND-Via entfernt waren. Das betrifft vor allem den Rand hinter den RJ45-Buchsen, den Kanalbereich und die Längsseite der CAN-Leitungen. Mindestabstand der Vias 4 mm; Quarz und Regler sind ausgenommen.
+  - R45.1 (BOOT0-Pulldown) hatte eine F.Cu-GND-Insel; jetzt mit eigenem GND-Via.
+  - CAN: L1 → J3 läuft als Paar auf F.Cu (0,5 mm Raster). J3 → J4 ist CANH auf F.Cu und CANL auf B.Cu (je über die THT-Pins, ohne Vias). Das ist wegen der Pinreihenfolge der RJ45 so gelöst und für CAN bis 1 Mbit/s unkritisch.
+  - B.Cu-Leitungen über Aussparungen in In2 (ADC-Bündel, PWM_3, CAN_SHIELD) sind langsam beziehungsweise statisch. Sie bleiben, weil In1 als durchgehende Massefläche darunter liegt.
+- **DRC/ERC-Bereinigung:**
+  - **C1 (1 nF, IS_A_ADC-Filter) fehlte auf der Platine.** Er war beim Commit „moved STM32 to board“ verloren gegangen. Jetzt sitzt er neben R17 mit eigenem GND-Via; Netzliste Schaltplan ↔ Platine ist identisch.
+  - J3, J4 und C26 hatten keine Schaltplan-Verknüpfung (path); ergänzt.
+  - Courtyards: R10 und R5 um 0,2 mm nach unten verschoben; Überlappung mit R9/R1 ist behoben. Zuleitungen sind neu unter 45° geführt.
+  - Footprints aus der Bibliothek aktualisiert:
+    - 21 R/C (CAPC1608/RESC1608/CAPC3216): nur Courtyard und Grafik, Pads unverändert.
+    - U1 (EEPROM): Pad-Maskenrand 0,1 → 0,025 mm wie in der Bibliothek, EP mit 4 Pastenfenstern.
+    - IC1: Die Bibliothekskopie hatte die Antennen-Sperrfläche mit falschem Ursprung; dort korrigiert.
+  - ERC:
+    - 8 freie MCU-Pins (PA0, PA1, PB0, PB1, PB2, PB10, PC4, PC5) mit No-Connect markiert.
+    - PWR_FLAG an V_IN_A, V_IN_B, GND, V_MCU, +5V und +3V3 (Symbol in der Projektbibliothek).
+    - Pin-Matrix: Bidirectional ↔ Power output erlaubt (Eagle-Import typisiert Leistungspins als bidirectional).
+    - Zwei lose Drahtenden gekürzt.
+    - Die Symbole WIRL-BTLE, EEPROM und IND_SMMS0630 in der Projektbibliothek sind an die Schaltplankopien angeglichen.
+- **Offen / Hinweise:**
+  - **BTS7020-2EPA ist ein 12-V-Baustein:** VS max. 28 V, Betrieb 6–18 V (bis 28 V erweitert). Für 24-V-Bordnetze (Ladespannung bis 28,8 V) ist er nicht geeignet; bei 24 V den 24-V-Typ der PROFET-Familie vorsehen.
+  - **TVS SM6T27CA:** Standoff 23,1 V, Klemmspannung ca. 37,5 V. Das passt zu 12 V; bei 24 V würde die TVS im Ladebetrieb leiten.
+  - **Sicherung:** Jeder Eingang speist zwei Kanäle (bis 2 × 5 A). Nennstrom der Sicherung F1/F2 prüfen.
+  - Laut Datenblatt empfohlen, im Schaltplan nicht vorhanden: RGND 47 Ω in der GND-Leitung von Q1/Q2 und COUT 10 nF an den Ausgängen. Bei Bedarf nachrüsten.
+  - 3 Courtyard-Überlappungen von 0,19 mm (R6/Q4, R14/Q11, R14/Q12) bleiben: Ein Verschieben würde auf Q5/Q12 und deren Nachbarn durchschlagen. Für die Bestückung unkritisch.
+  - 14 Hinweise „silk_overlap“ (Bibliotheksumrisse bei dichter Platzierung), 1 „silk_over_copper“ (Y1 an C3).
+  - 1 „lib_footprint_mismatch“ (U1): geometrisch identisch, vermutlich nur Formatunterschied.
+  - BLE_LED1: 90°-Ecke am Via (kein Platz).
+- **Prüfstand:**
+  - DRC: 19 Meldungen, 3 Fehler (die genannten Courtyards), 0 offene Verbindungen, keine Freiraumfehler.
+  - ERC: 0.
+  - Netzliste: Schaltplan = Platine (129 Bauteile).
+  - Keine Inseln in GND, V_IN_A/B, +3V3, LED_OUT, J6-Netzen.
+
+## Rev – RGND/COUT an den High-Side-Schaltern, 12 V, Sicherungen (02.12.2026)
+
+- **Festlegung (Alex):**
+  - Einsatz nur im 12-V-Bordnetz; 24 V entfällt.
+  - Sicherungen 10 A oder 15 A. Gewählt sind 15 A je Eingang, weil jeder Eingang zwei Kanäle à 5 A speist; eine 10-A-Sicherung liefe bei Volllast an der Nenngrenze.
+  - Der Halter 01530008Z ist für Mini-Flachsicherungen bis max. 15 A / 32 V. Das steht im Feld „Description“ von F1/F2 (Schaltplan und Platine).
+- **Neu laut Datenblatt BTS7020-2EPA (Kap. 10):**
+  - **R47/R48: RGND 47 Ω (0603)** zwischen GND-Pin 1 von Q1/Q2 und Masse; neue Netze Net-(Q1-GND)/Net-(Q2-GND).
+    - R47 sitzt rechts unter Q1. Pin 1 ist zwischen den Steuerleitungen von Q1 und PWM_1 eingeschlossen, deshalb läuft die Verbindung (0,2 mm) unten um R42/PWM_1 herum. Das ist unkritisch, weil RGND nur den Ruhe-/Logikstrom führt.
+    - R48 sitzt unter Q2. Beide haben ein GND-Via am anderen Pad.
+  - **C29–C32: COUT 10 nF/50 V X7R (0603)** an OUT_A0, OUT_A1, OUT_B0, OUT_B1, jeweils direkt neben den Ausgangspins in der Ausgangsfläche, mit eigenem GND-Via.
+  - Schaltplan (LED Outputs): RGND waagerecht unter Pin 1, COUT als eigene Zweige mit Label und Notizen.
+  - Neuer Projekt-Footprint `R_0603_RESC1608X60`.
+- Eine überflüssige Verbindung im VS-Viafeld von Q1 (90°-Ecke) ist gelöscht.
+- **Prüfstand:**
+  - ERC 0.
+  - Netzliste Schaltplan = Platine (135 Bauteile).
+  - DRC: 20 Meldungen, 3 Fehler (die bekannten Courtyards R6/Q4, R14/Q11, R14/Q12), 0 offene Verbindungen. Neu ist 1 silk_overlap (Umriss R48 an R20, Bibliotheksgrafik).
+  - Keine Inseln in GND, OUT_A0/A1/B0/B1, V_IN_A/B.
+
+## Rev – Review 02.12.2026 abgearbeitet (02.12.2026)
+
+Grundlage: `REVIEW_KICAD_2026-12-02.md` mit Nachweisen in `review_2026-12-02/`. Alex' parallele Änderungen (R17/R18/R40/R47 verschoben, IS_A neu geführt, VIN1_ADC/PWM/DSEL_A/IN*_A angepasst) sind übernommen.
+
+### Befunde
+
+- **R02-01 (isolierte IS_A-Segmente):** War durch Alex' Neuführung von IS_A bereits erledigt, die verwaisten Segmente sind weg. Der Messpfad IS_A bleibt unverändert.
+- **R02-02 (Werte/Felder):** Die PCB-Werte und -Beschreibungen sind aus der aktuellen Netzliste übernommen: C5 4.7u/50V, C7/C8 4.7u/25V sowie die Beschreibungen von C5–C8 und C26–C28. Bei C5–C8 und C26–C32 sind die fehlenden Felder CATEGORY, PACKAGE_SIZE, PACKAGE_TYPE, SUBCATEGORY und TYPE ergänzt. Der Schaltplan war bereits korrekt.
+- **R02-03 (Fremdsignale unter Y1):** PWM_2, PWM_3, IN0_B, IN1_B, VIN2_ADC und IS_B_ADC sind um eine Sperrfläche aus Y1, C3 und C4 herum neu geführt, auf allen Lagen. Unter dem Quarz liegen auf F/In2/B keine Fremdsignale und keine Vias mehr. Die +3V3-Fläche auf In2 reicht weiter unter Y1; als Versorgungsebene ist das gewollt.
+  - Die Neuführung von IS_B_ADC hatte zuerst die +3V3-Insel um C8/B1/C23/U3.13 von der In2-Fläche abgeschnitten (DRC: 1 offene Verbindung). Behoben: Der Lagenwechsel liegt jetzt bei (156.40/88.45) und die In2-Bahn bei x = 156.40, sodass die Fläche das Via (155.05/91.24) wieder anbindet.
+- **R02-04 (Breitensprung Net-(Q1-GND)):** Die Bahn ist durchgehend 0,18 mm breit, das 0,20-mm-Stück ist entfernt.
+- **R02-05 (Courtyard/Silk):**
+  - Die drei Courtyard-Überlappungen sind behoben. Dafür sind Q11 um x −0,2 und Q12 um x +0,2 verschoben, samt Tab-Vias und Bahnen. R6 ist um x +0,2 verschoben und Q5 neu ausgerichtet; Q4 bleibt, weil Pad 1 sonst OUT_A0 berührt.
+  - Die Referenzen von R8 (lag auf R47) und Q12 (lag auf D21) sind neu platziert.
+- **R02-06 (Mikrosegmente in Pads):** 137 Segmente, die vollständig in einem Pad desselben Netzes lagen, sind entfernt; am Kupfer ändert das nichts. Zwei davon (C8.2, +3V3) wurden nach der Netzprüfung zurückgeholt. Der 90°-Knick von PWM_1 im Pad R7.1 ist durch einen 45°-Abgang ersetzt.
+
+### Bewusst nicht geändert
+
+- Die +3V3-Brücken auf B.Cu (155.05/91.24 → 161.60/85.40 und 147.9/62.0 → 153.35/65.60), RGND/COUT und alle Leistungs-/Thermikanbindungen.
+- Die MOSFET-Padnummerierung (Pad 3 = Drain-Tab) und die Designregeln.
+
+### Verbleibende DRC-Warnungen (0 Fehler, 0 offene Verbindungen)
+
+- 14× silk_overlap: Konturen aus den Bibliotheksfootprints, die sich bei dichter 0402/0603-Bestückung berühren. Behebbar wären sie nur durch Ändern der Footprint-Grafik, und das ist nach Regel nicht erlaubt.
+- 2× silk_over_copper: Der Pin-1-Kreis von Q1 an R47.1 und der Kreis von Y1 an C4.2. KiCad schneidet diese Stellen beim Plot an der Lötstoppmaske ab.
+- 1× lib_footprint_mismatch U1: Pads und Grafik sind identisch mit `CAN_LED_Dimmer-layout.pretty`, die Abweichung liegt in Attributen bzw. Texten. Bei Bedarf in KiCad per „Footprint aus Bibliothek aktualisieren“ (nur U1) angleichen.
+
+Prüfung: DRC `_backup_vor_ki_aenderung/drc_r37.txt`, Netzlistenparität (488 Knoten, nur Unterschiede in der Schreibweise von „/“), alle Winkel 45° bis auf den bekannten Via-Abgang BLE_LED1.
+
+## Rev – Montagebohrungen, Bestückungsdruck, Logo, Lagenmarker (02.12.2026)
+
+### Montagebohrungen
+
+- **Befund:** Die vier M3-Bohrungen fehlten auf der Platine. Vorhanden waren nur die Sperrflächen „M3 screw clearance“ (Ø 6,4 mm). Die Bohrungen kamen aus dem Eagle-Import als Platzhalter-Footprints `UNK_HOLE_*` ohne Schaltplansymbol. Sie wurden vermutlich beim Aktualisieren der Platine aus dem Schaltplan entfernt.
+- **Neu:** H1–H4 als `MountingHole:MountingHole_3.2mm_M3` (NPTH Ø 3,2 mm, wie bei der Relaiskarte):
+  - Position jeweils mittig in den Sperrflächen, 4 mm vom Rand: (99,5/56,5), (191,5/56,5), (99,5/128,5), (191,5/128,5).
+  - Die Footprints sind als „nur Platine“ markiert und ohne Stückliste/Bestückdatei. So werden sie beim Aktualisieren aus dem Schaltplan nicht mehr gelöscht.
+  - Kein Konflikt mit Courtyards oder Kupfer. Die Klemmen J7–J10 liegen zwischen H1 und H3.
+
+### Bestückungsdruck
+
+- **Ausgänge:**
+  - „OUT n“ heißt jetzt „CHn OUT“.
+  - Neben jeder Pinreihe steht vorne „LED+“ bzw. „GND“, senkrecht zwischen Klemme und MOSFET.
+  - Hinten steht zwischen den Pinspalten „CHn LED+“ bzw. „GND“, gespiegelt.
+- **Eingang J6:**
+  - Vorne „+12V CH1/2“, „GND“, „+12V CH3/4“.
+  - Hinten „+12V B“ mit „CH1/2“ und „+12V A“ mit „CH3/4“.
+  - Zuordnung: Eingang B (Pin 7/8, F2) versorgt Kanal 1/2, Eingang A (Pin 1/2, F1) Kanal 3/4.
+- **LEDs:** „D18 CH1“ bis „D21 CH4“ (Kanalanzeigen), „D16 BLE0“, „D15 BLE1“, „D17 DIAG“. Die Einzelreferenzen dieser LEDs sind dafür ausgeblendet.
+- **Programmierschnittstellen:** „SWD MCU“ an J1 (U3), „SWD BLE“ an J2 (IC1).
+- **J5:** Vorne keine Pinbeschriftung, weil der Bereich vor den Pins unter dem Klemmengehäuse liegt. Es bleiben der Hinweis „J5: BTN1-4, GND“ und die Rückseitenbeschriftung.
+
+### Logo, Projektname, Revision
+
+- Das Camper-Logo `Camper_PCB_Logo_9mm` (9 × 6,23 mm) ist aus der Relaiskarte in `CAN_LED_Dimmer-layout.pretty` übernommen. Es sitzt als Footprint LOGO1 oben links bei (103,9/53,25), nur Platine.
+- Rechts daneben stehen „CAN LED Dimmer“ (1,2 mm) und „Rev 0.1  12/2026“ (1,0 mm). Der bisherige Schriftzug unten wurde entfernt.
+- Unter dem Logo liegen zwei abgedeckte GND-Stitching-Vias; das ist für den Druck unkritisch.
+
+### Lagenmarker
+
+- Die Ziffern „1“ bis „4“ stehen als Kupfertext auf F.Cu, In1.Cu, In2.Cu und B.Cu (alle gleich orientiert, B.Cu bewusst nicht gespiegelt). Sie liegen oben rechts nebeneinander bei x 175,2/177,2/179,2/181,2, y 54,4, Höhe 1,5 mm.
+- Darum herum liegt die Sperrfläche „Lagenmarker“ (174,0–182,4 × 52,9–55,9) auf allen Lagen: keine Flächen, Bahnen oder Vias. So bleiben die Ziffern auch auf den Innenlagen frei stehen.
+- Die Stelle liegt außerhalb der Antennen-Sperrzone von IC1. Daneben steht der Bestückungsdruck „L1-4“.
+- Prüfung: Im Gerber bzw. Durchlicht muss jede Lage genau ihre Ziffer zeigen.
+
+### Prüfung
+
+DRC `_backup_vor_ki_aenderung/drc_r39.txt`: 0 Fehler, 0 offene Verbindungen. Es bleiben dieselben 17 Warnungen wie zuvor (14× Bibliotheks-Silk, 2× silk_over_copper Q1/Y1, U1 lib_footprint_mismatch). Die Zonen nach dem Laden in KiCad neu füllen (B).
+
+## Rev – SMD-Attribute für Bestückungsexport ergänzt (02.12.2026)
+
+- Befund R2-01 aus `REVIEW_KICAD_2026-12-02_R2.md` behoben: 105 PCB-Footprints mit ausschließlich SMD-Kupferpads besitzen jetzt `(attr smd)`.
+- In den 89 betroffenen unterschiedlichen lokalen Bibliotheksdateien ist das Attribut ebenfalls ergänzt; mehrere Bauteile verwenden denselben Footprint. U1s Bibliothekskopie war bereits korrekt.
+- Ausschließlich Attributzeilen ergänzt. Bestehende Kupfergeometrie, Pads, Netze, Platzierung, Schaltplan und Designregeln unverändert; byteweiser Vergleich mit den gesicherten Ausgangsdateien bestätigt dies.
+- Der Positionsexport mit `--smd-only` enthält jetzt 122 statt 17 Bauteile; alle 105 zuvor fehlenden Referenzen sind enthalten.
+- Frischer DRC mit neu gefüllten Zonen und Parität: 0 Fehler, 0 offene Verbindungen, 17 DRC-Warnungen sowie 1 Paritätswarnung. Die U1-Bibliothekswarnung ist verschwunden. Offen bleiben Bestückungsdruck, der nicht gespiegelte B.Cu-Lagenmarker „4“ und C6s Datenblattfeld.
+- Nachweise, Diagnose-Positionsdatei und Sicherungen: `smd_attribute_fix/`. Der Export ist noch keine vollständige Bestückungsfreigabe.
+
+## Rev – BLE-UART: RTS/CTS gekreuzt für Hardware-Flusssteuerung (02.12.2026)
+
+- Grundlage: `REVIEW_BLE_RTS_CTS_HARDWARE_FLOW_CONTROL_2026-12-02.md`. Befund bestätigt: Vorher lag Modul-/RTS (Ausgang) auf PA12 und Modul-/CTS (Eingang) auf PA11. Mit USART1-AF7 wären das Ausgang an Ausgang und Eingang an Eingang gewesen.
+- **Schaltplan:** IC1 Pad 17 /RTS → U3 Pin 44 (PA11, USART1_CTS) und IC1 Pad 16 /CTS → U3 Pin 45 (PA12, USART1_RTS). Dafür sind nur die beiden Drahtzüge umgelegt; die bisherige Drahtkreuzung entfällt. ERC 0.
+- **PCB:**
+  - U3-Pads 44/45 haben ihre Netze getauscht.
+  - BLE_RTS läuft von Pad 17 östlich um die Padspalte 16–14 des Moduls herum (F.Cu, 0,1 mm, innerhalb IC1_Fanout, ohne Via). BLE_CTS geht direkt in die linke Spur.
+  - DRC: 0 Fehler, 0 offene Verbindungen; PCB-Padnetze stimmen mit der Netzliste überein.
+- **Firmware:** USART1 mit Hardware Flow Control RTS/CTS, PA11 = CTS, PA12 = RTS, beide AF7. Die Pinliste in `outputs/can_bom_pinout_20261202/` ist angepasst.
+- **Lagenmarker:** „4“ auf B.Cu bleibt bewusst ungespiegelt (Alex), damit alle vier Ziffern in Durchsicht/Gerber gleich orientiert sind. Der Hinweis aus Review R2 ist damit erledigt.
+- **Offen:** Prüfung in CubeMX und Hardwaretest der Flusssteuerung in beide Richtungen am Prototyp.
+
+## Rev – Fehler-LED D22 „ERR“ an PB10 (03.12.2026)
+
+- **Schaltplan** (`MCU - Bluetooth - CAN.kicad_sch`):
+  - U3 Pin 29 / PB10 war unbenutzt; dort sitzt jetzt das Label ERR_LED statt des NC-Flags.
+  - Neuer Zweig unter der DIAG-LED, aufgebaut wie D17/R36: ERR_LED → D22 (rote Chip-LED 0603, wie D16) → R49 1 kΩ (0603) → GND.
+  - ERC 0.
+- **Layout:**
+  - D22 und R49 stehen senkrecht direkt rechts neben U3 in der bisher freien Lücke zwischen den Pins 24–29 und J11. Die Lücke liegt zwischen der VCAP-Bahn (y 73,25) und der BTN4-Bahn (y 76,75).
+  - PB10 führt mit einer 0,2-mm-Bahn auf kurzem Weg mit 45°-Knick zur Anode, die Kathode horizontal zu R49.
+  - R49 hat sein eigenes GND-Via (0,6/0,3) rechts oben bei (171,85/74,35), abseits der +5V-Bahn auf B.Cu.
+  - Kein bestehendes Bauteil und keine bestehende Bahn wurde verschoben.
+- **Bestückungsdruck:**
+  - Beschriftung „D22 ERR“ senkrecht zwischen R49/C16 und J11; R49-Referenz unter dem Bauteil.
+  - C16- und C17-Referenzen sind versetzt. Die J11-Referenz ist ausgeblendet und steckt jetzt im Text „J11 UART“.
+- **Firmware:** PB10 = GPIO_Output, Push-pull, aktiv HIGH, Start LOW. Die Pinliste (MD, CSV und Excel im Projektordner und unter `outputs/`) ist angepasst.
+- **Prüfung:** DRC `_backup_vor_ki_aenderung/drc_r44.txt` mit 0 Fehlern und 0 offenen Verbindungen; dieselben Warnungen wie vorher (14× Bibliotheks-Silk, 2× silk_over_copper, bewusst ungespiegelter Lagenmarker „4“). PCB-Padnetze gegen frische Netzliste: 485 Pads, 0 Abweichungen.
+- **BOM:** +1 rote Chip-LED 0603 (wie D16) und +1 Widerstand 1 kΩ 0603. Die Excel-BOM unter `outputs/` ist noch nicht nachgezogen.
+
+## Rev – Signal-Vias 0,45/0,3 statt 0,45/0,2 (03.12.2026)
+
+- **Ziel:** Alle Signal-Vias bekommen eine 0,3-mm-Bohrung. Eine Kostenersparnis gegenüber 0,45/0,2 mm ist nicht pauschal belegt; siehe aktuelles Via-Review und JLCPCB-Fertigungsgrenzen. Der Durchmesser bleibt bei 0,45 mm, der Restring wird damit 0,075 mm (JLCPCB: 0,05 mm Minimum, 0,075 mm empfohlen).
+- **Projekt:** Mindestrestring in den Designregeln von 0,1 auf 0,075 mm gesenkt. Standard-Via aller Netzklassen jetzt 0,45/0,3. Abstandsregeln unverändert, auch Bohrung–Kupfer 0,25 mm.
+- **PCB:** 137 Vias von 0,45/0,2 auf 0,45/0,3 umgestellt; die 301 Leistungs- und GND-Vias (0,6/0,3) bleiben unverändert.
+- **Verschoben:** 8 Vias waren mit der größeren Bohrung 0,006–0,022 mm zu nah an fremdem Kupfer. Sie sind um 0,04–0,05 mm verschoben; die angeschlossenen Bahnenden sind so mitgezogen, dass alle Winkel 45° bleiben:
+  - IN1_B (→ 142,75/100,55), B.Cu-Knick bei x 139,15 angepasst
+  - IS_B_ADC (→ 156,45/88,45 und → 162,85/80,55)
+  - DIAG_LED (→ 149,60/66,75)
+  - CAN_RX (beide Vias der B.Cu-Brücke 0,05 mm nach oben, F.Cu-Bahn mit)
+  - IN0_B (→ 142,89/105,04)
+  - PWM_3 (→ 137,20/110,31)
+- **Übernommen:** Alex' Neuführung von BLE_RTS/BLE_CTS am BLE-Modul aus KiCad ist übernommen.
+- **Prüfung:** DRC `_backup_vor_ki_aenderung/drc_r45.txt` mit 0 Fehlern und 0 offenen Verbindungen; dieselben 17 Warnungen wie vorher. Eigenprüfung: Jede 0,3-mm-Via-Bohrung hält ≥ 0,25 mm zu fremdem Kupfer auf allen Lagen.
+- **Testkopie:** Der Vorabtest liegt in `_via_test_0p3/`, nicht versioniert, und kann gelöscht werden.
+
+## Sicherungen
+
+Git-Historie bleibt in `.git` erhalten. Alte lokale Dateihistorie, manuelle Sicherungen und veraltete Berichte liegen ausserhalb des Projekts unter `../KiCadProject-Archiv/`. Neue KiCad-Sicherungen weiterhin verwenden; sie wurden nicht deaktiviert.
+
+Lokale Benutzereinstellungen (`*.kicad_prl`) bleiben erhalten und werden von Git ignoriert.

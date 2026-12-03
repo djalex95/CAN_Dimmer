@@ -1,0 +1,1569 @@
+{
+  "revision": "0.3",
+  "date": "2026-12-03",
+  "tool": "KiCad 10.0.6",
+  "source_sha256": {
+    "CAN LED Dimmer.kicad_dru": "e7a8c6b76592ba8a12285e51d657e90cfa6ef6e4b37531173b94b56a86c9847b",
+    "CAN LED Dimmer.kicad_pcb": "00441d48b80d04fad5f7a974660533b245210e6f5063c4cdcfb52d0f19146661",
+    "CAN LED Dimmer.kicad_pro": "a255e210063278f1d8fbce3a4b25f013e7a1f48e5e7a97376d4b52a7c78dc8ee",
+    "CAN LED Dimmer.kicad_sch": "583238547426ef910e7514f4eeab1032787c5e93ef9b5f2228ed5517cca0ebbc",
+    "LED Outputs.kicad_sch": "7da1bb6f51ef893c3b3f4e8bc15faa3e6246fd6c8d6adc228a5eefce0fe7e7fd",
+    "MCU - Bluetooth - CAN.kicad_sch": "95e1938cb1ec427a463f9800392d3dee4b5ccb05389f4a58179e3b7621435b19",
+    "Power Supply.kicad_sch": "1c8e623babb2a2541e6e89f9a6b0b7de0a5826e8d8cf10a23841c8a76e2c99f2"
+  },
+  "files_sha256": {
+    "CAN LED Dimmer-B_Cu.gbl": "64ce7936f9dd8cc6504018b8d36f799d324ba838bcec64c2c417e293952719cd",
+    "CAN LED Dimmer-B_Mask.gbs": "1ca6c776699c7b38e528bbd1bec16ebd0182174149666a65f37fcd5eee0ce258",
+    "CAN LED Dimmer-B_Silkscreen.gbo": "ae0bdef107f5828c0abc81234bdf35f3f72421c08f48c2791528479769306371",
+    "CAN LED Dimmer-Edge_Cuts.gm1": "29edd16e33cea4e7c427970d3b09e8c45baf214c66e57b17408053476ca1df6d",
+    "CAN LED Dimmer-F_Cu.gtl": "d7b8e6cd836c0fed7a158e1b13f7b9725b6bbc21572c23ae69954eb4817da508",
+    "CAN LED Dimmer-F_Mask.gts": "ed0ca7cecd85d49e570a064c9762a3e2c3ffdf42f0fec4405a6e058c6647c8b6",
+    "CAN LED Dimmer-F_Silkscreen.gto": "cd72448a6cc1480a72f4d9a15a64efbccd9b09be9e764fc6eaf70775be6918a1",
+    "CAN LED Dimmer-In1_Cu.g1": "80e12ed9ac1bd1aebdb80fe8cd54c7355c1128a2c418027989422e6cdb356a81",
+    "CAN LED Dimmer-In2_Cu.g2": "9dfa7f8e89709a8cb5b256de87c644966e346a314e145d76979f3fd7ac45e2e6",
+    "CAN LED Dimmer-job.gbrjob": "6408aff723aa35f7cf1b13f86ff810241b5a9f95df4e6424e10da536f61153b6",
+    "CAN LED Dimmer-NPTH.drl": "ac6ae9da8e3015700a32741b62e9eeff8216f7c28be10a7c211d9777213d7cba",
+    "CAN LED Dimmer-PTH.drl": "2cfd415b63e8672a894e62dcaf4470ba6c424b696f54fb9a13fe4a1e38c26c1e"
+  },
+  "zip_sha256": "05b11cd24673e98703cb57b532c124257c70e4881a17cd46339b9f2aab4fd9a5",
+  "commands": [
+    [
+      "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "pcb",
+      "export",
+      "gerbers",
+      "--check-zones",
+      "--layers",
+      "F.Cu,In1.Cu,In2.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,Edge.Cuts",
+      "--subtract-soldermask",
+      "--exclude-value",
+      "-o",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\via_review_rev03\\manufacturing\\2026-12-03_rev03\\gerbers",
+      "CAN LED Dimmer.kicad_pcb"
+    ],
+    [
+      "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "pcb",
+      "export",
+      "drill",
+      "--format",
+      "excellon",
+      "--drill-origin",
+      "absolute",
+      "--excellon-units",
+      "mm",
+      "--excellon-separate-th",
+      "--generate-report",
+      "--report-path",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\via_review_rev03\\manufacturing\\2026-12-03_rev03\\drill_report.txt",
+      "-o",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\via_review_rev03\\manufacturing\\2026-12-03_rev03\\gerbers",
+      "CAN LED Dimmer.kicad_pcb"
+    ],
+    [
+      "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "sch",
+      "export",
+      "svg",
+      "-o",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\via_review_rev03\\docs\\design\\assets\\schematic",
+      "CAN LED Dimmer.kicad_sch"
+    ],
+    [
+      "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "pcb",
+      "render",
+      "--width",
+      "1600",
+      "--height",
+      "1200",
+      "--quality",
+      "high",
+      "--background",
+      "opaque",
+      "--rotate",
+      "335,0,20",
+      "-o",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\via_review_rev03\\docs\\design\\assets\\pcb_render.png",
+      "CAN LED Dimmer.kicad_pcb"
+    ],
+    [
+      "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "pcb",
+      "render",
+      "--width",
+      "1500",
+      "--height",
+      "1100",
+      "--quality",
+      "basic",
+      "--background",
+      "opaque",
+      "--side",
+      "bottom",
+      "-o",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\via_review_rev03\\docs\\design\\assets\\pcb_bottom.png",
+      "CAN LED Dimmer.kicad_pcb"
+    ]
+  ],
+  "checked": {
+    "baseline": "669b799",
+    "reviewed_commit": "c2b313354bc0570c1f8e9c0ab05862da535721c2",
+    "via_count": 438,
+    "via_changed": 137,
+    "moved_vias": [
+      {
+        "uuid": "47678fcd-bad6-4c53-99f0-26a75cd75040",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/CAN_RX",
+          "pos": [
+            174.8511,
+            68.6536
+          ],
+          "diameter": 0.45,
+          "drill": 0.2,
+          "layers": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        "after": {
+          "net": "/MCU - Bluetooth - CAN/CAN_RX",
+          "pos": [
+            174.8511,
+            68.6036
+          ],
+          "diameter": 0.45,
+          "drill": 0.3,
+          "layers": [
+            0,
+            2,
+            4,
+            6
+          ]
+        }
+      },
+      {
+        "uuid": "89ecf584-b97d-4874-867b-f586079f1420",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/CAN_RX",
+          "pos": [
+            174.0511,
+            69.4536
+          ],
+          "diameter": 0.45,
+          "drill": 0.2,
+          "layers": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        "after": {
+          "net": "/MCU - Bluetooth - CAN/CAN_RX",
+          "pos": [
+            174.0511,
+            69.4036
+          ],
+          "diameter": 0.45,
+          "drill": 0.3,
+          "layers": [
+            0,
+            2,
+            4,
+            6
+          ]
+        }
+      },
+      {
+        "uuid": "b313aa7d-2514-4893-9762-84b440bfa0bb",
+        "before": {
+          "net": "PWM_3",
+          "pos": [
+            137.2011,
+            110.3536
+          ],
+          "diameter": 0.45,
+          "drill": 0.2,
+          "layers": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        "after": {
+          "net": "PWM_3",
+          "pos": [
+            137.2011,
+            110.3136
+          ],
+          "diameter": 0.45,
+          "drill": 0.3,
+          "layers": [
+            0,
+            2,
+            4,
+            6
+          ]
+        }
+      },
+      {
+        "uuid": "5b4a7acf-5b7c-42da-bf9f-7f9d8e9d33ec",
+        "before": {
+          "net": "IS_B_ADC",
+          "pos": [
+            162.8511,
+            80.6036
+          ],
+          "diameter": 0.45,
+          "drill": 0.2,
+          "layers": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        "after": {
+          "net": "IS_B_ADC",
+          "pos": [
+            162.8511,
+            80.5536
+          ],
+          "diameter": 0.45,
+          "drill": 0.3,
+          "layers": [
+            0,
+            2,
+            4,
+            6
+          ]
+        }
+      },
+      {
+        "uuid": "dc454356-b2a1-4e74-8fcf-d30697a3dde1",
+        "before": {
+          "net": "IS_B_ADC",
+          "pos": [
+            156.4011,
+            88.4536
+          ],
+          "diameter": 0.45,
+          "drill": 0.2,
+          "layers": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        "after": {
+          "net": "IS_B_ADC",
+          "pos": [
+            156.4511,
+            88.4536
+          ],
+          "diameter": 0.45,
+          "drill": 0.3,
+          "layers": [
+            0,
+            2,
+            4,
+            6
+          ]
+        }
+      },
+      {
+        "uuid": "ae11176d-5d27-4e6b-ae4b-15e130a25c3a",
+        "before": {
+          "net": "IN0_B",
+          "pos": [
+            142.8511,
+            105.0036
+          ],
+          "diameter": 0.45,
+          "drill": 0.2,
+          "layers": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        "after": {
+          "net": "IN0_B",
+          "pos": [
+            142.8911,
+            105.0436
+          ],
+          "diameter": 0.45,
+          "drill": 0.3,
+          "layers": [
+            0,
+            2,
+            4,
+            6
+          ]
+        }
+      },
+      {
+        "uuid": "ef9f8861-589a-450c-bb63-d761c02fe858",
+        "before": {
+          "net": "IN1_B",
+          "pos": [
+            142.7011,
+            100.5536
+          ],
+          "diameter": 0.45,
+          "drill": 0.2,
+          "layers": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        "after": {
+          "net": "IN1_B",
+          "pos": [
+            142.7511,
+            100.5536
+          ],
+          "diameter": 0.45,
+          "drill": 0.3,
+          "layers": [
+            0,
+            2,
+            4,
+            6
+          ]
+        }
+      },
+      {
+        "uuid": "beb3f00d-a441-4326-8c2c-814d89eee8e6",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/DIAG_LED",
+          "pos": [
+            149.5511,
+            66.7536
+          ],
+          "diameter": 0.45,
+          "drill": 0.2,
+          "layers": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        "after": {
+          "net": "/MCU - Bluetooth - CAN/DIAG_LED",
+          "pos": [
+            149.6011,
+            66.7536
+          ],
+          "diameter": 0.45,
+          "drill": 0.3,
+          "layers": [
+            0,
+            2,
+            4,
+            6
+          ]
+        }
+      }
+    ],
+    "via_sizes": {
+      "0.6/0.3": 301,
+      "0.45/0.3": 137
+    },
+    "pad_geometry_and_nets_unchanged": true,
+    "power_ground_06_vias_unchanged": true,
+    "edge_unchanged": true,
+    "track_changes": [
+      {
+        "uuid": "68ae5a32-6202-41f1-b81e-6d64caa77e50",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/DIAG_LED",
+          "start": [
+            150.6511,
+            66.7536
+          ],
+          "end": [
+            149.5511,
+            66.7536
+          ],
+          "width": 0.15,
+          "layer": "B.Cu"
+        },
+        "after": {
+          "net": "/MCU - Bluetooth - CAN/DIAG_LED",
+          "start": [
+            150.6511,
+            66.7536
+          ],
+          "end": [
+            149.6011,
+            66.7536
+          ],
+          "width": 0.15,
+          "layer": "B.Cu"
+        }
+      },
+      {
+        "uuid": "cc6b1086-c907-4605-a3ea-3e4ad0ccff73",
+        "before": {
+          "net": "Net-(U3-PA9)",
+          "start": [
+            160.1511,
+            62.9036
+          ],
+          "end": [
+            160.7036,
+            63.4561
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        },
+        "after": null
+      },
+      {
+        "uuid": "65984315-e62b-4f4a-adf1-5dba09b73b46",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/BLE_CTS",
+          "start": [
+            160.4761,
+            66.1
+          ],
+          "end": [
+            159.6511,
+            66.1
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        },
+        "after": null
+      },
+      {
+        "uuid": "c673957d-e612-4c9e-8fda-f573fd29dc58",
+        "before": null,
+        "after": {
+          "net": "Net-(U3-PA9)",
+          "start": [
+            160.1511,
+            62.9036
+          ],
+          "end": [
+            160.8011,
+            63.5536
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "7da01b36-2b9b-40de-bbaf-c356bf99c762",
+        "before": {
+          "net": "IS_B_ADC",
+          "start": [
+            157.0011,
+            88.4536
+          ],
+          "end": [
+            156.4011,
+            88.4536
+          ],
+          "width": 0.15,
+          "layer": "B.Cu"
+        },
+        "after": {
+          "net": "IS_B_ADC",
+          "start": [
+            157.0011,
+            88.4536
+          ],
+          "end": [
+            156.4511,
+            88.4536
+          ],
+          "width": 0.15,
+          "layer": "B.Cu"
+        }
+      },
+      {
+        "uuid": "70b050bd-99f6-4a1c-b963-77fffea35cf9",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/CAN_RX",
+          "start": [
+            174.0511,
+            69.4536
+          ],
+          "end": [
+            174.8511,
+            68.6536
+          ],
+          "width": 0.15,
+          "layer": "B.Cu"
+        },
+        "after": {
+          "net": "/MCU - Bluetooth - CAN/CAN_RX",
+          "start": [
+            174.0511,
+            69.4036
+          ],
+          "end": [
+            174.8511,
+            68.6036
+          ],
+          "width": 0.15,
+          "layer": "B.Cu"
+        }
+      },
+      {
+        "uuid": "db9459ba-e045-424f-8065-04e0f56b56c3",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/BLE_CTS",
+          "start": [
+            161.7011,
+            61.7036
+          ],
+          "end": [
+            161.3736,
+            61.7036
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        },
+        "after": null
+      },
+      {
+        "uuid": "82c8fcc9-de7e-4afc-866c-31c4aa876913",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/BLE_RTS",
+          "start": [
+            162.45,
+            60.8036
+          ],
+          "end": [
+            162.45,
+            64.45
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        },
+        "after": null
+      },
+      {
+        "uuid": "747e66ce-ae91-4a52-bcfc-25fe23aca8c0",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/BLE_CTS",
+          "start": [
+            160.9261,
+            65.65
+          ],
+          "end": [
+            160.4761,
+            66.1
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        },
+        "after": null
+      },
+      {
+        "uuid": "a121679b-147b-4644-a1a5-4b4cc58c2044",
+        "before": {
+          "net": "IS_B_ADC",
+          "start": [
+            156.4011,
+            88.4536
+          ],
+          "end": [
+            156.4011,
+            98.2536
+          ],
+          "width": 0.15,
+          "layer": "In2.Cu"
+        },
+        "after": {
+          "net": "IS_B_ADC",
+          "start": [
+            156.4511,
+            88.4536
+          ],
+          "end": [
+            156.4511,
+            98.2036
+          ],
+          "width": 0.15,
+          "layer": "In2.Cu"
+        }
+      },
+      {
+        "uuid": "96ddd43b-033c-4665-9003-bdaf254b15f8",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/BLE_RTS",
+          "start": [
+            162.45,
+            64.45
+          ],
+          "end": [
+            161.1486,
+            65.7514
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        },
+        "after": null
+      },
+      {
+        "uuid": "e2701422-e12f-4a3d-900a-635fe676b9f5",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/DIAG_LED",
+          "start": [
+            149.5511,
+            66.7536
+          ],
+          "end": [
+            146.8511,
+            66.7536
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        },
+        "after": {
+          "net": "/MCU - Bluetooth - CAN/DIAG_LED",
+          "start": [
+            149.6011,
+            66.7536
+          ],
+          "end": [
+            146.8511,
+            66.7536
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "61927669-904f-4ae2-bcd7-56f891a8761c",
+        "before": null,
+        "after": {
+          "net": "Net-(U3-PA9)",
+          "start": [
+            160.8011,
+            64.6525
+          ],
+          "end": [
+            160.2536,
+            65.2
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "6c1d3d6c-fdf8-4535-bace-fc857714d15e",
+        "before": {
+          "net": "IN0_B",
+          "start": [
+            140.8011,
+            102.9536
+          ],
+          "end": [
+            142.8511,
+            105.0036
+          ],
+          "width": 0.15,
+          "layer": "In2.Cu"
+        },
+        "after": {
+          "net": "IN0_B",
+          "start": [
+            140.8011,
+            102.9536
+          ],
+          "end": [
+            142.8911,
+            105.0436
+          ],
+          "width": 0.15,
+          "layer": "In2.Cu"
+        }
+      },
+      {
+        "uuid": "3640d0b9-0031-4457-8540-b49c2e865105",
+        "before": {
+          "net": "Net-(U3-PA9)",
+          "start": [
+            160.7036,
+            64.75
+          ],
+          "end": [
+            160.2536,
+            65.2
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        },
+        "after": null
+      },
+      {
+        "uuid": "d8e1f178-29f1-4308-b0fe-1ae01009d186",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/BLE_RTS",
+          "start": [
+            161.1486,
+            65.7514
+          ],
+          "end": [
+            161.1486,
+            66.15
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        },
+        "after": null
+      },
+      {
+        "uuid": "a78b961f-e5c6-478b-a2ea-c22e076d38d4",
+        "before": {
+          "net": "PWM_3",
+          "start": [
+            137.2011,
+            110.3536
+          ],
+          "end": [
+            139.9663,
+            110.3536
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        },
+        "after": {
+          "net": "PWM_3",
+          "start": [
+            137.2011,
+            110.3136
+          ],
+          "end": [
+            139.9263,
+            110.3136
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "939c224b-41f8-40f9-b98f-060b26e4d9ca",
+        "before": {
+          "net": "IS_B_ADC",
+          "start": [
+            163.7511,
+            80.6036
+          ],
+          "end": [
+            163.8511,
+            80.5036
+          ],
+          "width": 0.15,
+          "layer": "In2.Cu"
+        },
+        "after": {
+          "net": "IS_B_ADC",
+          "start": [
+            163.8011,
+            80.5536
+          ],
+          "end": [
+            163.8511,
+            80.5036
+          ],
+          "width": 0.15,
+          "layer": "In2.Cu"
+        }
+      },
+      {
+        "uuid": "ede90bce-e76f-48b4-b571-77ddfa372215",
+        "before": null,
+        "after": {
+          "net": "/MCU - Bluetooth - CAN/BLE_CTS",
+          "start": [
+            161.0511,
+            65.525
+          ],
+          "end": [
+            159.2011,
+            67.375
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "33b842a9-d21a-496c-b605-86f33e74d9e5",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/BLE_CTS",
+          "start": [
+            159.2011,
+            66.55
+          ],
+          "end": [
+            159.2011,
+            70.3286
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        },
+        "after": null
+      },
+      {
+        "uuid": "f04df9ab-a82d-4785-91fc-2c114fd23cf9",
+        "before": {
+          "net": "IN0_B",
+          "start": [
+            142.8511,
+            105.0036
+          ],
+          "end": [
+            142.8511,
+            104.65
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        },
+        "after": {
+          "net": "IN0_B",
+          "start": [
+            142.8911,
+            105.0436
+          ],
+          "end": [
+            142.8911,
+            104.69
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "c3574caa-0566-44c5-88be-f4a0532fa2fa",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/BLE_RTS",
+          "start": [
+            162.15,
+            60.5036
+          ],
+          "end": [
+            162.45,
+            60.8036
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        },
+        "after": null
+      },
+      {
+        "uuid": "70751907-2ed1-4351-bce4-c61ce6609e8e",
+        "before": {
+          "net": "IN1_B",
+          "start": [
+            139.1511,
+            97.0036
+          ],
+          "end": [
+            142.7011,
+            100.5536
+          ],
+          "width": 0.15,
+          "layer": "B.Cu"
+        },
+        "after": {
+          "net": "IN1_B",
+          "start": [
+            139.1511,
+            96.9536
+          ],
+          "end": [
+            142.7511,
+            100.5536
+          ],
+          "width": 0.15,
+          "layer": "B.Cu"
+        }
+      },
+      {
+        "uuid": "3aff48db-28ff-4e03-a576-185ef314abac",
+        "before": {
+          "net": "IS_B_ADC",
+          "start": [
+            162.7011,
+            81.6786
+          ],
+          "end": [
+            162.7011,
+            80.7536
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        },
+        "after": {
+          "net": "IS_B_ADC",
+          "start": [
+            162.7011,
+            81.6786
+          ],
+          "end": [
+            162.7011,
+            80.7036
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "3527bccb-8399-4254-8e82-384ed2980c81",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/BLE_CTS",
+          "start": [
+            159.6511,
+            66.1
+          ],
+          "end": [
+            159.2011,
+            66.55
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        },
+        "after": null
+      },
+      {
+        "uuid": "61d59ece-4acd-4b76-b365-03529443628d",
+        "before": null,
+        "after": {
+          "net": "/MCU - Bluetooth - CAN/BLE_RTS",
+          "start": [
+            162.45,
+            61.2525
+          ],
+          "end": [
+            162.45,
+            65.0547
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "0c95c5d2-7f15-46f4-80da-92b4f817daba",
+        "before": null,
+        "after": {
+          "net": "/MCU - Bluetooth - CAN/BLE_RTS",
+          "start": [
+            159.7011,
+            67.8036
+          ],
+          "end": [
+            159.7011,
+            70.3286
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "b6276048-1d16-4ca0-81a9-4f10628b3a7c",
+        "before": null,
+        "after": {
+          "net": "/MCU - Bluetooth - CAN/BLE_CTS",
+          "start": [
+            159.2011,
+            67.375
+          ],
+          "end": [
+            159.2011,
+            70.3286
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "6c1d2e18-a662-4fd6-8e2a-f3bf635c98a3",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/BLE_RTS",
+          "start": [
+            160.1511,
+            66.6
+          ],
+          "end": [
+            159.7011,
+            67.05
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        },
+        "after": null
+      },
+      {
+        "uuid": "8d662398-445d-4879-b22b-257cc5769b64",
+        "before": null,
+        "after": {
+          "net": "Net-(U3-PA9)",
+          "start": [
+            160.8011,
+            63.5536
+          ],
+          "end": [
+            160.8011,
+            64.6525
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "fb486c9b-be5a-4ef2-91f8-5927fd7103f2",
+        "before": null,
+        "after": {
+          "net": "/MCU - Bluetooth - CAN/BLE_RTS",
+          "start": [
+            161.7011,
+            60.5036
+          ],
+          "end": [
+            162.45,
+            61.2525
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "c9803e37-f4b7-4bc5-b42d-ebcb5da7270c",
+        "before": {
+          "net": "IS_B_ADC",
+          "start": [
+            162.8511,
+            80.6036
+          ],
+          "end": [
+            163.7511,
+            80.6036
+          ],
+          "width": 0.15,
+          "layer": "In2.Cu"
+        },
+        "after": {
+          "net": "IS_B_ADC",
+          "start": [
+            162.8511,
+            80.5536
+          ],
+          "end": [
+            163.8011,
+            80.5536
+          ],
+          "width": 0.15,
+          "layer": "In2.Cu"
+        }
+      },
+      {
+        "uuid": "3e9eeb36-e74a-48ba-b856-9e13753469cc",
+        "before": null,
+        "after": {
+          "net": "/MCU - Bluetooth - CAN/BLE_RTS",
+          "start": [
+            162.45,
+            65.0547
+          ],
+          "end": [
+            159.7011,
+            67.8036
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "b5ac957e-5566-44e7-8373-e0270456bec4",
+        "before": {
+          "net": "IN1_B",
+          "start": [
+            139.1511,
+            95.3036
+          ],
+          "end": [
+            139.1511,
+            97.0036
+          ],
+          "width": 0.15,
+          "layer": "B.Cu"
+        },
+        "after": {
+          "net": "IN1_B",
+          "start": [
+            139.1511,
+            95.3036
+          ],
+          "end": [
+            139.1511,
+            96.9536
+          ],
+          "width": 0.15,
+          "layer": "B.Cu"
+        }
+      },
+      {
+        "uuid": "52f9b0f8-e6f5-4224-9dcb-7478813082b8",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/CAN_RX",
+          "start": [
+            165.2011,
+            70.3036
+          ],
+          "end": [
+            166.0511,
+            69.4536
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        },
+        "after": {
+          "net": "/MCU - Bluetooth - CAN/CAN_RX",
+          "start": [
+            165.2011,
+            70.3036
+          ],
+          "end": [
+            166.1011,
+            69.4036
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "5c83bd67-893f-4c06-bc14-398abdb3c9c4",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/CAN_RX",
+          "start": [
+            174.8511,
+            68.6536
+          ],
+          "end": [
+            174.8511,
+            68.1036
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        },
+        "after": {
+          "net": "/MCU - Bluetooth - CAN/CAN_RX",
+          "start": [
+            174.8511,
+            68.6036
+          ],
+          "end": [
+            174.8511,
+            68.1036
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "1b1afda6-a5ac-45ac-867a-48f2e58fa279",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/BLE_RTS",
+          "start": [
+            161.1486,
+            66.15
+          ],
+          "end": [
+            160.6986,
+            66.6
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        },
+        "after": null
+      },
+      {
+        "uuid": "87ffa001-acbb-4209-aa2d-3cc3f0567312",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/CAN_RX",
+          "start": [
+            166.0511,
+            69.4536
+          ],
+          "end": [
+            174.0511,
+            69.4536
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        },
+        "after": {
+          "net": "/MCU - Bluetooth - CAN/CAN_RX",
+          "start": [
+            166.1011,
+            69.4036
+          ],
+          "end": [
+            174.0511,
+            69.4036
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "3b85a819-6154-42b3-ae5f-e4b9034543bf",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/BLE_RTS",
+          "start": [
+            160.6986,
+            66.6
+          ],
+          "end": [
+            160.1511,
+            66.6
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        },
+        "after": null
+      },
+      {
+        "uuid": "d7a16833-9d7b-45e9-8fce-258e05d20cdc",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/BLE_RTS",
+          "start": [
+            159.7011,
+            67.05
+          ],
+          "end": [
+            159.7011,
+            70.3286
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        },
+        "after": null
+      },
+      {
+        "uuid": "fd430318-177c-4b7f-bf4f-d3a5c0add88c",
+        "before": null,
+        "after": {
+          "net": "/MCU - Bluetooth - CAN/BLE_CTS",
+          "start": [
+            161.0511,
+            62.3536
+          ],
+          "end": [
+            161.0511,
+            65.525
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "57144b88-9c7f-44ae-9d5e-a8c6541363cb",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/BLE_RTS",
+          "start": [
+            161.7011,
+            60.5036
+          ],
+          "end": [
+            162.15,
+            60.5036
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        },
+        "after": null
+      },
+      {
+        "uuid": "7b7d3684-615a-4e3a-bc14-65ae738c4f6b",
+        "before": {
+          "net": "IS_B_ADC",
+          "start": [
+            156.4011,
+            98.2536
+          ],
+          "end": [
+            148.5511,
+            106.1036
+          ],
+          "width": 0.15,
+          "layer": "In2.Cu"
+        },
+        "after": {
+          "net": "IS_B_ADC",
+          "start": [
+            156.4511,
+            98.2036
+          ],
+          "end": [
+            148.5511,
+            106.1036
+          ],
+          "width": 0.15,
+          "layer": "In2.Cu"
+        }
+      },
+      {
+        "uuid": "73f08ad2-b8c4-4d95-9f12-2aa1efaa446f",
+        "before": {
+          "net": "IN1_B",
+          "start": [
+            142.7011,
+            101.4536
+          ],
+          "end": [
+            142.4547,
+            101.7
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        },
+        "after": {
+          "net": "IN1_B",
+          "start": [
+            142.7511,
+            101.4036
+          ],
+          "end": [
+            142.4547,
+            101.7
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "42ce305f-4ba4-41b4-a42c-0954f9a63bbb",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/BLE_CTS",
+          "start": [
+            161.3736,
+            61.7036
+          ],
+          "end": [
+            160.9261,
+            62.1511
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        },
+        "after": null
+      },
+      {
+        "uuid": "8449b59e-5edc-429d-841c-c23de0317fdd",
+        "before": {
+          "net": "IN0_B",
+          "start": [
+            142.8511,
+            104.65
+          ],
+          "end": [
+            142.5011,
+            104.3
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        },
+        "after": {
+          "net": "IN0_B",
+          "start": [
+            142.8911,
+            104.69
+          ],
+          "end": [
+            142.5011,
+            104.3
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "ff8e1e84-a2ba-46d7-b522-4b0b0d4418ee",
+        "before": {
+          "net": "IS_B_ADC",
+          "start": [
+            162.7011,
+            80.7536
+          ],
+          "end": [
+            162.8511,
+            80.6036
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        },
+        "after": {
+          "net": "IS_B_ADC",
+          "start": [
+            162.7011,
+            80.7036
+          ],
+          "end": [
+            162.8511,
+            80.5536
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "cec6d6a7-69e9-4a4f-a8f5-b13be8403937",
+        "before": {
+          "net": "PWM_3",
+          "start": [
+            137.2011,
+            85.2536
+          ],
+          "end": [
+            137.2011,
+            110.3536
+          ],
+          "width": 0.15,
+          "layer": "In2.Cu"
+        },
+        "after": {
+          "net": "PWM_3",
+          "start": [
+            137.2011,
+            85.2536
+          ],
+          "end": [
+            137.2011,
+            110.3136
+          ],
+          "width": 0.15,
+          "layer": "In2.Cu"
+        }
+      },
+      {
+        "uuid": "1032da55-1e5c-487a-b48d-e596a1b88999",
+        "before": null,
+        "after": {
+          "net": "/MCU - Bluetooth - CAN/BLE_CTS",
+          "start": [
+            161.7011,
+            61.7036
+          ],
+          "end": [
+            161.0511,
+            62.3536
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "c0ef9cca-774d-45d1-9a6d-ff5ada26469a",
+        "before": {
+          "net": "Net-(U3-PA9)",
+          "start": [
+            160.7036,
+            63.4561
+          ],
+          "end": [
+            160.7036,
+            64.75
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        },
+        "after": null
+      },
+      {
+        "uuid": "f2092c61-1290-471f-8d8c-970e55e765ab",
+        "before": {
+          "net": "PWM_3",
+          "start": [
+            139.9663,
+            110.3536
+          ],
+          "end": [
+            140.7663,
+            111.1536
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        },
+        "after": {
+          "net": "PWM_3",
+          "start": [
+            139.9263,
+            110.3136
+          ],
+          "end": [
+            140.7663,
+            111.1536
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        }
+      },
+      {
+        "uuid": "9f8a9b8d-e2b2-4985-8332-1e98092a9d58",
+        "before": {
+          "net": "/MCU - Bluetooth - CAN/BLE_CTS",
+          "start": [
+            160.9261,
+            62.1511
+          ],
+          "end": [
+            160.9261,
+            65.65
+          ],
+          "width": 0.1,
+          "layer": "F.Cu"
+        },
+        "after": null
+      },
+      {
+        "uuid": "3e62280b-73e9-43dd-bc4c-96fc701d6417",
+        "before": {
+          "net": "IN1_B",
+          "start": [
+            142.7011,
+            100.5536
+          ],
+          "end": [
+            142.7011,
+            101.4536
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        },
+        "after": {
+          "net": "IN1_B",
+          "start": [
+            142.7511,
+            100.5536
+          ],
+          "end": [
+            142.7511,
+            101.4036
+          ],
+          "width": 0.15,
+          "layer": "F.Cu"
+        }
+      }
+    ],
+    "zone_outlines_and_settings_unchanged": true,
+    "changed_segments_angle_check": "0/45/90 degrees, <=2 nm tolerance"
+  }
+}

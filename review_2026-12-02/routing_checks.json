@@ -1,0 +1,260 @@
+{
+  "width_steps": [
+    {
+      "net": "/LED Outputs/OUT_B0",
+      "layer": "F.Cu",
+      "pos": [
+        128.525,
+        107.220001
+      ],
+      "widths": [
+        1.2,
+        0.18
+      ],
+      "ids": [
+        "2391fa21-8263-4d82-b16c-12ecca26ab9c",
+        "648b89e6-760c-4cc6-92bb-b83bd392d6bd"
+      ]
+    },
+    {
+      "net": "/LED Outputs/OUT_B1",
+      "layer": "F.Cu",
+      "pos": [
+        128.525,
+        92.220001
+      ],
+      "widths": [
+        0.18,
+        1.2
+      ],
+      "ids": [
+        "4846d599-1077-49fc-ba18-7a5fe3837845",
+        "ba5d05ec-c6f3-4798-beb8-db60b8e94868"
+      ]
+    },
+    {
+      "net": "/MCU - Bluetooth - CAN/GPIO_BTN3",
+      "layer": "F.Cu",
+      "pos": [
+        137.4,
+        120.1394
+      ],
+      "widths": [
+        0.15,
+        0.2
+      ],
+      "ids": [
+        "2be03086-1df1-4a27-93c0-00beec17b7a1",
+        "362ff0a1-368f-4a70-ad59-964615169381"
+      ]
+    },
+    {
+      "net": "Net-(Q8-G)",
+      "layer": "F.Cu",
+      "pos": [
+        154.7511,
+        122.75
+      ],
+      "widths": [
+        0.3,
+        0.18
+      ],
+      "ids": [
+        "a1208a89-8c1e-4909-a0a9-d91f42fae587",
+        "d1b34f41-edea-45b1-88f7-0cf8ea3001a9"
+      ]
+    },
+    {
+      "net": "+3V3",
+      "layer": "F.Cu",
+      "pos": [
+        163.9511,
+        83.9036
+      ],
+      "widths": [
+        0.15,
+        0.25
+      ],
+      "ids": [
+        "3b42764c-0397-4538-9a63-6ef2fa052af7",
+        "761397a1-c428-4fa0-b13f-748c2d5aa569"
+      ]
+    },
+    {
+      "net": "+3V3",
+      "layer": "F.Cu",
+      "pos": [
+        144.1,
+        118.509
+      ],
+      "widths": [
+        0.15,
+        0.2
+      ],
+      "ids": [
+        "3bfc0ac7-165c-45d9-bcfe-988d9e177bfa",
+        "c5fe7c3a-8a01-4a8f-be73-2831203dc523"
+      ]
+    },
+    {
+      "net": "+3V3",
+      "layer": "F.Cu",
+      "pos": [
+        169.1011,
+        71.8536
+      ],
+      "widths": [
+        0.25,
+        0.15
+      ],
+      "ids": [
+        "48c705a3-b239-4ca9-92a9-3627ec256d7d",
+        "5229eedd-7d70-4704-b962-e9f4d4384577"
+      ]
+    },
+    {
+      "net": "+3V3",
+      "layer": "F.Cu",
+      "pos": [
+        156.0,
+        92.266447
+      ],
+      "widths": [
+        0.2,
+        0.3
+      ],
+      "ids": [
+        "8344e95d-a216-445d-84ba-bf3b0ff65a05",
+        "e6587cf0-9867-41c9-89a2-1bb77ad7539f"
+      ]
+    },
+    {
+      "net": "+3V3",
+      "layer": "F.Cu",
+      "pos": [
+        153.6011,
+        81.1282
+      ],
+      "widths": [
+        0.25,
+        0.15
+      ],
+      "ids": [
+        "cb554e93-a536-43a7-9b47-3d6663d12fb3",
+        "f4bbeef0-9dda-49a3-83aa-6426e030c557"
+      ]
+    },
+    {
+      "net": "+3V3",
+      "layer": "F.Cu",
+      "pos": [
+        169.3511,
+        78.929
+      ],
+      "widths": [
+        0.25,
+        0.15
+      ],
+      "ids": [
+        "dd1a4d4e-d256-401e-9f2d-5086389b6583",
+        "eed5bc05-9690-4c67-a879-09c792cb9702"
+      ]
+    },
+    {
+      "net": "/MCU - Bluetooth - CAN/GPIO_BTN4",
+      "layer": "F.Cu",
+      "pos": [
+        144.1,
+        120.1394
+      ],
+      "widths": [
+        0.2,
+        0.15
+      ],
+      "ids": [
+        "1ed1f10f-acf1-4588-a8e3-d4189b82e557",
+        "92179cab-50b6-43ec-9839-79a65762b1b7"
+      ]
+    },
+    {
+      "net": "/MCU - Bluetooth - CAN/GPIO_BTN2",
+      "layer": "F.Cu",
+      "pos": [
+        130.5,
+        120.1394
+      ],
+      "widths": [
+        0.2,
+        0.15
+      ],
+      "ids": [
+        "ab65dc05-7abf-47c9-be48-4a71e095cabf",
+        "fdf9b1ca-2b74-4a67-aae5-5eacb7ad28a2"
+      ]
+    },
+    {
+      "net": "/MCU - Bluetooth - CAN/GPIO_BTN1",
+      "layer": "F.Cu",
+      "pos": [
+        123.6,
+        120.1394
+      ],
+      "widths": [
+        0.2,
+        0.15
+      ],
+      "ids": [
+        "09615925-5b14-4877-a709-b1304d30f469",
+        "dd3d5800-2e6e-4d6b-a2cd-88c1975dd27a"
+      ]
+    },
+    {
+      "net": "/LED Outputs/OUT_A0",
+      "layer": "F.Cu",
+      "pos": [
+        128.525,
+        77.220001
+      ],
+      "widths": [
+        0.18,
+        1.2
+      ],
+      "ids": [
+        "1c02ea14-5c72-4516-9ef9-a813e819c271",
+        "d4352ce2-a4e3-480e-bc41-5fd188a6d77e"
+      ]
+    },
+    {
+      "net": "/LED Outputs/OUT_A1",
+      "layer": "F.Cu",
+      "pos": [
+        128.525,
+        62.220001
+      ],
+      "widths": [
+        0.18,
+        1.2
+      ],
+      "ids": [
+        "abe8722c-74fe-4df8-ab61-42b0e06cfbed",
+        "f808761b-5b70-4ea7-983c-6fe4a788c58e"
+      ]
+    },
+    {
+      "net": "Net-(Q1-GND)",
+      "layer": "F.Cu",
+      "pos": [
+        141.6155,
+        79.0
+      ],
+      "widths": [
+        0.2,
+        0.18
+      ],
+      "ids": [
+        "580cfa59-76ab-401c-acef-99800277cb75",
+        "fd48684e-844e-4c23-9dbb-3a402a08139c"
+      ]
+    }
+  ]
+}
