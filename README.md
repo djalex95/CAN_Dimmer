@@ -436,6 +436,22 @@ DRC `_backup_vor_ki_aenderung/drc_r39.txt`: 0 Fehler, 0 offene Verbindungen. Es 
 - **Prüfung:** DRC `_backup_vor_ki_aenderung/drc_r44.txt` mit 0 Fehlern und 0 offenen Verbindungen; dieselben Warnungen wie vorher (14× Bibliotheks-Silk, 2× silk_over_copper, bewusst ungespiegelter Lagenmarker „4“). PCB-Padnetze gegen frische Netzliste: 485 Pads, 0 Abweichungen.
 - **BOM:** +1 rote Chip-LED 0603 (wie D16) und +1 Widerstand 1 kΩ 0603. Die Excel-BOM unter `outputs/` ist noch nicht nachgezogen.
 
+## Rev – Signal-Vias 0,45/0,3 statt 0,45/0,2 (03.12.2026)
+
+- **Ziel:** Alle Signal-Vias bekommen eine 0,3-mm-Bohrung. Bei JLCPCB gelten Bohrungen ab 0,3 mm als Standardprozess, darunter als Kleinbohrung. Der Durchmesser bleibt bei 0,45 mm, der Restring wird damit 0,075 mm (JLCPCB: 0,05 mm Minimum, 0,075 mm empfohlen).
+- **Projekt:** Mindestrestring in den Designregeln von 0,1 auf 0,075 mm gesenkt. Standard-Via aller Netzklassen jetzt 0,45/0,3. Abstandsregeln unverändert, auch Bohrung–Kupfer 0,25 mm.
+- **PCB:** 137 Vias von 0,45/0,2 auf 0,45/0,3 umgestellt; die 301 Leistungs- und GND-Vias (0,6/0,3) bleiben unverändert.
+- **Verschoben:** 7 Vias waren mit der größeren Bohrung 0,006–0,022 mm zu nah an fremdem Kupfer. Sie sind um 0,04–0,05 mm verschoben; die angeschlossenen Bahnenden sind so mitgezogen, dass alle Winkel 45° bleiben:
+  - IN1_B (→ 142,75/100,55), B.Cu-Knick bei x 139,15 angepasst
+  - IS_B_ADC (→ 156,45/88,45 und → 162,85/80,55)
+  - DIAG_LED (→ 149,60/66,75)
+  - CAN_RX (beide Vias der B.Cu-Brücke 0,05 mm nach oben, F.Cu-Bahn mit)
+  - IN0_B (→ 142,89/105,04)
+  - PWM_3 (→ 137,20/110,31)
+- **Übernommen:** Alex' Neuführung von BLE_RTS/BLE_CTS am BLE-Modul aus KiCad ist übernommen.
+- **Prüfung:** DRC `_backup_vor_ki_aenderung/drc_r45.txt` mit 0 Fehlern und 0 offenen Verbindungen; dieselben 17 Warnungen wie vorher. Eigenprüfung: Jede 0,3-mm-Via-Bohrung hält ≥ 0,25 mm zu fremdem Kupfer auf allen Lagen.
+- **Testkopie:** Der Vorabtest liegt in `_via_test_0p3/`, nicht versioniert, und kann gelöscht werden.
+
 ## Sicherungen
 
 Git-Historie bleibt in `.git` erhalten. Alte lokale Dateihistorie, manuelle Sicherungen und veraltete Berichte liegen ausserhalb des Projekts unter `../KiCadProject-Archiv/`. Neue KiCad-Sicherungen weiterhin verwenden; sie wurden nicht deaktiviert.
