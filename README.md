@@ -4,13 +4,15 @@ KiCad-10-Projekt fuer einen vierkanaligen CAN-/Bluetooth-LED-Dimmer.
 
 ![CAN LED Dimmer – 3D-Ansicht der Oberseite](docs/design/assets/pcb_render.png)
 
-## Aktueller Prüfstand – Rev 0.2, 03.12.2026
+## Aktueller Prüfstand – Rev 0.3, 03.12.2026
+
+**Via-Stand Rev. 0.3:** 137 Vias mit 0,45/0,3 mm, 301 Vias mit 0,6/0,3 mm; Review ohne neue blockierende Befunde.
 
 **RJ45 J3/J4 stehen jetzt 1 mm über die rechte Platinenkante.** Die CAN-/Schirmleitungen und der Bestückungsdruck sind angepasst. Platinenmaß und Designregeln bleiben unverändert.
 
 Neue Fehler-LED **D22 mit R49 (1 kΩ)** an **PB10**, aktiv High, ist im Schaltplan und Layout enthalten. ERC: 0 Verstöße. DRC nach Zonenfüllung: 0 Fehler, 0 offene Verbindungen; bekannte Druck-/Textwarnungen und das C6-Datenblattfeld bleiben dokumentiert. RTS/CTS sind für Hardware-Flusssteuerung gekreuzt.
 
-[PCB-Review mit Befunden und Prüfgrenzen](docs/design/REVIEW_RJ45_REV02_2026-12-03.md) · [Gerber- und Bohrdaten als ZIP](manufacturing/2026-12-03_rev02/CAN_LED_Dimmer_Rev02_Gerber.zip) · [Fertigungshinweise](manufacturing/2026-12-03_rev02/README.md)
+[PCB-Review mit Befunden und Prüfgrenzen](docs/design/REVIEW_VIAS_REV03_2026-12-03.md) · [Gerber- und Bohrdaten als ZIP](manufacturing/2026-12-03_rev03/CAN_LED_Dimmer_Rev03_Gerber.zip) · [Fertigungshinweise](manufacturing/2026-12-03_rev03/README.md)
 
 Der Export ist für unbestückte Prototyp-Platinen vorgesehen: **100 × 80 mm, 4 Lagen, 1,6 mm**. Betrieb weiterhin nur im **12-V-Bordnetz**. Die alte „24 V optional“-Notiz im Schaltplan ist keine Freigabe. Für die Bestückung D22/R49 in der bisherigen Einkaufs-BOM ergänzen. Sicherungsangaben (10 A im Schaltplan, 15 A in dieser README) vor Inbetriebnahme konsistent festlegen.
 
@@ -438,10 +440,10 @@ DRC `_backup_vor_ki_aenderung/drc_r39.txt`: 0 Fehler, 0 offene Verbindungen. Es 
 
 ## Rev – Signal-Vias 0,45/0,3 statt 0,45/0,2 (03.12.2026)
 
-- **Ziel:** Alle Signal-Vias bekommen eine 0,3-mm-Bohrung. Bei JLCPCB gelten Bohrungen ab 0,3 mm als Standardprozess, darunter als Kleinbohrung. Der Durchmesser bleibt bei 0,45 mm, der Restring wird damit 0,075 mm (JLCPCB: 0,05 mm Minimum, 0,075 mm empfohlen).
+- **Ziel:** Alle Signal-Vias bekommen eine 0,3-mm-Bohrung. Eine Kostenersparnis gegenüber 0,45/0,2 mm ist nicht pauschal belegt; siehe aktuelles Via-Review und JLCPCB-Fertigungsgrenzen. Der Durchmesser bleibt bei 0,45 mm, der Restring wird damit 0,075 mm (JLCPCB: 0,05 mm Minimum, 0,075 mm empfohlen).
 - **Projekt:** Mindestrestring in den Designregeln von 0,1 auf 0,075 mm gesenkt. Standard-Via aller Netzklassen jetzt 0,45/0,3. Abstandsregeln unverändert, auch Bohrung–Kupfer 0,25 mm.
 - **PCB:** 137 Vias von 0,45/0,2 auf 0,45/0,3 umgestellt; die 301 Leistungs- und GND-Vias (0,6/0,3) bleiben unverändert.
-- **Verschoben:** 7 Vias waren mit der größeren Bohrung 0,006–0,022 mm zu nah an fremdem Kupfer. Sie sind um 0,04–0,05 mm verschoben; die angeschlossenen Bahnenden sind so mitgezogen, dass alle Winkel 45° bleiben:
+- **Verschoben:** 8 Vias waren mit der größeren Bohrung 0,006–0,022 mm zu nah an fremdem Kupfer. Sie sind um 0,04–0,05 mm verschoben; die angeschlossenen Bahnenden sind so mitgezogen, dass alle Winkel 45° bleiben:
   - IN1_B (→ 142,75/100,55), B.Cu-Knick bei x 139,15 angepasst
   - IS_B_ADC (→ 156,45/88,45 und → 162,85/80,55)
   - DIAG_LED (→ 149,60/66,75)
