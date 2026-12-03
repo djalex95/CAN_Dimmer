@@ -1,5 +1,7 @@
 # Fertigungsdaten Rev 0.5 – 03.12.2026
 
+Erneuter Abgleich am 03.12.2026: Alle Quell- und Fertigungsdateien stimmen mit den SHA-256-Werten im Manifest überein; alle 12 ZIP-Einträge stimmen mit den Einzeldateien überein. Aktuelle [DRC-](../../docs/design/checks_rev05_20261203/drc.json) und [ERC-Protokolle](../../docs/design/checks_rev05_20261203/erc.json) sind beigefügt. Zusätzlich zu den sechs DRC-Warnungen besteht die bekannte Paritätswarnung zum Datenblattfeld von C6. Ober- und Unterseitenrendering wurden aus diesem Quellstand neu erzeugt und visuell geprüft.
+
 Aktuelle Bestelldatei: [CAN_LED_Dimmer_Rev05_Gerber.zip](CAN_LED_Dimmer_Rev05_Gerber.zip). Ersetzt Rev 0.4; nicht mit Dateien älterer Revisionen mischen.
 
 - 4 Lagen, 100 × 80 mm, Dicke 1,6 mm. Kupfer außen 35 µm, innen 17,5 µm laut Projekt-Stackup; Oberfläche bleifreies HAL.
