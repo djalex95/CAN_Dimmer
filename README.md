@@ -2,6 +2,8 @@
 
 KiCad-10-Projekt fuer einen vierkanaligen CAN-/Bluetooth-LED-Dimmer.
 
+**Lokaler Layout-Arbeitsstand vom 03.12.2026:** Klemmen zusätzlich vorne beschriftet, Lötstoppstege an Q1/Q2/U4 verbreitert und Bauteilreferenzen geordnet. [Review und aktuelle Vorschau](docs/design/REVIEW_LAYOUT_2026-12-03.md). Fünf neue Schrifthöhenwarnungen betreffen die kleinen Zusatztexte vor J5. Die nachfolgenden Rev.-0.4-Fertigungsdaten enthalten diese Änderungen noch nicht.
+
 ![CAN LED Dimmer – 3D-Ansicht der Oberseite](docs/design/assets/pcb_render.png)
 
 ## Aktueller Prüfstand – Rev 0.4, 03.12.2026
@@ -455,6 +457,23 @@ DRC `_backup_vor_ki_aenderung/drc_r39.txt`: 0 Fehler, 0 offene Verbindungen. Es 
 - **Übernommen:** Alex' Neuführung von BLE_RTS/BLE_CTS am BLE-Modul aus KiCad ist übernommen.
 - **Prüfung:** DRC `_backup_vor_ki_aenderung/drc_r45.txt` mit 0 Fehlern und 0 offenen Verbindungen; dieselben 17 Warnungen wie vorher. Eigenprüfung: Jede 0,3-mm-Via-Bohrung hält ≥ 0,25 mm zu fremdem Kupfer auf allen Lagen.
 - **Testkopie:** Der Vorabtest liegt in `_via_test_0p3/`, nicht versioniert, und kann gelöscht werden.
+
+## Rev – Ausgangs-FET-Beschaltung (Alex) geprüft, Bestückungsdruck nachgezogen (03.12.2026)
+
+- **Prüfung von Alex' Layoutänderung:**
+  - Z-Dioden D7–D10 sitzen jetzt direkt über Q3/Q4/Q6/Q11. Polung stimmt: Anode an Gate, Kathode an Source (OUT_x). Die Gate-Source-Klemmschleife ist kurz.
+  - R1/R4/R9/R13 (3,3 kΩ) liegen weiterhin zwischen Gate und Source; COUT C29–C32 liegen weiterhin an OUT_x/GND.
+  - Alle Netze stimmen, 0 offene Verbindungen.
+- **Korrigiert:**
+  - Q3-Gatebahn hatte einen 90°-Knick mit 0,15-mm-Kleinstsegment (125,95/60,90 → 126,10/60,90). Neu durchgehend 45° von D7-A bis x 126,10, dann senkrecht zum Gate.
+  - Verwaistes Via Net-(Q6-G) bei (123,5/88,5) aus der alten Gateführung entfernt.
+- **Hinweis (nicht geändert):** C32 (COUT OUT_B1) sitzt jetzt bei Q6, ca. 7 mm von den Q2-Ausgangspins entfernt. C29–C31 liegen direkt am Treiber. Für die Klemmung am BTS-Ausgang wäre die Position am Pin günstiger; elektrisch sonst unkritisch.
+- **Bestückungsdruck:**
+  - Q3/Q4/Q6/Q11-Referenzen links neben die Z-Dioden; sie lagen vorher auf den D-Anoden.
+  - D7-Referenz rechts neben D7 (senkrecht), D10-Referenz oberhalb von D10.
+  - Projektname/Rev-Zeile 0,5 bzw. 1,2 mm nach oben, damit sie nicht in D7 laufen.
+  - Referenzen C28, C31, R14, Q12 und Q5 neu gesetzt; die dazugehörigen, nun überflüssigen Zuordnungslinien entfernt.
+- **Prüfung:** DRC `_backup_vor_ki_aenderung/drc_r47.txt`: 0 Fehler, 0 offene Verbindungen, keine Silk-Überlappungen mehr. Verbleibend: die 5 bekannten Schrifthöhenwarnungen J5 und die bewusst ungespiegelte „4“.
 
 ## Sicherungen
 

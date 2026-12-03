@@ -1,0 +1,19 @@
+{
+  "copper_pads_tracks_vias_zones_contour_unchanged": true,
+  "design_rules_unchanged": true,
+  "user_input_preserved_as_baseline": true,
+  "allowed_changes": [
+    "reference_fields",
+    "front_silkscreen_labels_and_leaders",
+    "J5_J6_front_silk_outline",
+    "solder_mask_expansion"
+  ],
+  "drc_errors": 0,
+  "unconnected": 0,
+  "remaining_warnings": [
+    "deliberately nonmirrored layer marker 4",
+    "5 text-height warnings: J5 front labels 0.6 mm"
+  ],
+  "schematic_parity_warning": "C6 Datasheet field",
+  "terminal_labels": "17 labels in existing free strip; outline unchanged"
+}

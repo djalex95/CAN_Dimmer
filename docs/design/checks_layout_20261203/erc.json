@@ -1,0 +1,51 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-03T14:00:58",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/a168f1dc-c10d-4e08-bf2f-acc100395e2c",
+            "violations": []
+        },
+        {
+            "path": "/MCU - Bluetooth - CAN/",
+            "uuid_path": "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473",
+            "violations": []
+        },
+        {
+            "path": "/Power Supply/",
+            "uuid_path": "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/8170491a-fb32-44a3-b2d5-7fdd090eb7d9",
+            "violations": []
+        },
+        {
+            "path": "/LED Outputs/",
+            "uuid_path": "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2",
+            "violations": []
+        }
+    ],
+    "source": "CAN LED Dimmer.kicad_sch"
+}
