@@ -1,3 +1,5 @@
+> **Überholt durch Rev 0.6 (Variante A, 06.12.2026):** R18/R20 = 1,8 kOhm 0603 >= 0,2 W Anti-Surge, R50/R51 entfallen, BAT54S (D23/D24) klemmt IS_x_ADC gegen 3V3/GND. Details siehe README, Abschnitt Rev 0.6.
+
 # Sense-Widerstände im Schaltplan geändert
 
 Geändert: LED Outputs.kicad_sch, 2026-12-06.

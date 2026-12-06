@@ -4,7 +4,7 @@
 	(generator_version "10.0")
 	(uuid "79e5a5f7-647d-4c04-9a41-d18f9e334c21")
 	(paper "User" 361.188 269.494)
-	(title_block (date "2026-12-03") (rev "0.5"))
+	(title_block (date "2026-12-06") (rev "0.6"))
 	(lib_symbols
 		(symbol "CAN LED Dimmer-eagle-import:PWR_FLAG"
 			(power global)
@@ -819,6 +819,301 @@
 						(effects
 							(font
 								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CAN LED Dimmer-eagle-import:D_BAV99"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 2.54 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.0795)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" ""
+				(at 2.54 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.0795)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "CAN LED Dimmer:SOT95P237X110-3N"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MANUFACTURER" "PANJIT"
+				(at 2.54 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "BAV99"
+				(at 2.54 -3.048 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_BAV99_1_0"
+				(polyline
+					(pts
+						(xy -2.54 0.635) (xy -2.54 -0.635)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -2.54 0.635)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -2.54 -0.635)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -1.27 0.635)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -1.27 -0.635)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0.635) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 1.27 -0.635)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 1.27 0.635)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 1.27 -0.635)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.54 0.635)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.54 -0.635)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin bidirectional line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 0 2.54 270)
+					(length 2.54)
+					(name "COMMON"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0 0)
 							)
 						)
 					)
@@ -8480,7 +8775,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "1.2k"
+		(property "Value" "1.8k"
 			(at 99.06 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8491,7 +8786,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R20"
 			(at 96.52 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -8513,7 +8808,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "R_SENSE BTS7020 IS, 1.8k 1% 0603 >= 0.2 W Anti-Surge, z. B. Panasonic ERJ-P03 (0.2 W) (Kanal 3/4)"
 			(at 96.52 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -8535,7 +8830,7 @@
 				)
 			)
 		)
-		(property "PACKAGE_SIZE" "1206"
+		(property "PACKAGE_SIZE" "0603"
 			(at 96.52 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -8561,7 +8856,7 @@
 			(uuid "3fa7c93c-9f42-4b32-b5ec-98eae2d1afdb")
 		)
 		(property "Tolerance" "1%" (at 96.52 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Power" "0.25 W" (at 96.52 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Power" "0.2 W" (at 96.52 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1"
 			(uuid "a5bce05e-2d54-466a-8def-f6b99fcb131a")
 		)
@@ -10812,7 +11107,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "1.2k"
+		(property "Value" "1.8k"
 			(at 99.06 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10823,7 +11118,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R18"
 			(at 96.52 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -10845,7 +11140,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "R_SENSE BTS7020 IS, 1.8k 1% 0603 >= 0.2 W Anti-Surge, z. B. Panasonic ERJ-P03 (0.2 W) (Kanal 1/2)"
 			(at 96.52 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -10867,7 +11162,7 @@
 				)
 			)
 		)
-		(property "PACKAGE_SIZE" "1206"
+		(property "PACKAGE_SIZE" "0603"
 			(at 96.52 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -10890,7 +11185,7 @@
 			)
 		)
 		(property "Tolerance" "1%" (at 96.52 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Power" "0.25 W" (at 96.52 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Power" "0.2 W" (at 96.52 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1"
 			(uuid "a504a7b0-8963-467d-8b9c-a0c58e37799e")
 		)
@@ -15384,8 +15679,9 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
-		(at 66.0400 81.2800 90)
+		(lib_id "CAN LED Dimmer-eagle-import:D_BAV99")
+		(at 58.42 76.20 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15393,31 +15689,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3fa0f6e0-af19-4e84-8031-1fbd38443a40")
-		(property "Reference" "R50"
-			(at 63.5000 81.2800 0)
+		(uuid "eaa41ce9-2302-4cdb-94c1-b59543a58b36")
+		(property "Reference" "D23"
+			(at 55.88 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.778 1.5113)
+					(size 1.27 1.0795)
 				)
-				(justify bottom)
+				(justify right)
 			)
 		)
-		(property "Value" "1k"
-			(at 68.5800 81.2800 0)
+		(property "Value" "BAT54S"
+			(at 55.88 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.778 1.5113)
+					(size 1.27 1.0795)
 				)
-				(justify top)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 66.0400 81.2800 0)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 58.42 76.20 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15428,7 +15724,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.0400 81.2800 0)
+			(at 58.42 76.20 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15438,8 +15734,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 66.0400 81.2800 0)
+		(property "Description" "Schottky-Klemmung IS_A_ADC auf 3V3/GND (ADC-Pin max. 4 V)"
+			(at 58.42 76.20 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15449,8 +15745,8 @@
 				)
 			)
 		)
-		(property "CATEGORY" "Resistors"
-			(at 66.0400 94.9960 0)
+		(property "MANUFACTURER" "Nexperia"
+			(at 58.42 80.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15460,8 +15756,8 @@
 				)
 			)
 		)
-		(property "PACKAGE_SIZE" "0603"
-			(at 66.0400 96.5200 0)
+		(property "MPN" "BAT54S,215"
+			(at 58.42 82.30 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15471,40 +15767,56 @@
 				)
 			)
 		)
-		(property "PACKAGE_TYPE" "Surface Mount"
-			(at 66.0400 98.0440 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%" (at 66.0400 81.2800 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Power" "0.1 W" (at 66.0400 81.2800 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(pin "1"
-			(uuid "4e3a59aa-68f0-486b-a6bc-ce8d6546d032")
+		(pin "3"
+			(uuid "1edc7ff8-bf94-46bb-b9c8-b849fcc5dde1")
 		)
 		(pin "2"
-			(uuid "fefae29d-6e4b-4248-a690-8802e6a47435")
+			(uuid "8ef094ce-39da-48f9-a857-8a3f1e63feff")
+		)
+		(pin "1"
+			(uuid "070cd146-74ee-44ec-b7a2-e7b2a5c1f7f7")
 		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
-					(reference "R50")
+					(reference "D23")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(wire (pts (xy 66.04 76.20) (xy 81.28 76.20)) (stroke (width 0) (type default)) (uuid "44dcf400-7225-4488-b805-9a051498e435"))
-	(wire (pts (xy 66.04 86.36) (xy 81.28 86.36)) (stroke (width 0) (type default)) (uuid "5223f89c-abc5-48a9-904e-0c8cc1f05609"))
+	(wire (pts (xy 60.96 76.20) (xy 81.28 76.20)) (stroke (width 0) (type default)) (uuid "44dcf400-7225-4488-b805-9a051498e435"))
+	(wire (pts (xy 58.42 86.36) (xy 81.28 86.36)) (stroke (width 0) (type default)) (uuid "5223f89c-abc5-48a9-904e-0c8cc1f05609"))
+	(wire (pts (xy 58.42 81.28) (xy 58.42 86.36)) (stroke (width 0) (type default)) (uuid "3b62625c-ebf2-4ff0-8f62-25f6fb682abb"))
+	(global_label "+3V3"
+		(shape bidirectional)
+		(at 58.42 71.12 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6d739a13-2a56-4c6d-9a3f-c59f6d613f45")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 50.8 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(junction (at 81.28 86.36) (diameter 0) (color 0 0 0 0) (uuid "19050181-e140-4aba-8c4e-d8a85068e3c9"))
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
-		(at 66.0400 149.8600 90)
+		(lib_id "CAN LED Dimmer-eagle-import:D_BAV99")
+		(at 58.42 144.78 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15512,31 +15824,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "56bb4230-cee6-47d9-820e-d51a1b5896a2")
-		(property "Reference" "R51"
-			(at 63.5000 149.8600 0)
+		(uuid "8a203f6d-646e-468d-a508-af379a47246d")
+		(property "Reference" "D24"
+			(at 55.88 143.51 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.778 1.5113)
+					(size 1.27 1.0795)
 				)
-				(justify bottom)
+				(justify right)
 			)
 		)
-		(property "Value" "1k"
-			(at 68.5800 149.8600 0)
+		(property "Value" "BAT54S"
+			(at 55.88 146.05 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.778 1.5113)
+					(size 1.27 1.0795)
 				)
-				(justify top)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 66.0400 149.8600 0)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 58.42 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15547,7 +15859,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.0400 149.8600 0)
+			(at 58.42 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15557,8 +15869,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 66.0400 149.8600 0)
+		(property "Description" "Schottky-Klemmung IS_B_ADC auf 3V3/GND (ADC-Pin max. 4 V)"
+			(at 58.42 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15568,8 +15880,8 @@
 				)
 			)
 		)
-		(property "CATEGORY" "Resistors"
-			(at 66.0400 163.5760 0)
+		(property "MANUFACTURER" "Nexperia"
+			(at 58.42 149.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15579,8 +15891,8 @@
 				)
 			)
 		)
-		(property "PACKAGE_SIZE" "0603"
-			(at 66.0400 165.1000 0)
+		(property "MPN" "BAT54S,215"
+			(at 58.42 150.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15590,36 +15902,51 @@
 				)
 			)
 		)
-		(property "PACKAGE_TYPE" "Surface Mount"
-			(at 66.0400 166.6240 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%" (at 66.0400 149.8600 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Power" "0.1 W" (at 66.0400 149.8600 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(pin "1"
-			(uuid "9392da0a-9838-4c13-a4af-90bd5c882923")
+		(pin "3"
+			(uuid "84ff943a-cac5-45f6-a992-f99568f0349a")
 		)
 		(pin "2"
-			(uuid "07130221-d277-41a3-ab03-5369892877a6")
+			(uuid "0ccafd10-e25e-4417-98fd-4d83f9daec66")
+		)
+		(pin "1"
+			(uuid "0d033635-b8cb-4886-a2f6-bcf267519928")
 		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
-					(reference "R51")
+					(reference "D24")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(wire (pts (xy 66.04 144.78) (xy 81.28 144.78)) (stroke (width 0) (type default)) (uuid "899bf2a4-8bc8-4f2c-8375-60ae1d84e685"))
-	(wire (pts (xy 66.04 154.94) (xy 81.28 154.94)) (stroke (width 0) (type default)) (uuid "d7aa7ef9-26df-4258-b3be-d284b82a992c"))
+	(wire (pts (xy 60.96 144.78) (xy 81.28 144.78)) (stroke (width 0) (type default)) (uuid "899bf2a4-8bc8-4f2c-8375-60ae1d84e685"))
+	(wire (pts (xy 58.42 154.94) (xy 81.28 154.94)) (stroke (width 0) (type default)) (uuid "d7aa7ef9-26df-4258-b3be-d284b82a992c"))
+	(wire (pts (xy 58.42 149.86) (xy 58.42 154.94)) (stroke (width 0) (type default)) (uuid "d67714c3-f24c-4637-9f76-f537bae3b190"))
+	(global_label "+3V3"
+		(shape bidirectional)
+		(at 58.42 139.70 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d0fdcf56-5162-47c2-b80c-28dc32333c56")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 50.8 139.70 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(junction (at 81.28 154.94) (diameter 0) (color 0 0 0 0) (uuid "17981e01-13e9-4a13-bdc9-bbda48ebda7c"))
 
 	(text "BTS7020-2EPA: I_S ist ein Stromausgang; DEN aktiviert, DSEL waehlt den Kanal.\nNormalbetrieb: I_IS = I_Last / k_ILIS (typ. 3700; bei 5 A etwa 1.35 mA).\nDEN = LOW: hochohmig, Leckstrom max. 0.5 uA unter Datenblattbedingungen.\nFehlerdiagnose (z.B. Schutzabschaltung): I_IS(FAULT) max. 10 mA.\nSense-Saettigung bei hohem Laststrom: I_IS(SAT) max. 15 mA.\nOpen Load im AUS-Zustand: I_IS(OLOFF) max. 3.5 mA (Diagnosebedingungen beachten).\nQuelle: Infineon BTS7020-2EPA, Rev. 1.11, Kap. 9, Tabellen 20/21, Abb. 37/38."
@@ -15628,7 +15955,7 @@
 		(uuid "8bd47bec-532f-4ba4-9ff5-d2bf91fe9c40")
 	)
 
-	(text "Sense-Netzwerk je IC: R18/R20 = 1.2k, 1%, 1206, 0.25 W; R17/R19 = 4.7k; R50/R51 = 1k.\nR_eff = 1.2k || (4.7k + 1k) = 991.3 Ohm; U_IS = I_IS * R_eff; U_ADC = U_IS / 5.7.\nP_Sense = U_IS^2 / 1.2k; P_4.7k = (U_IS / 5.7k)^2 * 4.7k; P_1k = U_ADC^2 / 1k.\nBei 10 mA: U_IS = 9.91 V; U_ADC = 1.739 V; P_Sense / P_4.7k / P_1k = 81.9 / 14.2 / 3.0 mW.\nBei 15 mA: U_IS = 14.87 V; U_ADC = 2.609 V; P_Sense / P_4.7k / P_1k = 184.3 / 32.0 / 6.8 mW.\nNominalwerte, DC/stationaer. 15 mA setzt ausreichende Versorgung/Compliance voraus (nicht bei 12 V).\n0.25 W: 74% nominale Auslastung; Toleranzen und Temperatur-Derating des konkreten Typs pruefen.\nR50/R51 bleiben erforderlich: unterer ADC-Teilerzweig parallel zu C1/C2."
+	(text "Sense-Netzwerk je IC (Variante A, 06.12.2026): R18/R20 = R_SENSE 1.8k, 1%, 0603, >= 0.2 W (Anti-Surge, z. B. ERJ-P03; 1206 passt im Layout nicht); R17/R19 = 4.7k Vorwiderstand;\nD23/D24 = BAT54S Schottky-Klemmung des ADC-Knotens auf 3V3/GND; kein Teiler (R50/R51 entfallen). C1/C2 = 1 nF.\nNormalbetrieb: U_ADC = U_IS = I_L / 3700 * 1.8k -> 5 A: 2.43 V (kILIS +-4.1 % bei 4 A), 1 A: 0.49 V, 0.5 A: 0.24 V.\nFehler: I_IS(FAULT) min 4.4 mA -> >= 7.9 V, begrenzt auf V_S - ca. 1 V -> ADC geklemmt. FW-Schwelle ca. 3.0 V = Fehler/Ueberstrom (ab ca. 6.2 A typ.).\nKlemmstrom je Knoten durch IS-Stromquelle begrenzt: I_IS(FAULT) 10 mA -> U_IS 14.0 V, 2.2 mA; I_IS(SAT) 15 mA -> 3.6 mA. Nur 2 Knoten (A/B): max. ca. 7 mA in 3V3.\nSTM32C5: PC2/PC3 keine positive Injektion, Pin max. 4.0 V im Analogmodus -> Schottky noetig (BAV99/Si waere zu hoch).\nP(R_SENSE): 110 mW bei Fault, max. 230 mW bei I_IS(SAT). R_SENSE > 820 Ohm erfuellt, keine Obergrenze im Datenblatt; V_S - V_IS >= 1 V bis ca. 6 A erfuellt.\nLeckstrom BAT54S bei hoher Temperatur erzeugt Offset ueber 4.7k + 1.8k: Kalibrierung pro Kanal."
 		(at 22.86 226 0)
 		(effects (font (size 1.1 1.1)) (justify left top))
 		(uuid "40578b05-dd7c-4b62-8ef7-fa332db55bbf")

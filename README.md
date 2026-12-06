@@ -4,14 +4,12 @@ KiCad-10-Projekt fuer einen vierkanaligen CAN-/Bluetooth-LED-Dimmer.
 
 ![CAN LED Dimmer – 3D-Ansicht der Oberseite, Rev 0.5](docs/design/assets/pcb_render.png)
 
-## Aktueller Stand – Rev 0.5, 03.12.2026
+## Aktueller Stand – Rev 0.6, 06.12.2026
 
-**Fertigungsdaten Rev 0.5:** [Gerber- und Bohrdaten als ZIP](manufacturing/2026-12-03_rev05/CAN_LED_Dimmer_Rev05_Gerber.zip) · [Fertigungshinweise](manufacturing/2026-12-03_rev05/README.md). Ersetzt Rev 0.4.
+**Fertigungsdaten Rev 0.6 noch nicht erzeugt.** Die Gerber von Rev 0.5 (unten) enthalten die neue Strommessbeschaltung nicht.
 
-- Ausgangs-FET-Beschaltung neu platziert: Z-Dioden D7–D10 direkt am FET, Gateführung nur auf F.Cu, COUT C29/C31/C32 versetzt.
-- Klemmen vorne beschriftet, Lötstoppstege an Q1/Q2/U4 verbreitert, Bestückungsdruck geordnet ([Layout-Review](docs/design/REVIEW_LAYOUT_2026-12-03.md)).
-- Vias: 125 × 0,45/0,3 mm, 300 × 0,6/0,3 mm. Fehler-LED D22/R49 an PB10, RTS/CTS für Hardware-Flusssteuerung gekreuzt.
-- ERC 0. DRC: 0 Fehler, 0 offene Verbindungen; 6 Warnungen (5 × Schrifthöhe 0,6 mm der Zusatztexte vor J5, bewusst ungespiegelte Lagenmarker-„4“).
+- Strommessung BTS7020 (Variante A): R18/R20 = R_SENSE **1,8 kΩ** 1 % (vorher 180 Ω), Teiler R50/R51 entfallen, neu **D23/D24 BAT54S** (SOT-23) als Schottky-Klemmung der ADC-Knoten IS_A_ADC/IS_B_ADC auf 3V3/GND. Details unter „Rev 0.6 – Strommessung“.
+- ERC 0. DRC: 0 Fehler, 0 offene Verbindungen; 6 Warnungen wie Rev 0.5 (5 × Schrifthöhe 0,6 mm vor J5, ungespiegelter Lagenmarker „4“). Netzliste Schaltplan ↔ PCB verglichen (nur Platinenteile H1–H4/LOGO1 ohne Symbol).
 
 Der Export ist für unbestückte Prototyp-Platinen vorgesehen: **100 × 80 mm, 4 Lagen, 1,6 mm**. Betrieb weiterhin nur im **12-V-Bordnetz**. Die alte „24 V optional“-Notiz im Schaltplan ist keine Freigabe. Für die Bestückung D22/R49 in der bisherigen Einkaufs-BOM ergänzen. Sicherungsangaben (10 A im Schaltplan, 15 A in dieser README) vor Inbetriebnahme konsistent festlegen.
 
@@ -72,6 +70,44 @@ Der gemeinsame ACT45B/SRF0504-Footprint hat Kupferpads fuer beide Gehaeuse, aber
 ## Historisches Änderungsprotokoll
 
 Die folgenden Abschnitte dokumentieren Zwischenstände. Dort als offen bezeichnete Routingprobleme sind nicht automatisch aktuelle Befunde; maßgebend ist das oben verlinkte Review.
+
+## Rev 0.6 – Strommessung BTS7020 mit Schottky-Klemmung (06.12.2026)
+
+**Ziel:** Mehr Messsignal für die Laststrommessung. Mit 1,2 kΩ und Teiler 4,7 k/1 k lagen bei 5 A nur ca. 0,24 V am ADC.
+
+| Bauteil | Rev 0.5 (PCB) | Rev 0.6 |
+|---|---|---|
+| R18, R20 (R_SENSE) | 180 Ω, 0603 | 1,8 kΩ 1 %, 0603, ≥ 0,2 W Anti-Surge (z. B. Panasonic ERJ-P03) |
+| R17, R19 | 4,7 kΩ | 4,7 kΩ (Vorwiderstand zum ADC, unverändert) |
+| R50, R51 | (nur Schaltplan, 1 kΩ) | entfallen |
+| D23, D24 | – | BAT54S (Nexperia BAT54S,215), SOT-23: Pin 1 GND, Pin 2 +3V3, Pin 3 ADC-Knoten |
+| C1, C2 | 1 nF | 1 nF (unverändert, τ mit 4,7 kΩ ≈ 4,7 µs) |
+
+Auslegung (Infineon BTS7020-2EPA Rev 1.11, Kap. 9; k_ILIS typ. 3700):
+
+- Normalbetrieb: U_ADC = I_L / 3700 × 1,8 kΩ → 5 A: **2,43 V**, 1 A: 0,49 V, 0,5 A: 0,24 V. k_ILIS-Toleranz ±4,1 % bei 4 A, ±12 % bei 1 A → Kalibrierung pro Kanal.
+- Fehler: I_IS(FAULT) min. 4,4 mA → U_IS ≥ 7,9 V, begrenzt auf V_S − ca. 1 V → ADC geklemmt (≈ 3,6 V). **Firmware wertet ADC ≥ ca. 3,0 V als Fehler/Überstrom** (entspricht typ. ca. 6,2 A).
+- R_SENSE > 820 Ω erfüllt (Datenblatt nennt keine Obergrenze); V_S − V_IS ≥ 1 V bis ca. 6 A bei 12 V erfüllt.
+- Klemmstrom je Knoten durch die IS-Stromquelle begrenzt: 2,2 mA bei I_IS(FAULT) max., 3,6 mA bei I_IS(SAT) max. Nur zwei Knoten (A/B) → max. ca. 7 mA in +3V3. Der NCP730 kann nicht senken; der Grundverbrauch von MCU (144 MHz), Proteus und LEDs liegt im Betrieb darüber. IS ist nur bei DEN = HIGH aktiv, also nur bei laufender MCU. Ableitwiderstand nicht vorgesehen; 3V3 im Fehlerfall am Prototyp messen.
+- STM32C5: PC2/PC3 erlauben keine positive Injektion, Pin max. 4,0 V im Analogmodus → Schottky nötig (BAV99/Silizium wäre zu hoch).
+- Verlustleistung R_SENSE: ca. 110 mW im Dauerfehler bei 14,4 V, max. ca. 230 mW bei I_IS(SAT) (nur hohe V_S). Daher 0603 mit 0,2 W Anti-Surge statt Standard-0603.
+- Leckstrom der BAT54S steigt mit der Temperatur und erzeugt einen Offset über 4,7 k + 1,8 k; bei Kalibrierung berücksichtigen.
+
+Layout:
+
+- R18/R20 bleiben im 0603-Footprint an der bisherigen Position. Der zwischenzeitlich im Schaltplan gewählte 1206-Footprint passt nicht: an R18 kollidiert er mit PWM_1 und dem Courtyard von R45, an R20 mit der Q2-GND-Führung und R19/C28.
+- D23 bei (154,5 / 83,75) neben R17/C1, D24 bei (158,75 / 88,75) an der IS_B_ADC-Durchkontaktierung, jeweils nahe am MCU-Eingang. Anbindung: IS_x_ADC 0,15 mm, +3V3/GND 0,25 mm; D23 +3V3 an bestehende Via (153,6 / 82,25), D24 +3V3 über neue Via in die In2-+3V3-Fläche, GND je über eigene Via.
+- Bestückungsdruck: D23 senkrecht rechts neben dem Bauteil, D24 rechts unterhalb.
+- Prüfung: ERC 0; DRC 0 Fehler, 0 offene Verbindungen, keine neuen Warnungen; Zonen neu gefüllt, keine GND-/3V3-Inseln ohne Anbindung; Netzliste Schaltplan ↔ PCB verglichen.
+
+## Rev 0.5 – Fertigungsstand 03.12.2026
+
+**Fertigungsdaten Rev 0.5:** [Gerber- und Bohrdaten als ZIP](manufacturing/2026-12-03_rev05/CAN_LED_Dimmer_Rev05_Gerber.zip) · [Fertigungshinweise](manufacturing/2026-12-03_rev05/README.md). Ersetzt Rev 0.4.
+
+- Ausgangs-FET-Beschaltung neu platziert: Z-Dioden D7–D10 direkt am FET, Gateführung nur auf F.Cu, COUT C29/C31/C32 versetzt.
+- Klemmen vorne beschriftet, Lötstoppstege an Q1/Q2/U4 verbreitert, Bestückungsdruck geordnet ([Layout-Review](docs/design/REVIEW_LAYOUT_2026-12-03.md)).
+- Vias: 125 × 0,45/0,3 mm, 300 × 0,6/0,3 mm. Fehler-LED D22/R49 an PB10, RTS/CTS für Hardware-Flusssteuerung gekreuzt.
+- ERC 0. DRC: 0 Fehler, 0 offene Verbindungen; 6 Warnungen (5 × Schrifthöhe 0,6 mm der Zusatztexte vor J5, bewusst ungespiegelte Lagenmarker-„4“).
 
 ## Rev – VE.Can-RJ45 statt Klemmen J3/J4 (30.11.2026)
 
