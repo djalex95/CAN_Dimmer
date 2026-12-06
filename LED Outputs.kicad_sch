@@ -7053,6 +7053,7 @@
 		(pin "2"
 			(uuid "3c802dc5-8c96-48f1-971c-b0796ad4f25c")
 		)
+		(property "Tolerance" "1%" (at 88.9 144.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1"
 			(uuid "bb66d5b0-b36e-4e07-99a3-b76e72ead185")
 		)
@@ -8479,7 +8480,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "180"
+		(property "Value" "1.2k"
 			(at 99.06 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8490,7 +8491,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R20"
+		(property "Footprint" "Resistor_SMD:R_2010_5025Metric"
 			(at 96.52 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -8534,7 +8535,7 @@
 				)
 			)
 		)
-		(property "PACKAGE_SIZE" "0603"
+		(property "PACKAGE_SIZE" "2010"
 			(at 96.52 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -8559,6 +8560,8 @@
 		(pin "2"
 			(uuid "3fa7c93c-9f42-4b32-b5ec-98eae2d1afdb")
 		)
+		(property "Tolerance" "1%" (at 96.52 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Power" "0.5 W" (at 96.52 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1"
 			(uuid "a5bce05e-2d54-466a-8def-f6b99fcb131a")
 		)
@@ -9720,6 +9723,7 @@
 		(pin "2"
 			(uuid "4d5c0f23-5485-4d5f-8f23-7370801b4389")
 		)
+		(property "Tolerance" "1%" (at 88.9 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1"
 			(uuid "4255cea3-f210-4ad9-9fcc-6409c16027b3")
 		)
@@ -10808,7 +10812,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "180"
+		(property "Value" "1.2k"
 			(at 99.06 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10819,7 +10823,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R18"
+		(property "Footprint" "Resistor_SMD:R_2010_5025Metric"
 			(at 96.52 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -10863,7 +10867,7 @@
 				)
 			)
 		)
-		(property "PACKAGE_SIZE" "0603"
+		(property "PACKAGE_SIZE" "2010"
 			(at 96.52 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -10885,6 +10889,8 @@
 				)
 			)
 		)
+		(property "Tolerance" "1%" (at 96.52 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Power" "0.5 W" (at 96.52 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1"
 			(uuid "a504a7b0-8963-467d-8b9c-a0c58e37799e")
 		)
@@ -15377,4 +15383,242 @@
 			(page "4")
 		)
 	)
+	(symbol
+		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
+		(at 66.0400 81.2800 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3fa0f6e0-af19-4e84-8031-1fbd38443a40")
+		(property "Reference" "R50"
+			(at 63.5000 81.2800 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "1k"
+			(at 68.5800 81.2800 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 66.0400 81.2800 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.0400 81.2800 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 66.0400 81.2800 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CATEGORY" "Resistors"
+			(at 66.0400 94.9960 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_SIZE" "0603"
+			(at 66.0400 96.5200 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_TYPE" "Surface Mount"
+			(at 66.0400 98.0440 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%" (at 66.0400 81.2800 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Power" "0.1 W" (at 66.0400 81.2800 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1"
+			(uuid "4e3a59aa-68f0-486b-a6bc-ce8d6546d032")
+		)
+		(pin "2"
+			(uuid "fefae29d-6e4b-4248-a690-8802e6a47435")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
+					(reference "R50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 66.04 76.20) (xy 81.28 76.20)) (stroke (width 0) (type default)) (uuid "44dcf400-7225-4488-b805-9a051498e435"))
+	(wire (pts (xy 66.04 86.36) (xy 81.28 86.36)) (stroke (width 0) (type default)) (uuid "5223f89c-abc5-48a9-904e-0c8cc1f05609"))
+	(junction (at 81.28 86.36) (diameter 0) (color 0 0 0 0) (uuid "19050181-e140-4aba-8c4e-d8a85068e3c9"))
+	(symbol
+		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
+		(at 66.0400 149.8600 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "56bb4230-cee6-47d9-820e-d51a1b5896a2")
+		(property "Reference" "R51"
+			(at 63.5000 149.8600 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "1k"
+			(at 68.5800 149.8600 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 66.0400 149.8600 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.0400 149.8600 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 66.0400 149.8600 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CATEGORY" "Resistors"
+			(at 66.0400 163.5760 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_SIZE" "0603"
+			(at 66.0400 165.1000 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_TYPE" "Surface Mount"
+			(at 66.0400 166.6240 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%" (at 66.0400 149.8600 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Power" "0.1 W" (at 66.0400 149.8600 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1"
+			(uuid "9392da0a-9838-4c13-a4af-90bd5c882923")
+		)
+		(pin "2"
+			(uuid "07130221-d277-41a3-ab03-5369892877a6")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
+					(reference "R51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 66.04 144.78) (xy 81.28 144.78)) (stroke (width 0) (type default)) (uuid "899bf2a4-8bc8-4f2c-8375-60ae1d84e685"))
+	(wire (pts (xy 66.04 154.94) (xy 81.28 154.94)) (stroke (width 0) (type default)) (uuid "d7aa7ef9-26df-4258-b3be-d284b82a992c"))
+	(junction (at 81.28 154.94) (diameter 0) (color 0 0 0 0) (uuid "17981e01-13e9-4a13-bdc9-bbda48ebda7c"))
 )
