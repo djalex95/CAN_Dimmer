@@ -11,7 +11,7 @@ KiCad-10-Projekt fuer einen vierkanaligen CAN-/Bluetooth-LED-Dimmer.
 - Strommessung BTS7020 (Variante A): R18/R20 = R_SENSE **1,8 kΩ** 1 % (vorher 180 Ω), Teiler R50/R51 entfallen, neu **D23/D24 BAT54S** (SOT-23) als Schottky-Klemmung der ADC-Knoten IS_A_ADC/IS_B_ADC auf 3V3/GND. Details unter „Rev 0.6 – Strommessung“.
 - Schaltplan optisch bereinigt (08.12.2026), elektrisch unverändert: Netzliste vorher/nachher identisch (139 Bauteile, 153 Netze, Namen und Knoten), ERC 0. Details unter „Rev 0.6 – Schaltplan optisch bereinigt“.
 - Layout 08.12.2026: R52–R59 platziert und geroutet, Bauteile auf Lagerteile umgestellt (MPN/MPN2, u. a. SM6T30CA, LTST-LEDs). Details unter „Rev 0.6 – Layout R52–R59, Bereinigung“.
-- ERC 0. DRC (08.12.2026, Zonen neu gefüllt): **14 Fehler** – DEN_B/DSEL_B-Bahnen mit 0,10 mm statt min. 0,15 mm (offen, siehe unten); 0 offene Verbindungen, 0 Footprint-Fehler; 5 Warnungen Schrifthöhe 0,6 mm vor J5. Netzliste Schaltplan ↔ PCB verglichen: 514 Pins, keine Abweichung (nur H1–H4/LOGO1 ohne Symbol).
+- ERC 0. DRC (08.12.2026, Zonen neu gefüllt): 0 Fehler, 0 offene Verbindungen, 0 Footprint-Fehler; 6 Warnungen wie Rev 0.5 (5 × Schrifthöhe 0,6 mm vor J5, ungespiegelter Lagenmarker „4“). Netzliste Schaltplan ↔ PCB verglichen: 514 Pins, keine Abweichung (nur H1–H4/LOGO1 ohne Symbol).
 
 Der Export ist für unbestückte Prototyp-Platinen vorgesehen: **100 × 80 mm, 4 Lagen, 1,6 mm**. Betrieb weiterhin nur im **12-V-Bordnetz**. Die alte „24 V optional“-Notiz im Schaltplan ist keine Freigabe. Für die Bestückung D22/R49 in der bisherigen Einkaufs-BOM ergänzen. Sicherungsangaben (10 A im Schaltplan, 15 A in dieser README) vor Inbetriebnahme konsistent festlegen.
 
@@ -79,10 +79,8 @@ Die folgenden Abschnitte dokumentieren Zwischenstände. Dort als offen bezeichne
 - **Layout (Alex):** R52–R59 platziert, IN/DEN/DSEL von Q1/Q2 über die Vorwiderstände geführt; DEN_B/DSEL_B, VIN1/2_ADC, IS_A_ADC, Taster und DIAG_LED neu geroutet.
 - **Bereinigung:** IS_A-Via auf das Bahnende zentriert; VIN2_ADC auf In2.Cu bis Via-Mitte geführt (Überstand 0,18 mm entfernt); F.Cu-Stummel hinter den Vias von Q2-DEN/Q2-DSEL entfernt; 57 Koordinaten mit Fließkommaresten (z. B. 102,350001) eingerastet; J1 um 0,02 mm zurück auf die ursprüngliche Lage (Bahnende +3V3 wieder mittig).
 - **Bestückungsdruck:** Referenzen um Q1/Q2 und R52–R59 neu gesetzt (Q1, R11, R12, R21, R47, R55–R59, D14, Y1), „J1 SWD MCU“ senkrecht rechts neben J1, alte Hinweislinie von Q1 entfernt; R1/R4/R9 (180°) und R13/C32 (270°) lesbar gedreht. Keine Silkscreen-Warnungen mehr.
-- **Nicht umgesetzt / offen:**
-  - J1 1 mm nach oben: kollidiert mit den B.Cu-Bahnen PWM_0 (läuft zwischen den TC2030-Bohrungen) und DIAG_LED (über der oberen rechten Bohrung). Erfordert Neurouting dieser beiden Netze.
-  - DEN_B/DSEL_B mit 0,10 mm: Verbreitern auf 0,15 mm erzeugt Freiraumfehler zu VIN1_ADC und zu Vias (IS_A_ADC, VIN2_ADC, GND). Abschnitt muss mit mehr Abstand neu geführt werden.
-  - GND-Teilflächen B.Cu (ca. 152/66,5) und In2.Cu (ca. 144/76,5) weiterhin nur über je ein Via angebunden.
+- **Nacharbeit (Alex):** J1 um 0,7 mm nach oben, PWM_0 auf F.Cu um J1 herum, NRST/SWDIO/SWCLK neu angebunden; DEN_B/DSEL_B auf 0,15 mm neu geführt; BLE_LED0/1-Abstand auf In2.Cu korrigiert; GND-Teilflächen über zusätzliche Vias angebunden, Restfläche In2.Cu (ca. 144/76,5) per Sperrfläche (nur Kupferfüllung gesperrt, Vias erlaubt) entfernt.
+- **Bestückungsdruck D13:** nach Drehung um 180° Referenz links oben an D13 gesetzt (überlappte Q8).
 - Prüfung: ERC 0; DRC siehe „Aktueller Stand“; Netzliste Schaltplan ↔ PCB 0 Abweichungen; Zonen neu gefüllt. Prüfkopie und Berichte in `rev06_validation/`.
 
 ## Rev 0.6 – Schaltplan optisch bereinigt (08.12.2026)
