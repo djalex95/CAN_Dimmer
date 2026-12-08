@@ -9,6 +9,7 @@ KiCad-10-Projekt fuer einen vierkanaligen CAN-/Bluetooth-LED-Dimmer.
 **Fertigungsdaten Rev 0.6 noch nicht erzeugt.** Die Gerber von Rev 0.5 (unten) enthalten die neue Strommessbeschaltung nicht.
 
 - Strommessung BTS7020 (Variante A): R18/R20 = R_SENSE **1,8 kΩ** 1 % (vorher 180 Ω), Teiler R50/R51 entfallen, neu **D23/D24 BAT54S** (SOT-23) als Schottky-Klemmung der ADC-Knoten IS_A_ADC/IS_B_ADC auf 3V3/GND. Details unter „Rev 0.6 – Strommessung“.
+- Schaltplan optisch bereinigt (08.12.2026), elektrisch unverändert: Netzliste vorher/nachher identisch (139 Bauteile, 153 Netze, Namen und Knoten), ERC 0. Details unter „Rev 0.6 – Schaltplan optisch bereinigt“.
 - ERC 0. DRC: 0 Fehler, 0 offene Verbindungen; 6 Warnungen wie Rev 0.5 (5 × Schrifthöhe 0,6 mm vor J5, ungespiegelter Lagenmarker „4“). Netzliste Schaltplan ↔ PCB verglichen (nur Platinenteile H1–H4/LOGO1 ohne Symbol).
 
 Der Export ist für unbestückte Prototyp-Platinen vorgesehen: **100 × 80 mm, 4 Lagen, 1,6 mm**. Betrieb weiterhin nur im **12-V-Bordnetz**. Die alte „24 V optional“-Notiz im Schaltplan ist keine Freigabe. Für die Bestückung D22/R49 in der bisherigen Einkaufs-BOM ergänzen. Sicherungsangaben (10 A im Schaltplan, 15 A in dieser README) vor Inbetriebnahme konsistent festlegen.
@@ -70,6 +71,16 @@ Der gemeinsame ACT45B/SRF0504-Footprint hat Kupferpads fuer beide Gehaeuse, aber
 ## Historisches Änderungsprotokoll
 
 Die folgenden Abschnitte dokumentieren Zwischenstände. Dort als offen bezeichnete Routingprobleme sind nicht automatisch aktuelle Befunde; maßgebend ist das oben verlinkte Review.
+
+## Rev 0.6 – Schaltplan optisch bereinigt (08.12.2026)
+
+Nur Darstellung, keine elektrische Änderung. Prüfung: KiCad-Netzliste vor/nach verglichen (Bauteile, Netznamen und Knoten identisch), ERC 0. PCB nicht angefasst.
+
+- LED Outputs: BTS7020-Ausgänge Q1/Q2 (OUT0/OUT1) als Leitungen zu den P-FETs Q3/Q4/Q6/Q11 gezogen statt nur per Label; je IC eine bewusste Kreuzung ohne Junction (OUT0 → unterer, OUT1 → oberer Kanal). C29–C32 direkt an den Leitungen. Netznamen OUT_A0/OUT_A1/OUT_B0/OUT_B1 bleiben.
+- LED Outputs: sichtbare Description von R41–R44 ausgeblendet (überlagerte sich), Beschriftung D7–D10 waagerecht links der Diode (lief über Leitung/Blattrand), Q12 vom Schriftfeld weg, Referenzen R10/R13/R14 und Kondensatortexte C27–C32 freigestellt.
+- Power Supply: doppelte Labels V_IN_A (lag auf Q8) und V_MCU (auf Knoten D1/D2) entfernt – Netz ist über Power-Symbole benannt. Werte D13/D14 und C5–C8/C26 von Leitungen/Texten weg.
+- MCU: doppelte +3V3-Labels an D5 und C9 entfernt, Debug-UART J11 → PA2/PA3 gezogen, DEN_A-Label versetzt (berührte ERR_LED), R34-Referenz von der Leitung, Wert D17 wie bei D22 ausgeblendet.
+- Bewusst gelassen: Labels an Blockgrenzen (BLE-Steuersignale, NRST → J1, I2C1_SCL von PA8, PWM → Anzeige-LEDs), überlappende Pinbeschriftung der Eagle-Symbole J3/J4/J6–J10 (Bibliotheksgrafik), Referenzen B1/I1, IS_x_ADC-Label am Bus-Eintrag.
 
 ## Rev 0.6 – Strommessung BTS7020 mit Schottky-Klemmung (06.12.2026)
 

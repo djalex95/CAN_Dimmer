@@ -5179,30 +5179,6 @@
 		)
 		(uuid "fe425ab3-cee2-48fc-aa08-15bb8edb110c")
 	)
-	(global_label "V_IN_A"
-		(shape bidirectional)
-		(at 170.18 53.34 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify right)
-		)
-		(uuid "32ec8fde-fcb9-4e6f-a292-f33addee61a8")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 162.0649 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "VIN2_ADC"
 		(shape bidirectional)
 		(at 203.2 116.84 0)
@@ -5240,30 +5216,6 @@
 		(uuid "987ac906-e0df-41fb-960f-a283ca61a915")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 215.8672 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "V_MCU"
-		(shape bidirectional)
-		(at 208.28 78.74 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left)
-		)
-		(uuid "a601c6c4-d525-4bb8-a17b-ab8d69b05c3d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 208.28 70.5766 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5387,7 +5339,7 @@
 			)
 		)
 		(property "Value" "15V BZT52C15-G3-18"
-			(at 178.308 60.96 0)
+			(at 178.308 74.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6184,7 +6136,7 @@
 			)
 		)
 		(property "Value" "4.7u/25V"
-			(at 248.92 190.5 0)
+			(at 248.92 191.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7297,7 +7249,7 @@
 			)
 		)
 		(property "Value" "15V BZT52C15-G3-18"
-			(at 178.308 109.22 0)
+			(at 178.308 122.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7489,7 +7441,7 @@
 			)
 		)
 		(property "Value" "100u/10V"
-			(at 165.1 190.5 0)
+			(at 165.1 191.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7714,7 +7666,7 @@
 			)
 		)
 		(property "Value" "4.7u/50V"
-			(at 96.52 190.5 0)
+			(at 96.52 191.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8306,7 +8258,7 @@
 			)
 		)
 		(property "Value" "4.7u/25V"
-			(at 195.58 190.5 0)
+			(at 195.58 191.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10229,7 +10181,7 @@
 			)
 		)
 		(property "Value" "100n/50V"
-			(at 86.36 190.5 0)
+			(at 86.36 191.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
