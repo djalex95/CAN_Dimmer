@@ -8169,7 +8169,6 @@
 		(uuid "2dd66891-bf3e-4c5c-8f2d-9e3a7aa06a11")
 		(property "Reference" "Q1"
 			(at 142.24 66.04 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8179,9 +8178,8 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "PWR_BTS70202EPAXUMA1"
+		(property "Value" "BTS7020-2EPA"
 			(at 142.24 68.58 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11495,7 +11493,6 @@
 		(uuid "aa124876-ac11-4446-877a-2b222ce80559")
 		(property "Reference" "Q2"
 			(at 142.24 134.62 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11505,9 +11502,8 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "PWR_BTS70202EPAXUMA1"
+		(property "Value" "BTS7020-2EPA"
 			(at 142.24 137.16 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

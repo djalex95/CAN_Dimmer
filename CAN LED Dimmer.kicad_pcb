@@ -30879,7 +30879,7 @@
 				)
 			)
 		)
-		(property "Value" "PWR_BTS70202EPAXUMA1"
+		(property "Value" "BTS7020-2EPA"
 			(at 0 3.135 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -39459,7 +39459,7 @@
 				)
 			)
 		)
-		(property "Value" "PWR_BTS70202EPAXUMA1"
+		(property "Value" "BTS7020-2EPA"
 			(at 0 3.135 0)
 			(unlocked yes)
 			(layer "F.Fab")
