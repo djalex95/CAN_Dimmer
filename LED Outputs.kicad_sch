@@ -3986,24 +3986,6 @@
 		(at 134.62 157.48)
 		(uuid "bff89524-9c1a-44d5-80b4-13665772dbf2")
 	)
-	(bus_entry
-		(at 81.28 71.12)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20aa23c7-ae7f-4c45-8095-e63772bd74c3")
-	)
-	(bus_entry
-		(at 81.28 139.7)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3470fa28-6bb2-4ef6-a61e-6e56c3837ce6")
-	)
 	(wire
 		(pts
 			(xy 228.6 195.58) (xy 228.6 193.04)
@@ -4134,16 +4116,6 @@
 		)
 		(uuid "13ae8a23-0cc2-4b84-a8b8-4e45205bf4c5")
 	)
-	(bus
-		(pts
-			(xy 106.68 71.12) (xy 104.14 68.58)
-		)
-		(stroke
-			(width 0.762)
-			(type solid)
-		)
-		(uuid "159315b6-dc29-4e98-b80f-958779213819")
-	)
 	(wire
 		(pts
 			(xy 213.36 50.8) (xy 205.74 50.8)
@@ -4203,16 +4175,6 @@
 			(type solid)
 		)
 		(uuid "1fb79a25-0d01-4bc7-9315-6d8ee5d948c9")
-	)
-	(wire
-		(pts
-			(xy 81.28 144.78) (xy 81.28 139.7)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "27600960-b43a-453e-a8eb-c835f1def812")
 	)
 	(wire
 		(pts
@@ -4624,16 +4586,6 @@
 		)
 		(uuid "644e6955-17d3-4318-96c5-746fee299bc7")
 	)
-	(bus
-		(pts
-			(xy 106.68 149.86) (xy 106.68 139.7)
-		)
-		(stroke
-			(width 0.762)
-			(type solid)
-		)
-		(uuid "6730ae36-2b9b-46b8-8b4d-dd12fcc6a5d1")
-	)
 	(wire
 		(pts
 			(xy 236.22 17.78) (xy 228.6 17.78)
@@ -4846,16 +4798,6 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 76.2) (xy 81.28 71.12)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "85256fa7-eb98-4dfe-b712-c3513a395f5d")
-	)
-	(wire
-		(pts
 			(xy 236.22 27.94) (xy 238.76 27.94)
 		)
 		(stroke
@@ -4863,16 +4805,6 @@
 			(type solid)
 		)
 		(uuid "87fee64a-aa21-4a8e-b7bb-2fd336932f93")
-	)
-	(bus
-		(pts
-			(xy 106.68 81.28) (xy 106.68 71.12)
-		)
-		(stroke
-			(width 0.762)
-			(type solid)
-		)
-		(uuid "8bc09169-0a2b-44e7-a8da-04cc80f1015f")
 	)
 	(wire
 		(pts
@@ -4943,16 +4875,6 @@
 			(type solid)
 		)
 		(uuid "9bbd5c57-0099-4ec3-8baf-578c8d6cb8b6")
-	)
-	(bus
-		(pts
-			(xy 104.14 68.58) (xy 66.04 68.58)
-		)
-		(stroke
-			(width 0.762)
-			(type solid)
-		)
-		(uuid "9c68cb8e-f2df-45c6-ae7a-c5305e2a452c")
 	)
 	(wire
 		(pts
@@ -5043,16 +4965,6 @@
 			(type default)
 		)
 		(uuid "a5c84554-fab0-4139-ba50-3cc369edeba1")
-	)
-	(bus
-		(pts
-			(xy 104.14 137.16) (xy 66.04 137.16)
-		)
-		(stroke
-			(width 0.762)
-			(type solid)
-		)
-		(uuid "ad793b14-f005-4632-aeee-7882a0c5a445")
 	)
 	(wire
 		(pts
@@ -5264,16 +5176,6 @@
 		)
 		(uuid "e1ab351e-a9fb-4faf-9e17-ffd1d723c9d1")
 	)
-	(bus
-		(pts
-			(xy 106.68 139.7) (xy 104.14 137.16)
-		)
-		(stroke
-			(width 0.762)
-			(type solid)
-		)
-		(uuid "e2294963-1bc5-49c9-90fb-18f62ead3c20")
-	)
 	(wire
 		(pts
 			(xy 226.06 167.64) (xy 228.6 167.64)
@@ -5423,26 +5325,6 @@
 			(justify right)
 		)
 		(uuid "44e51a6f-e1e5-4b60-b648-53f88b449b14")
-	)
-	(label "{FET_CTL_B:DEN_B DSEL_B IN0_B IN1_B IS_B_ADC}"
-		(at 66.04 137.16 180)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify right bottom)
-		)
-		(uuid "46b4a4ff-d374-40c0-bae8-b8c02ec6ded7")
-	)
-	(label "{FET_CTL_A:DEN_A DSEL_A IN0_A IN1_A IS_A_ADC}"
-		(at 66.04 68.58 180)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify right bottom)
-		)
-		(uuid "6603b457-56a5-4e08-806c-99b5364ab86f")
 	)
 	(label "LED_OUT_1"
 		(at 279.4 35.56 0)
