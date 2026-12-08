@@ -5671,6 +5671,17 @@
 				)
 			)
 		)
+		(property "MPN" "01530008Z"
+			(at 132.08 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "HEIGHT" "mm"
 			(at 146.05 110.744 0)
 			(hide yes)
@@ -5682,7 +5693,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_NAME" "LITTELFUSE"
+		(property "MANUFACTURER_NAME" "Littelfuse"
 			(at 146.05 112.268 0)
 			(hide yes)
 			(show_name no)
@@ -5807,6 +5818,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 167.64 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 167.64 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "CATEGORY" "Resistors"
 			(at 167.64 130.556 0)
 			(hide yes)
@@ -5911,6 +5944,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 200.66 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 200.66 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
 			(at 200.66 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -6026,6 +6081,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 236.22 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "NCP730BMT330TBG"
 			(at 236.22 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -6266,6 +6332,28 @@
 			)
 		)
 		(property "Description" "4,7 uF 25 V X5R 0603, TDK C1608X5R1E475K080AC; Ausgang NCP730, wie Relaiskarte C5"
+			(at 246.38 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 246.38 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C1608X5R1E475K080AC"
 			(at 246.38 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -6597,7 +6685,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "SM6T27CA"
+		(property "Value" "SM6T30CA"
 			(at 195.834 71.374 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6641,6 +6729,17 @@
 				)
 			)
 		)
+		(property "MPN" "SM6T30CA"
+			(at 190.5 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "DATASHEET_LINK" "https://www.st.com/resource/en/datasheet/sm6t10ay.pdf"
 			(at 195.326 98.298 0)
 			(hide yes)
@@ -6674,7 +6773,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "SM6T27CA"
+		(property "MANUFACTURER_PART_NUMBER" "SM6T30CA"
 			(at 195.326 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6685,7 +6784,7 @@
 				)
 			)
 		)
-		(property "MOUSER_PART_NUMBER" "511-SM6T27CA"
+		(property "MOUSER_PART_NUMBER" "511-SM6T30CA"
 			(at 195.326 104.394 0)
 			(hide yes)
 			(show_name no)
@@ -6866,7 +6965,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "nexperia"
+		(property "MANUFACTURER" "Nexperia"
 			(at 208.28 96.266 0)
 			(hide yes)
 			(show_name no)
@@ -6877,7 +6976,7 @@
 				)
 			)
 		)
-		(property "MPN" "PMEG4010EP"
+		(property "MPN" "PMEG4010EP,115"
 			(at 208.28 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -6969,7 +7068,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "nexperia"
+		(property "MANUFACTURER" "Nexperia"
 			(at 208.28 75.946 0)
 			(hide yes)
 			(show_name no)
@@ -6980,7 +7079,7 @@
 				)
 			)
 		)
-		(property "MPN" "PMEG4010EP"
+		(property "MPN" "PMEG4010EP,115"
 			(at 208.28 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -7161,6 +7260,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 167.64 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 167.64 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "CATEGORY" "Resistors"
 			(at 167.64 82.296 0)
 			(hide yes)
@@ -7265,6 +7386,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 200.66 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 200.66 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
 			(at 200.66 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -7581,6 +7724,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 162.56 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM32ER61A107ME20L"
+			(at 162.56 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "CATEGORY" "Capacitor"
 			(at 162.56 207.264 0)
 			(hide yes)
@@ -7796,6 +7961,28 @@
 			)
 		)
 		(property "Description" "MLCC 4,7 uF 50 V X7R 1206; Eingang LM5166 (VIN Pin 2), wie Relaiskarte C1"
+			(at 93.98 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 93.98 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31B475KBHNNNE"
 			(at 93.98 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -8262,6 +8449,17 @@
 				)
 			)
 		)
+		(property "MPN" "01530008Z"
+			(at 129.54 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "HEIGHT" "mm"
 			(at 143.51 62.484 0)
 			(hide yes)
@@ -8273,7 +8471,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_NAME" "LITTELFUSE"
+		(property "MANUFACTURER_NAME" "Littelfuse"
 			(at 143.51 64.008 0)
 			(hide yes)
 			(show_name no)
@@ -8388,6 +8586,28 @@
 			)
 		)
 		(property "Description" "4,7 uF 25 V X5R 0603, TDK C1608X5R1E475K080AC; Eingang NCP730, wie Relaiskarte C4"
+			(at 193.04 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 193.04 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C1608X5R1E475K080AC"
 			(at 193.04 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -8897,6 +9117,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 101.6 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF5622T5E"
+			(at 101.6 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "CATEGORY" "Resistors"
 			(at 101.6 211.836 0)
 			(hide yes)
@@ -9148,7 +9390,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "SM6T27CA"
+		(property "Value" "SM6T30CA"
 			(at 195.834 119.634 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9192,6 +9434,17 @@
 				)
 			)
 		)
+		(property "MPN" "SM6T30CA"
+			(at 190.5 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "DATASHEET_LINK" "https://www.st.com/resource/en/datasheet/sm6t10ay.pdf"
 			(at 195.326 146.558 0)
 			(hide yes)
@@ -9225,7 +9478,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "SM6T27CA"
+		(property "MANUFACTURER_PART_NUMBER" "SM6T30CA"
 			(at 195.326 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -9236,7 +9489,7 @@
 				)
 			)
 		)
-		(property "MOUSER_PART_NUMBER" "511-SM6T27CA"
+		(property "MOUSER_PART_NUMBER" "511-SM6T30CA"
 			(at 195.326 152.654 0)
 			(hide yes)
 			(show_name no)
@@ -9407,6 +9660,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 200.66 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 200.66 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
 			(at 200.66 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -9699,6 +9974,28 @@
 			)
 		)
 		(property "Description" "MLCC 100 nF 50 V X7R 0603; HF-Abblockung direkt an LM5166 VIN (Pin 2), wie Relaiskarte C2"
+			(at 83.82 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 83.82 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
 			(at 83.82 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -10091,6 +10388,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 200.66 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 200.66 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
 			(at 200.66 109.22 0)
 			(hide yes)
 			(show_name no)
