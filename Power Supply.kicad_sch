@@ -4,100 +4,11 @@
 	(generator_version "10.0")
 	(uuid "5e0fb540-bb49-41a4-9d99-82c3175da94f")
 	(paper "User" 425.45 298.6024)
-	(title_block (date "2026-12-06") (rev "0.6"))
+	(title_block
+		(date "2026-12-06")
+		(rev "0.6")
+	)
 	(lib_symbols
-		(symbol "CAN LED Dimmer-eagle-import:PWR_FLAG"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#FLG"
-				(at 0 1.905 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "PWR_FLAG"
-				(at 0 3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Special symbol for telling ERC where power comes from"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "PWR_FLAG_0_0"
-				(pin power_out line
-					(at 0 0 90)
-					(length 0)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "CAN LED Dimmer-eagle-import:01530008Z"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2494,6 +2405,110 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "CAN LED Dimmer-eagle-import:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "CAN LED Dimmer-eagle-import:Q_IPD90P04P4L04ATMA2"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3910,6 +3925,28 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "LM5166 VIN (Pin 2): C26 100 nF (HF, direkt am Pin) + C5 4,7 uF"
+		(exclude_from_sim no)
+		(at 78.74 223.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "421b452d-47bd-4bfa-b085-6b43787317f0")
+	)
+	(text "Ausgang: C6 100 uF/10 V (VOUT-Abgriff Pin 8 am C6)"
+		(exclude_from_sim no)
+		(at 152.4 223.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c9ae7f2a-f369-4cb0-bfe9-c8f1251cd56e")
+	)
 	(text "F1 / F2: MINI-Sicherungshalter; Bestueckung mit je 10-A-Sicherung."
 		(exclude_from_sim no)
 		(at 30 265 0)
@@ -4601,6 +4638,16 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 185.42) (xy 93.98 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7afd3779-1c5e-43fc-9248-da6a21422aef")
+	)
+	(wire
+		(pts
 			(xy 106.68 187.96) (xy 106.68 185.42)
 		)
 		(stroke
@@ -4801,6 +4848,16 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 185.42) (xy 83.82 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a02ff0b1-bff2-455d-a1a9-c88e75171822")
+	)
+	(wire
+		(pts
 			(xy 198.12 185.42) (xy 200.66 185.42)
 		)
 		(stroke
@@ -4911,6 +4968,16 @@
 	)
 	(wire
 		(pts
+			(xy 175.26 182.88) (xy 180.34 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7b9fe39-4433-4f07-b710-6f32349a6710")
+	)
+	(wire
+		(pts
 			(xy 193.04 195.58) (xy 193.04 193.04)
 		)
 		(stroke
@@ -4991,6 +5058,26 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 193.04) (xy 83.82 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7085698-1e66-432d-bbec-ee3c189df500")
+	)
+	(wire
+		(pts
+			(xy 246.38 182.88) (xy 251.46 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7579ab1-4913-443c-8caa-d353dccd9614")
+	)
+	(wire
+		(pts
 			(xy 129.54 213.36) (xy 129.54 210.82)
 		)
 		(stroke
@@ -5048,6 +5135,16 @@
 			(type solid)
 		)
 		(uuid "da3ba67e-d6e6-4b87-a291-1b47ff12adb3")
+	)
+	(wire
+		(pts
+			(xy 215.9 76.2) (xy 220.98 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc8140bb-a744-4c00-8b40-fba5055a2eac")
 	)
 	(wire
 		(pts
@@ -8657,6 +8754,84 @@
 		)
 	)
 	(symbol
+		(lib_id "CAN LED Dimmer-eagle-import:PWR_FLAG")
+		(at 180.34 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "829f1db3-d24d-4499-a163-4eeeefda9bb3")
+		(property "Reference" "#FLG06"
+			(at 180.34 180.975 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 180.34 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 180.34 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 180.34 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 180.34 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fe0f73c6-d36f-4145-b55b-23294c7beb9c")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/8170491a-fb32-44a3-b2d5-7fdd090eb7d9"
+					(reference "#FLG06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
 		(at 101.6 198.12 90)
 		(unit 1)
@@ -8765,6 +8940,84 @@
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/8170491a-fb32-44a3-b2d5-7fdd090eb7d9"
 					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CAN LED Dimmer-eagle-import:PWR_FLAG")
+		(at 251.46 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8cfe8bc5-939c-44c2-b638-102cb3055def")
+		(property "Reference" "#FLG04"
+			(at 251.46 180.975 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 251.46 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 251.46 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 251.46 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 251.46 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d09f2403-0b7c-41fa-be1f-9437098651a1")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/8170491a-fb32-44a3-b2d5-7fdd090eb7d9"
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -9391,6 +9644,220 @@
 		)
 	)
 	(symbol
+		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
+		(at 83.82 190.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b971b4f6-49e1-44b7-8ed5-c65ab377ada4")
+		(property "Reference" "C26"
+			(at 81.28 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "100n/50V"
+			(at 86.36 191.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "CAN_LED_Dimmer-layout:C_0603_CAPC1608X85"
+			(at 83.82 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MLCC 100 nF 50 V X7R 0603; HF-Abblockung direkt an LM5166 VIN (Pin 2), wie Relaiskarte C2"
+			(at 83.82 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CATEGORY" "Capacitor"
+			(at 83.82 207.264 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_SIZE" "0603"
+			(at 83.82 208.788 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_TYPE" "Surface Mount"
+			(at 83.82 210.312 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SUBCATEGORY" "Ceramic Capacitors"
+			(at 83.82 211.836 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TYPE" "MLCC"
+			(at 83.82 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f95a87ed-abea-44cf-9ac6-c9c08aa25254")
+		)
+		(pin "1"
+			(uuid "e8554c47-baef-4b5c-8e66-3b12c2c40fc9")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/8170491a-fb32-44a3-b2d5-7fdd090eb7d9"
+					(reference "C26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CAN LED Dimmer-eagle-import:PWR_FLAG")
+		(at 220.98 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bbcb70a9-dc4c-4598-a543-00cf24d76626")
+		(property "Reference" "#FLG05"
+			(at 220.98 74.295 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 220.98 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 220.98 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 220.98 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 220.98 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc45af03-0cad-474e-8f4b-6d4f3454cc33")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/8170491a-fb32-44a3-b2d5-7fdd090eb7d9"
+					(reference "#FLG05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "CAN LED Dimmer-eagle-import:GND")
 		(at 238.76 195.58 0)
 		(unit 1)
@@ -9677,6 +10144,95 @@
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/8170491a-fb32-44a3-b2d5-7fdd090eb7d9"
 					(reference "R39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(at 83.82 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d30ec06b-8067-401b-aef2-ee6cd71f385e")
+		(property "Reference" "#SUPPLY88"
+			(at 83.82 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 83.82 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CATEGORY" "Supply"
+			(at 83.82 206.248 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e5aadcd0-49c5-469a-8f69-6b87a8e52547")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/8170491a-fb32-44a3-b2d5-7fdd090eb7d9"
+					(reference "#SUPPLY88")
 					(unit 1)
 				)
 			)
@@ -10122,519 +10678,6 @@
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/8170491a-fb32-44a3-b2d5-7fdd090eb7d9"
 					(reference "#SUPPLY21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 83.82 185.42) (xy 93.98 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7afd3779-1c5e-43fc-9248-da6a21422aef")
-	)
-	(wire
-		(pts
-			(xy 83.82 185.42) (xy 83.82 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a02ff0b1-bff2-455d-a1a9-c88e75171822")
-	)
-	(wire
-		(pts
-			(xy 83.82 193.04) (xy 83.82 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7085698-1e66-432d-bbec-ee3c189df500")
-	)
-
-	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
-		(at 83.82 190.5 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b971b4f6-49e1-44b7-8ed5-c65ab377ada4")
-		(property "Reference" "C26"
-			(at 81.28 190.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Value" "100n/50V"
-			(at 86.36 191.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify top)
-			)
-		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:C_0603_CAPC1608X85"
-			(at 83.82 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 83.82 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "MLCC 100 nF 50 V X7R 0603; HF-Abblockung direkt an LM5166 VIN (Pin 2), wie Relaiskarte C2"
-			(at 83.82 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "CATEGORY" "Capacitor"
-			(at 83.82 207.264 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE_SIZE" "0603"
-			(at 83.82 208.788 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE_TYPE" "Surface Mount"
-			(at 83.82 210.312 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SUBCATEGORY" "Ceramic Capacitors"
-			(at 83.82 211.836 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "TYPE" "MLCC"
-			(at 83.82 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f95a87ed-abea-44cf-9ac6-c9c08aa25254")
-		)
-		(pin "1"
-			(uuid "e8554c47-baef-4b5c-8e66-3b12c2c40fc9")
-		)
-		(instances
-			(project "CAN LED Dimmer"
-				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/8170491a-fb32-44a3-b2d5-7fdd090eb7d9"
-					(reference "C26")
-					(unit 1)
-				)
-			)
-		)
-	)
-
-	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 83.82 200.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d30ec06b-8067-401b-aef2-ee6cd71f385e")
-		(property "Reference" "#SUPPLY88"
-			(at 83.82 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 83.82 203.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify top)
-			)
-		)
-		(property "Footprint" ""
-			(at 83.82 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 83.82 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 83.82 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "CATEGORY" "Supply"
-			(at 83.82 206.248 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e5aadcd0-49c5-469a-8f69-6b87a8e52547")
-		)
-		(instances
-			(project "CAN LED Dimmer"
-				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/8170491a-fb32-44a3-b2d5-7fdd090eb7d9"
-					(reference "#SUPPLY88")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(text "LM5166 VIN (Pin 2): C26 100 nF (HF, direkt am Pin) + C5 4,7 uF"
-		(exclude_from_sim no)
-		(at 78.74 223.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "421b452d-47bd-4bfa-b085-6b43787317f0")
-	)
-	(text "Ausgang: C6 100 uF/10 V (VOUT-Abgriff Pin 8 am C6)"
-		(exclude_from_sim no)
-		(at 152.4 223.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c9ae7f2a-f369-4cb0-bfe9-c8f1251cd56e")
-	)
-	(wire
-		(pts
-			(xy 246.38 182.88) (xy 251.46 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7579ab1-4913-443c-8caa-d353dccd9614")
-	)
-
-	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:PWR_FLAG")
-		(at 251.46 182.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8cfe8bc5-939c-44c2-b638-102cb3055def")
-		(property "Reference" "#FLG04"
-			(at 251.46 180.975 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 251.46 179.07 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 251.46 182.88 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 251.46 182.88 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 251.46 182.88 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d09f2403-0b7c-41fa-be1f-9437098651a1")
-		)
-		(instances
-			(project "CAN LED Dimmer"
-				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/8170491a-fb32-44a3-b2d5-7fdd090eb7d9"
-					(reference "#FLG04")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 215.9 76.2) (xy 220.98 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc8140bb-a744-4c00-8b40-fba5055a2eac")
-	)
-
-	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:PWR_FLAG")
-		(at 220.98 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "bbcb70a9-dc4c-4598-a543-00cf24d76626")
-		(property "Reference" "#FLG05"
-			(at 220.98 74.295 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 220.98 72.39 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 220.98 76.2 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 220.98 76.2 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 220.98 76.2 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dc45af03-0cad-474e-8f4b-6d4f3454cc33")
-		)
-		(instances
-			(project "CAN LED Dimmer"
-				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/8170491a-fb32-44a3-b2d5-7fdd090eb7d9"
-					(reference "#FLG05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 175.26 182.88) (xy 180.34 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7b9fe39-4433-4f07-b710-6f32349a6710")
-	)
-
-	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:PWR_FLAG")
-		(at 180.34 182.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "829f1db3-d24d-4499-a163-4eeeefda9bb3")
-		(property "Reference" "#FLG06"
-			(at 180.34 180.975 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 180.34 179.07 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 180.34 182.88 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 180.34 182.88 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 180.34 182.88 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fe0f73c6-d36f-4145-b55b-23294c7beb9c")
-		)
-		(instances
-			(project "CAN LED Dimmer"
-				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/8170491a-fb32-44a3-b2d5-7fdd090eb7d9"
-					(reference "#FLG06")
 					(unit 1)
 				)
 			)

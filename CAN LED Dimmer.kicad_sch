@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "CAN LED Dimmer - Overview")
-		(rev "0.6")
 		(date "2026-12-03")
+		(rev "0.6")
 	)
 	(lib_symbols)
 	(text "CAN LED Dimmer"

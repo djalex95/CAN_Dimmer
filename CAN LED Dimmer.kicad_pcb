@@ -31123,7 +31123,7 @@
 			(at -2.6155 -1.3 180)
 			(size 1.6856 0.4136)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "IN0_A")
+			(net "Net-(Q1-IN0)")
 			(pinfunction "IN0_2")
 			(pintype "bidirectional")
 			(solder_mask_margin 0.025)
@@ -31135,7 +31135,7 @@
 			(at -2.6155 -0.65 180)
 			(size 1.6856 0.4136)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "DEN_A")
+			(net "Net-(Q1-DEN)")
 			(pinfunction "DEN_3")
 			(pintype "bidirectional")
 			(solder_mask_margin 0.025)
@@ -31159,7 +31159,7 @@
 			(at -2.6155 0.649999 180)
 			(size 1.6856 0.4136)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "DSEL_A")
+			(net "Net-(Q1-DSEL)")
 			(pinfunction "DSEL_5")
 			(pintype "bidirectional")
 			(solder_mask_margin 0.025)
@@ -31171,7 +31171,7 @@
 			(at -2.6155 1.299999 180)
 			(size 1.6856 0.4136)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "IN1_A")
+			(net "Net-(Q1-IN1)")
 			(pinfunction "IN1_6")
 			(pintype "bidirectional")
 			(solder_mask_margin 0.025)
@@ -34206,6 +34206,1854 @@
 			(solder_paste_margin 0)
 			(thermal_bridge_angle 0)
 			(uuid "39dbfe27-0953-4913-9a21-edf7eb2be6af")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "CAN_LED_Dimmer-layout:RESC1608X60_R17"
+		(layer "F.Cu")
+		(uuid "386a8c5d-b6a2-48df-853d-ab04900972ef")
+		(at 142 70.75 -90)
+		(descr "Chip, 1.60 X 0.82 X 0.60 mm body\n\nChip package with body size 1.60 X 0.82 X 0.60 mm")
+		(property "Reference" "R52"
+			(at -2.3 0 90)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "15807d95-7475-4b1c-9122-d7b65129470e")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 0 1.4359 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb6d4b87-2dc8-4e7c-89a5-447b425c67f5")
+			(effects
+				(font
+					(size 1.176528 1.176528)
+					(thickness 0.093472)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2bb466ca-4d63-4fea-b35e-35d6b9519fdf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Vorwiderstand DEN_A (Infineon R_IN), 4.7k 0603 1%; LCSC C23162"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e853f34-864b-40d5-8770-267551006b7f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power_Rating" "0.1 W"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "073d38f0-2d55-4731-bcdf-cc1fb802a043")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5aa14545-9cc7-4920-b30d-df5bbae48c2c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "644e4547-8363-4c39-b878-1ea8febbdad4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/08c076b9-9d13-4e19-8504-130ed3a014e2/f82b1272-eac2-4a38-b23a-96d70c4f4547")
+		(sheetname "/LED Outputs/")
+		(sheetfile "LED Outputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 0.85 0.8469)
+			(end -0.85 0.8469)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "29d94411-e562-4668-b88c-2c52bf2e38b1")
+		)
+		(fp_line
+			(start 0.85 -0.8469)
+			(end -0.333471 -0.8469)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "7ff23b3a-3fbb-493d-b614-696497cde895")
+		)
+		(fp_rect
+			(start -1.4 -0.65)
+			(end 1.4 0.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "41e325e2-7822-497f-97a8-a5cc38384b4a")
+		)
+		(fp_line
+			(start 0.85 -0.474999)
+			(end 0.849999 0.475)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4b5d7efc-26cb-4702-a684-f4b4e4bc7edc")
+		)
+		(fp_line
+			(start 0.85 -0.546899)
+			(end -0.849999 -0.5469)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b25566d0-4b86-4405-bf89-a7fb9fdbeff6")
+		)
+		(fp_line
+			(start 0.849999 0.5469)
+			(end -0.85 0.546899)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ae5413d6-213c-4b55-9e4d-6695cff4c3a5")
+		)
+		(fp_line
+			(start 0.849999 0.475)
+			(end -0.85 0.474999)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "fa82fbd2-52d1-4a69-8cde-80d12f8fd422")
+		)
+		(fp_line
+			(start -0.849999 -0.475)
+			(end 0.85 -0.474999)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6dac1d3e-0212-4b80-bf3b-d32ced5d0ce2")
+		)
+		(fp_line
+			(start -0.85 0.474999)
+			(end -0.849999 -0.475)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a7a865c1-ef05-49b3-8383-718932a2178f")
+		)
+		(pad "1" smd rect
+			(at -0.8152 0 270)
+			(size 0.7987 0.9739)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "DEN_A")
+			(pintype "passive")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "941bfd72-804f-4585-9de4-3840589aae63")
+		)
+		(pad "2" smd rect
+			(at 0.8152 0 270)
+			(size 0.7987 0.9739)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(Q1-DEN)")
+			(pintype "passive")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "88a67bd5-f4b1-41fa-a187-116941d632bb")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "CAN_LED_Dimmer-layout:RESC1608X60_R17"
+		(layer "F.Cu")
+		(uuid "91a0edb8-9a97-48f3-86c9-65e99ec4ba52")
+		(at 140.6 70.75 -90)
+		(descr "Chip, 1.60 X 0.82 X 0.60 mm body\n\nChip package with body size 1.60 X 0.82 X 0.60 mm")
+		(property "Reference" "R53"
+			(at -2.3 0 90)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "3bfb8a2d-d233-40d4-b245-c189a8aacc30")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 0 1.4359 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "69d88cb2-060f-43fd-bf98-77135a97d495")
+			(effects
+				(font
+					(size 1.176528 1.176528)
+					(thickness 0.093472)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "22aaa444-8865-41c4-ad30-37132a043d4e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Vorwiderstand DSEL_A (Infineon R_IN), 4.7k 0603 1%; LCSC C23162"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d51fb73-137a-4853-b90e-863cdd16f711")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power_Rating" "0.1 W"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c827df97-6529-4680-92fb-05110994a9e0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "373198c3-99c0-4d70-9279-bf1917ddcfb4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "973c7449-378d-4aae-bc64-645fb51684ab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/08c076b9-9d13-4e19-8504-130ed3a014e2/875db0bd-6ded-4de7-9c21-dc3c8e2b5346")
+		(sheetname "/LED Outputs/")
+		(sheetfile "LED Outputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 0.85 0.8469)
+			(end -0.85 0.8469)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "6789678f-3d0d-4cc8-9ffb-7ae6be3e1ec2")
+		)
+		(fp_line
+			(start 0.85 -0.8469)
+			(end -0.333471 -0.8469)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "49188a05-729a-4bc4-b47c-906b04dcf079")
+		)
+		(fp_rect
+			(start -1.4 -0.65)
+			(end 1.4 0.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "728a0cda-066d-4753-b9f2-f731a2f3c867")
+		)
+		(fp_line
+			(start 0.85 -0.474999)
+			(end 0.849999 0.475)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cfaee77e-aa98-4337-88e4-3b6850edbb07")
+		)
+		(fp_line
+			(start 0.85 -0.546899)
+			(end -0.849999 -0.5469)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "bee3a667-20d3-4721-a6e5-7af214f1f592")
+		)
+		(fp_line
+			(start 0.849999 0.5469)
+			(end -0.85 0.546899)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "7e7bf79f-9bb4-4e1e-a432-2882659edf86")
+		)
+		(fp_line
+			(start 0.849999 0.475)
+			(end -0.85 0.474999)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "48847bfc-fb8a-4562-9bdc-03e00d360ce6")
+		)
+		(fp_line
+			(start -0.849999 -0.475)
+			(end 0.85 -0.474999)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d5f46469-193e-4822-bcc5-b66bd6a161f3")
+		)
+		(fp_line
+			(start -0.85 0.474999)
+			(end -0.849999 -0.475)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "afc598b4-cc79-46ad-a78d-a018e800a86c")
+		)
+		(pad "1" smd rect
+			(at -0.8152 0 270)
+			(size 0.7987 0.9739)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "DSEL_A")
+			(pintype "passive")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "5e795437-5723-4d13-a2e9-07d85b3d70d3")
+		)
+		(pad "2" smd rect
+			(at 0.8152 0 270)
+			(size 0.7987 0.9739)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(Q1-DSEL)")
+			(pintype "passive")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "3793b6fe-13b3-44ec-b029-a0f20cec5e2f")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "CAN_LED_Dimmer-layout:RESC1608X60_R17"
+		(layer "F.Cu")
+		(uuid "2752abe3-a8be-45f8-989f-0ae784a0eeda")
+		(at 139.2 70.75 -90)
+		(descr "Chip, 1.60 X 0.82 X 0.60 mm body\n\nChip package with body size 1.60 X 0.82 X 0.60 mm")
+		(property "Reference" "R54"
+			(at -2.3 0 90)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "5b9ab013-7b5a-451f-9f49-47977ce1d7de")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 0 1.4359 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b8024f4-3cca-42cc-b280-8945e45ee0eb")
+			(effects
+				(font
+					(size 1.176528 1.176528)
+					(thickness 0.093472)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23b8d0e6-b00a-484e-91be-797f977bd3cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Vorwiderstand IN1_A (Infineon R_IN), 4.7k 0603 1%; LCSC C23162"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "06042f88-3ef0-41b6-beb8-cceeee2f4ec5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power_Rating" "0.1 W"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4121a887-9ee6-40d3-b21c-a6c6da48ade8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7bfe0bc8-769e-440b-963e-a04d1ba508a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "06820d84-1de8-44d6-b4fc-133780b86a34")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/08c076b9-9d13-4e19-8504-130ed3a014e2/da2f583e-e3e7-4ad4-b8c6-6cdea08c0822")
+		(sheetname "/LED Outputs/")
+		(sheetfile "LED Outputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 0.85 0.8469)
+			(end -0.85 0.8469)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "5579a079-d8e6-4561-be25-636668b8a655")
+		)
+		(fp_line
+			(start 0.85 -0.8469)
+			(end -0.333471 -0.8469)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "fbd933cb-2a97-4b8c-b5b0-9ea3e452965c")
+		)
+		(fp_rect
+			(start -1.4 -0.65)
+			(end 1.4 0.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "cbceb133-1182-4ca2-b989-ad0cc0daaf17")
+		)
+		(fp_line
+			(start 0.85 -0.474999)
+			(end 0.849999 0.475)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "665f7bd3-da88-4ada-b4bc-84bfad1f8575")
+		)
+		(fp_line
+			(start 0.85 -0.546899)
+			(end -0.849999 -0.5469)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6bdad965-4f41-496d-af32-38b73f16f921")
+		)
+		(fp_line
+			(start 0.849999 0.5469)
+			(end -0.85 0.546899)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5fbee1d5-d3d8-4567-8483-9bd4dc19a583")
+		)
+		(fp_line
+			(start 0.849999 0.475)
+			(end -0.85 0.474999)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "09089ed6-40d5-4edb-a3dd-a878eebf11f0")
+		)
+		(fp_line
+			(start -0.849999 -0.475)
+			(end 0.85 -0.474999)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4354e7b3-9863-4c42-955b-96db08c538f0")
+		)
+		(fp_line
+			(start -0.85 0.474999)
+			(end -0.849999 -0.475)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "480e0e45-7865-47f1-87d0-889f1e469ffe")
+		)
+		(pad "1" smd rect
+			(at -0.8152 0 270)
+			(size 0.7987 0.9739)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "IN1_A")
+			(pintype "passive")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "334d42e1-2d91-4dc0-8286-d8498e11d438")
+		)
+		(pad "2" smd rect
+			(at 0.8152 0 270)
+			(size 0.7987 0.9739)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(Q1-IN1)")
+			(pintype "passive")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "5040b0ec-4142-48e2-9d83-48e6059b9571")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "CAN_LED_Dimmer-layout:RESC1608X60_R17"
+		(layer "F.Cu")
+		(uuid "b5fae0f9-ab13-4d86-8dcb-6cff61e58974")
+		(at 143.4 70.75 -90)
+		(descr "Chip, 1.60 X 0.82 X 0.60 mm body\n\nChip package with body size 1.60 X 0.82 X 0.60 mm")
+		(property "Reference" "R55"
+			(at -2.3 0 90)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "26a84f32-3539-461d-97c8-0cbb03ef310e")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 0 1.4359 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5c960fdc-aeab-4bcb-b055-d5ca2f6fccc5")
+			(effects
+				(font
+					(size 1.176528 1.176528)
+					(thickness 0.093472)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d8575c26-94d9-40fd-a282-442a8ccbf4ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Vorwiderstand IN0_A (Infineon R_IN), 4.7k 0603 1%; LCSC C23162"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d8b9488f-642b-41b8-b3c9-bf77c84bb3bd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power_Rating" "0.1 W"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0f4537b-c726-416f-9fd4-d0c194787906")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ebd30c19-5867-42c8-8348-3cfff49cd285")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6782a9b9-6fc3-4223-8ee9-02273cb174bf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/08c076b9-9d13-4e19-8504-130ed3a014e2/39fd9dec-ccd5-49bc-9fd3-2879ceca5299")
+		(sheetname "/LED Outputs/")
+		(sheetfile "LED Outputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 0.85 0.8469)
+			(end -0.85 0.8469)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "d966c30c-8804-4c37-89db-02c2aced4e57")
+		)
+		(fp_line
+			(start 0.85 -0.8469)
+			(end -0.333471 -0.8469)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "1a907142-f691-41f4-a841-0c76620c32ae")
+		)
+		(fp_rect
+			(start -1.4 -0.65)
+			(end 1.4 0.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "58b47f94-5506-4f17-9db1-a7b6c2d73018")
+		)
+		(fp_line
+			(start 0.85 -0.474999)
+			(end 0.849999 0.475)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "777b86b2-c2d3-4e7c-8ef7-cfc2e91427a6")
+		)
+		(fp_line
+			(start 0.85 -0.546899)
+			(end -0.849999 -0.5469)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "65aac52f-16b4-4000-b382-81e984b9e3ce")
+		)
+		(fp_line
+			(start 0.849999 0.5469)
+			(end -0.85 0.546899)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4349afe6-e88c-44ac-946d-5b2d77b0cc50")
+		)
+		(fp_line
+			(start 0.849999 0.475)
+			(end -0.85 0.474999)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "018edaf1-a423-4d91-a11f-65f87d63f925")
+		)
+		(fp_line
+			(start -0.849999 -0.475)
+			(end 0.85 -0.474999)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3d6ce464-fc91-4651-9ab0-9314807e9f3a")
+		)
+		(fp_line
+			(start -0.85 0.474999)
+			(end -0.849999 -0.475)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "05beb05f-e02c-4e4f-ad2c-7a1b702495bb")
+		)
+		(pad "1" smd rect
+			(at -0.8152 0 270)
+			(size 0.7987 0.9739)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "IN0_A")
+			(pintype "passive")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "89019027-e7ad-4181-a983-543ea0f12b61")
+		)
+		(pad "2" smd rect
+			(at 0.8152 0 270)
+			(size 0.7987 0.9739)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(Q1-IN0)")
+			(pintype "passive")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "4eb1ce2a-933b-473b-86eb-bec2dd096892")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "CAN_LED_Dimmer-layout:RESC1608X60_R17"
+		(layer "F.Cu")
+		(uuid "cfbebae5-ce03-46b9-9980-949e7cd8aea9")
+		(at 149 92.8 180)
+		(descr "Chip, 1.60 X 0.82 X 0.60 mm body\n\nChip package with body size 1.60 X 0.82 X 0.60 mm")
+		(property "Reference" "R56"
+			(at 0 -1.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "d93dcb31-48ed-4ae1-80b0-8b2b2bb0af40")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 0 1.4359 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6151d2f9-e13d-4d02-b7a7-590dd5d47425")
+			(effects
+				(font
+					(size 1.176528 1.176528)
+					(thickness 0.093472)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1272f86-ed23-4b7f-b45a-297edecd3d95")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Vorwiderstand DEN_B (Infineon R_IN), 4.7k 0603 1%; LCSC C23162"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12191e39-ac9d-4031-b7f0-c4359bec2427")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power_Rating" "0.1 W"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60b88f7f-e986-40ff-8de6-b7ec4c01a7ac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "947acf30-9345-4c21-a6ad-552f637a6871")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ecf55a3-a6ae-431f-ba41-0fe61cf6c377")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/08c076b9-9d13-4e19-8504-130ed3a014e2/50ae3e21-f186-4ab0-b4f4-f5a63519ee39")
+		(sheetname "/LED Outputs/")
+		(sheetfile "LED Outputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 0.85 0.8469)
+			(end -0.85 0.8469)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "7502c38c-ab81-4fb9-8e50-20f7a034e598")
+		)
+		(fp_line
+			(start 0.85 -0.8469)
+			(end -0.333471 -0.8469)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "5539fe02-e7e0-4529-ba9b-ad9e2160f699")
+		)
+		(fp_rect
+			(start -1.4 -0.65)
+			(end 1.4 0.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "ad886fe0-fc4f-4f34-b1eb-2e7ad3cd298f")
+		)
+		(fp_line
+			(start 0.85 -0.474999)
+			(end 0.849999 0.475)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1df2c0b2-9ff2-49c7-8409-2e2b398aad6c")
+		)
+		(fp_line
+			(start 0.85 -0.546899)
+			(end -0.849999 -0.5469)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6312e30e-9b30-4602-b3de-306bfb7a7c37")
+		)
+		(fp_line
+			(start 0.849999 0.5469)
+			(end -0.85 0.546899)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "9deb264d-337e-4541-88ee-ab10c5c02512")
+		)
+		(fp_line
+			(start 0.849999 0.475)
+			(end -0.85 0.474999)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "677fecdb-53d1-440b-a052-32ad821bf3aa")
+		)
+		(fp_line
+			(start -0.849999 -0.475)
+			(end 0.85 -0.474999)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b237c28f-ae6b-429c-9c80-6d8b60681c5a")
+		)
+		(fp_line
+			(start -0.85 0.474999)
+			(end -0.849999 -0.475)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b2178b81-3249-4c56-ad9f-b8f59fbc5f68")
+		)
+		(pad "1" smd rect
+			(at -0.8152 0 180)
+			(size 0.7987 0.9739)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "DEN_B")
+			(pintype "passive")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "abad40d7-558c-4839-b474-d073f216ab0c")
+		)
+		(pad "2" smd rect
+			(at 0.8152 0 180)
+			(size 0.7987 0.9739)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(Q2-DEN)")
+			(pintype "passive")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "664869e5-ddbd-47a7-bad6-3fd3180756a8")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "CAN_LED_Dimmer-layout:RESC1608X60_R17"
+		(layer "F.Cu")
+		(uuid "fe81fccc-6609-4881-adc1-80fd476625d8")
+		(at 146 92.8 180)
+		(descr "Chip, 1.60 X 0.82 X 0.60 mm body\n\nChip package with body size 1.60 X 0.82 X 0.60 mm")
+		(property "Reference" "R57"
+			(at 0 -1.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "89c696f1-12f6-4ae7-b461-88f0cffe3850")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 0 1.4359 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fdc2379e-b7da-411c-b8fb-dca00ac1918c")
+			(effects
+				(font
+					(size 1.176528 1.176528)
+					(thickness 0.093472)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af4f4597-2bac-4572-a65c-c153253a6c25")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Vorwiderstand DSEL_B (Infineon R_IN), 4.7k 0603 1%; LCSC C23162"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6e928b7-0ac2-4064-93f8-1ffbb57d88dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power_Rating" "0.1 W"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9163f30b-71f4-46f2-929a-3fc2be4a86c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0fbbd782-1fdd-4031-a36b-7418c48f6141")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4cdb6b6a-ae4f-44ab-b158-dd54497b41e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/08c076b9-9d13-4e19-8504-130ed3a014e2/91dae8a3-9c1f-4752-b215-1ef1a652dac7")
+		(sheetname "/LED Outputs/")
+		(sheetfile "LED Outputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 0.85 0.8469)
+			(end -0.85 0.8469)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "13adf975-cd50-4666-a9ca-0377097f6454")
+		)
+		(fp_line
+			(start 0.85 -0.8469)
+			(end -0.333471 -0.8469)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "c613aeda-d5d7-4b3c-a29b-e4195acd49e2")
+		)
+		(fp_rect
+			(start -1.4 -0.65)
+			(end 1.4 0.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "8cca8a04-8760-4385-8edb-77cebcdeb71a")
+		)
+		(fp_line
+			(start 0.85 -0.474999)
+			(end 0.849999 0.475)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ed55a374-8b0f-4b66-ac03-97cfd11af6cf")
+		)
+		(fp_line
+			(start 0.85 -0.546899)
+			(end -0.849999 -0.5469)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5271756d-fcf2-4cad-8efd-7641498d80b3")
+		)
+		(fp_line
+			(start 0.849999 0.5469)
+			(end -0.85 0.546899)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "bfd81e56-8eb4-4954-bea7-ab7359cb5b76")
+		)
+		(fp_line
+			(start 0.849999 0.475)
+			(end -0.85 0.474999)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6bbf2c5e-529d-4e46-af69-649011913726")
+		)
+		(fp_line
+			(start -0.849999 -0.475)
+			(end 0.85 -0.474999)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b4292d01-1aea-445d-9123-70146a3079ca")
+		)
+		(fp_line
+			(start -0.85 0.474999)
+			(end -0.849999 -0.475)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cbf4920a-9499-4dc2-911d-91cc82b5341d")
+		)
+		(pad "1" smd rect
+			(at -0.8152 0 180)
+			(size 0.7987 0.9739)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "DSEL_B")
+			(pintype "passive")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "da9c93ba-7748-4f1b-911d-a975af9a7a42")
+		)
+		(pad "2" smd rect
+			(at 0.8152 0 180)
+			(size 0.7987 0.9739)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(Q2-DSEL)")
+			(pintype "passive")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "44a6ead6-6f06-4997-a0fa-57768409bff1")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "CAN_LED_Dimmer-layout:RESC1608X60_R17"
+		(layer "F.Cu")
+		(uuid "49725edb-b9ea-454c-8472-dc416902bb17")
+		(at 143 92.8 180)
+		(descr "Chip, 1.60 X 0.82 X 0.60 mm body\n\nChip package with body size 1.60 X 0.82 X 0.60 mm")
+		(property "Reference" "R58"
+			(at 0 -1.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "e0eb010f-b37d-4c01-9643-b5405c7b13b9")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 0 1.4359 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cbc17d52-6fe9-4f09-a150-3ab8e2a3fc75")
+			(effects
+				(font
+					(size 1.176528 1.176528)
+					(thickness 0.093472)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1f5d35b9-c729-489e-86c5-9fe88d774441")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Vorwiderstand IN1_B (Infineon R_IN), 4.7k 0603 1%; LCSC C23162"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2cd2b321-e2d4-413f-bf38-17e6cbfd7c6d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power_Rating" "0.1 W"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ce3638d3-57d7-463e-bab5-d2da7078d60f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "87ddb0e9-ef13-4739-ade8-a03081e4af8c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c9b6436e-8754-42fa-af16-526cbc9527be")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/08c076b9-9d13-4e19-8504-130ed3a014e2/9d633626-6391-49c6-b7fb-1f89a4e32767")
+		(sheetname "/LED Outputs/")
+		(sheetfile "LED Outputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 0.85 0.8469)
+			(end -0.85 0.8469)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "d8628b02-52c3-4bbc-8c4a-9c70f353431f")
+		)
+		(fp_line
+			(start 0.85 -0.8469)
+			(end -0.333471 -0.8469)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "9e02a519-5fd6-4dd3-a181-94a96a758308")
+		)
+		(fp_rect
+			(start -1.4 -0.65)
+			(end 1.4 0.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "7f13b89e-427e-45ae-9afc-39a5ece00664")
+		)
+		(fp_line
+			(start 0.85 -0.474999)
+			(end 0.849999 0.475)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c85b5586-6ad8-4ac1-9696-2822cf6147b9")
+		)
+		(fp_line
+			(start 0.85 -0.546899)
+			(end -0.849999 -0.5469)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "758f0012-1655-4f11-917b-60451ee63ed3")
+		)
+		(fp_line
+			(start 0.849999 0.5469)
+			(end -0.85 0.546899)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "78eb1224-39cc-4f97-8165-2c4658746561")
+		)
+		(fp_line
+			(start 0.849999 0.475)
+			(end -0.85 0.474999)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a6087580-c438-49fe-9358-4086272a46b1")
+		)
+		(fp_line
+			(start -0.849999 -0.475)
+			(end 0.85 -0.474999)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "89084d2f-f42c-4b61-8b0b-960957716be9")
+		)
+		(fp_line
+			(start -0.85 0.474999)
+			(end -0.849999 -0.475)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "63feabaa-5480-432f-ae96-6c0dae10fc6f")
+		)
+		(pad "1" smd rect
+			(at -0.8152 0 180)
+			(size 0.7987 0.9739)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "IN1_B")
+			(pintype "passive")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "e55b5bfa-dc77-4d2b-9c0f-519d8c9cf299")
+		)
+		(pad "2" smd rect
+			(at 0.8152 0 180)
+			(size 0.7987 0.9739)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(Q2-IN1)")
+			(pintype "passive")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "b87fb93a-93a9-4f63-be86-804a6334413d")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 -0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "CAN_LED_Dimmer-layout:RESC1608X60_R17"
+		(layer "F.Cu")
+		(uuid "a66cd423-eb4b-4c50-8a2a-cdf982f06686")
+		(at 152 92.8 180)
+		(descr "Chip, 1.60 X 0.82 X 0.60 mm body\n\nChip package with body size 1.60 X 0.82 X 0.60 mm")
+		(property "Reference" "R59"
+			(at 0 -1.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "cced31b6-dbfd-4853-a41b-9871ed7875a2")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 0 1.4359 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "041f2948-1d25-460b-ac6e-31a61bcd26f6")
+			(effects
+				(font
+					(size 1.176528 1.176528)
+					(thickness 0.093472)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2185dad7-03d5-4241-977d-3f6a71583db8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Vorwiderstand IN0_B (Infineon R_IN), 4.7k 0603 1%; LCSC C23162"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59b56da5-154e-4aba-81db-9ffd62e096e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power_Rating" "0.1 W"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bfd46cd0-6fca-48ab-8ced-83fb4484d223")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6369bee-31ab-4e24-93ba-eb89702a73b2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eedd554a-9dd5-400d-a263-ed4966ca1fe1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/08c076b9-9d13-4e19-8504-130ed3a014e2/92910b80-4967-4efc-bf44-3265f6175697")
+		(sheetname "/LED Outputs/")
+		(sheetfile "LED Outputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 0.85 0.8469)
+			(end -0.85 0.8469)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "efc00fb3-0a25-4c62-afd7-4cb5013f04da")
+		)
+		(fp_line
+			(start 0.85 -0.8469)
+			(end -0.333471 -0.8469)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "ee3128bf-5297-4ab1-8df4-6d5b145dd8b4")
+		)
+		(fp_rect
+			(start -1.4 -0.65)
+			(end 1.4 0.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "9834303a-ec52-486e-93b2-77ba9242fde1")
+		)
+		(fp_line
+			(start 0.85 -0.474999)
+			(end 0.849999 0.475)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1693606d-77c2-4375-bd15-a3809fbc8d5a")
+		)
+		(fp_line
+			(start 0.85 -0.546899)
+			(end -0.849999 -0.5469)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "13ed2fcc-0c8c-4059-99c5-15024ecf1f1e")
+		)
+		(fp_line
+			(start 0.849999 0.5469)
+			(end -0.85 0.546899)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "56814a5c-7411-4a31-b15a-e4ad1a953553")
+		)
+		(fp_line
+			(start 0.849999 0.475)
+			(end -0.85 0.474999)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e5ea690a-3afe-4793-ae44-f5191beb8426")
+		)
+		(fp_line
+			(start -0.849999 -0.475)
+			(end 0.85 -0.474999)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6ad3252e-d679-438f-862d-b02fc27c8682")
+		)
+		(fp_line
+			(start -0.85 0.474999)
+			(end -0.849999 -0.475)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3b455e64-2dd1-4ace-ad47-1e6fa5b3143d")
+		)
+		(pad "1" smd rect
+			(at -0.8152 0 180)
+			(size 0.7987 0.9739)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "IN0_B")
+			(pintype "passive")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "66dc57b6-bb51-4648-94dd-4d64cdf155b4")
+		)
+		(pad "2" smd rect
+			(at 0.8152 0 180)
+			(size 0.7987 0.9739)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "Net-(Q2-IN0)")
+			(pintype "passive")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "6d5bd293-a2d6-42e2-84bb-ba5d3babec5f")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/3dmodels/R_0603_1608Metric.step"
@@ -39703,7 +41551,7 @@
 			(at -2.6155 -1.3 180)
 			(size 1.6856 0.4136)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "IN0_B")
+			(net "Net-(Q2-IN0)")
 			(pinfunction "IN0_2")
 			(pintype "bidirectional")
 			(solder_mask_margin 0.025)
@@ -39715,7 +41563,7 @@
 			(at -2.6155 -0.65 180)
 			(size 1.6856 0.4136)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "DEN_B")
+			(net "Net-(Q2-DEN)")
 			(pinfunction "DEN_3")
 			(pintype "bidirectional")
 			(solder_mask_margin 0.025)
@@ -39739,7 +41587,7 @@
 			(at -2.6155 0.649999 180)
 			(size 1.6856 0.4136)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "DSEL_B")
+			(net "Net-(Q2-DSEL)")
 			(pinfunction "DSEL_5")
 			(pintype "bidirectional")
 			(solder_mask_margin 0.025)
@@ -39751,7 +41599,7 @@
 			(at -2.6155 1.299999 180)
 			(size 1.6856 0.4136)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "IN1_B")
+			(net "Net-(Q2-IN1)")
 			(pinfunction "IN1_6")
 			(pintype "bidirectional")
 			(solder_mask_margin 0.025)
@@ -49915,36 +51763,12 @@
 		(uuid "33327550-b125-4fb4-bf0f-3f308b93f94e")
 	)
 	(segment
-		(start 142.8911 104.69)
-		(end 142.5011 104.3)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "IN0_B")
-		(uuid "8449b59e-5edc-429d-841c-c23de0317fdd")
-	)
-	(segment
 		(start 157.7011 81.7036)
 		(end 157.6511 81.7536)
 		(width 0.15)
 		(layer "F.Cu")
 		(net "IN0_B")
 		(uuid "8e3865fc-906b-42e5-90bc-3c12ee9a47b6")
-	)
-	(segment
-		(start 142.8911 105.0436)
-		(end 142.8911 104.69)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "IN0_B")
-		(uuid "f04df9ab-a82d-4785-91fc-2c114fd23cf9")
-	)
-	(segment
-		(start 142.5011 104.3)
-		(end 141.6155 104.3)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "IN0_B")
-		(uuid "f4a4e81b-dcca-4092-856e-9dd2271799ac")
 	)
 	(via
 		(at 157.1011 81.7536)
@@ -50033,30 +51857,6 @@
 		(layer "In2.Cu")
 		(net "IN0_B")
 		(uuid "f0c6d424-7bb4-477b-afe5-3316ee2ff6d0")
-	)
-	(segment
-		(start 142.7511 100.5536)
-		(end 142.7511 101.4036)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "IN1_B")
-		(uuid "3e62280b-73e9-43dd-bc4c-96fc701d6417")
-	)
-	(segment
-		(start 142.4547 101.7)
-		(end 141.6155 101.7)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "IN1_B")
-		(uuid "6dc8f1a5-3759-4f53-b3a8-8949e8dcf765")
-	)
-	(segment
-		(start 142.7511 101.4036)
-		(end 142.4547 101.7)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "IN1_B")
-		(uuid "73f08ad2-b8c4-4d95-9f12-2aa1efaa446f")
 	)
 	(segment
 		(start 158.2011 81.6786)
@@ -50178,14 +51978,6 @@
 		(net "DEN_B")
 		(uuid "48c14a1b-0d47-453c-920b-8a22730a6486")
 	)
-	(segment
-		(start 141.6155 103.65)
-		(end 143 103.65)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "DEN_B")
-		(uuid "9335c21a-a1de-4b1c-845c-a7bedf4d8b02")
-	)
 	(via
 		(at 158.7011 80.15)
 		(size 0.45)
@@ -50249,14 +52041,6 @@
 		(layer "F.Cu")
 		(net "DSEL_B")
 		(uuid "4a5852a4-4c2e-4607-b2fc-1f65addf1b39")
-	)
-	(segment
-		(start 141.6155 102.35)
-		(end 143 102.35)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "DSEL_B")
-		(uuid "7b6fa058-a690-4755-8c97-a999be6561e1")
 	)
 	(via
 		(at 143 102.35)
@@ -50523,28 +52307,12 @@
 		(uuid "1e0bbde8-0daa-4e38-afe5-2c182d09d82c")
 	)
 	(segment
-		(start 147.3547 75.85)
-		(end 147.5511 75.6536)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "DSEL_A")
-		(uuid "312b1911-47ca-4b1e-8951-0e0c5c4f3731")
-	)
-	(segment
 		(start 156.6511 74.8536)
 		(end 155.6011 74.8536)
 		(width 0.15)
 		(layer "F.Cu")
 		(net "DSEL_A")
 		(uuid "9c75395a-e7e6-45f1-9b21-599adec58b6f")
-	)
-	(segment
-		(start 141.6155 75.85)
-		(end 147.3547 75.85)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "DSEL_A")
-		(uuid "9f0648cb-4e05-48f2-a7c2-267240a14ee4")
 	)
 	(segment
 		(start 155.6011 74.7036)
@@ -50619,22 +52387,6 @@
 		(uuid "22fc69a5-acd8-4c88-9d54-87a568a5fce0")
 	)
 	(segment
-		(start 145.4047 77.8)
-		(end 146.4511 76.7536)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "IN0_A")
-		(uuid "2c6a704c-7f5d-4aad-a235-1c23a2991df9")
-	)
-	(segment
-		(start 141.6155 77.8)
-		(end 145.4047 77.8)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "IN0_A")
-		(uuid "7247c38d-cf69-4500-b890-ba1959b8075e")
-	)
-	(segment
 		(start 155.6011 77.3036)
 		(end 155.6511 77.3036)
 		(width 0.15)
@@ -50705,14 +52457,6 @@
 		(layer "F.Cu")
 		(net "IN1_A")
 		(uuid "a2ffa765-0249-4f04-8f59-cd3bbdc9faf3")
-	)
-	(segment
-		(start 141.7011 75.1536)
-		(end 142.7511 75.1536)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "IN1_A")
-		(uuid "a61a518f-6977-45a9-b7dd-9188d4a487c2")
 	)
 	(segment
 		(start 154.2011 78.2536)
@@ -50809,14 +52553,6 @@
 		(layer "F.Cu")
 		(net "DEN_A")
 		(uuid "b1d17ac2-96a7-4986-9101-f9127b6e4a9d")
-	)
-	(segment
-		(start 141.7011 77.2036)
-		(end 143.5011 77.2036)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "DEN_A")
-		(uuid "c18e2d19-b443-4520-9f01-d7b7edd46e46")
 	)
 	(segment
 		(start 154.7011 78.7536)

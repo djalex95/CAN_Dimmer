@@ -4,9 +4,11 @@
 	(generator_version "10.0")
 	(uuid "5cb787b3-8fae-427a-81c7-5749a6a016fa")
 	(paper "User" 425.45 298.6024)
-	(title_block (date "2026-12-06") (rev "0.6"))
+	(title_block
+		(date "2026-12-06")
+		(rev "0.6")
+	)
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x03" (pin_names (offset 1.016) (hide yes) ) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "J" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27) ) ) ) (property "Value" "Conn_01x03" (at 0 -5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27) ) ) ) (property "Footprint" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27) ) ) ) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27) ) ) ) (property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27) ) ) ) (property "ki_keywords" "connector" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27) ) ) ) (property "ki_fp_filters" "Connector*:*_1x??_*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27) ) ) ) (symbol "Conn_01x03_1_1" (rectangle (start -1.27 3.81) (end 1.27 -3.81) (stroke (width 0.254) (type default) ) (fill (type background) ) ) (rectangle (start -1.27 2.667) (end 0 2.413) (stroke (width 0.1524) (type default) ) (fill (type none) ) ) (rectangle (start -1.27 0.127) (end 0 -0.127) (stroke (width 0.1524) (type default) ) (fill (type none) ) ) (rectangle (start -1.27 -2.413) (end 0 -2.667) (stroke (width 0.1524) (type default) ) (fill (type none) ) ) (pin passive line (at -5.08 2.54 0) (length 3.81) (name "Pin_1" (effects (font (size 1.27 1.27) ) ) ) (number "1" (effects (font (size 1.27 1.27) ) ) ) ) (pin passive line (at -5.08 0 0) (length 3.81) (name "Pin_2" (effects (font (size 1.27 1.27) ) ) ) (number "2" (effects (font (size 1.27 1.27) ) ) ) ) (pin passive line (at -5.08 -2.54 0) (length 3.81) (name "Pin_3" (effects (font (size 1.27 1.27) ) ) ) (number "3" (effects (font (size 1.27 1.27) ) ) ) ) ) (embedded_fonts no) )
 		(symbol "CAN LED Dimmer-eagle-import:ACT45B-510-2P-TL003"
 			(pin_names
 				(offset 0.254)
@@ -6789,6 +6791,193 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Generic:Conn_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "Schirm: R46 1M || C25 4,7nF"
 		(exclude_from_sim no)
@@ -6801,6 +6990,17 @@
 		)
 		(uuid "0fd663c7-96a2-477f-96ec-6731b87bab51")
 	)
+	(text "PA2 = USART2_TX (AF7) -> J11.2"
+		(exclude_from_sim no)
+		(at 187.96 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "191e3177-13ce-40eb-91d1-ab9ad9d422a9")
+	)
 	(text "VE.Can RJ45 (Victron): 7 = CAN-H,\n8 = CAN-L, 3 = GND"
 		(exclude_from_sim no)
 		(at 21.59 238.76 0)
@@ -6812,6 +7012,17 @@
 		)
 		(uuid "66dc2b9b-ec2e-4f33-8414-6e0df5038217")
 	)
+	(text "PA3 = USART2_RX (AF7) <- J11.3"
+		(exclude_from_sim no)
+		(at 187.96 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "98504adc-f5a7-42ae-acfa-494a55b74180")
+	)
 	(text "J3/J4 parallel, ohne Magnetics"
 		(exclude_from_sim no)
 		(at 21.59 243.84 0)
@@ -6822,6 +7033,18 @@
 			(justify left bottom)
 		)
 		(uuid "aa58e297-140f-4c25-908c-a39bf2fe75dd")
+	)
+	(text "UART-Debug (USART2, 3,3 V)"
+		(exclude_from_sim no)
+		(at 187.96 88.9 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "da37e900-7a0f-4d3a-afcc-ce421d0c90df")
 	)
 	(junction
 		(at 154.94 64.77)
@@ -6912,12 +7135,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "369a3b11-6035-4a18-b45d-de32ca8670a4")
-	)
-	(junction
-		(at 53.34 153.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3be09b15-7962-4c93-9409-6d6f935ee51a")
 	)
 	(junction
 		(at 139.7 59.69)
@@ -7224,6 +7441,10 @@
 		(uuid "4c08d494-2613-4b44-97a1-f785fa5f4b63")
 	)
 	(no_connect
+		(at 234.95 151.13)
+		(uuid "4d2c166f-16f1-43b5-8bf0-be9c73edef24")
+	)
+	(no_connect
 		(at 95.25 250.19)
 		(uuid "4d754367-52a3-43e7-a248-1e8a037632af")
 	)
@@ -7242,6 +7463,10 @@
 	(no_connect
 		(at 86.36 194.31)
 		(uuid "5877fa7b-d07c-4e5d-a07f-7e00614693a8")
+	)
+	(no_connect
+		(at 295.91 115.57)
+		(uuid "5dbddea7-f403-4068-bebb-3b67f4e49387")
 	)
 	(no_connect
 		(at 121.92 153.67)
@@ -7264,8 +7489,16 @@
 		(uuid "7f6280b7-1dbf-42f7-a44a-6748d663ec0a")
 	)
 	(no_connect
+		(at 234.95 102.87)
+		(uuid "85bdbf38-b83b-40f0-8f32-06ddf1a7c4d1")
+	)
+	(no_connect
 		(at 81.28 168.91)
 		(uuid "889c065f-0b62-4161-81be-4e8583a0b641")
+	)
+	(no_connect
+		(at 234.95 105.41)
+		(uuid "8febb038-d3d0-4923-96d0-432998e63c89")
 	)
 	(no_connect
 		(at 95.25 240.03)
@@ -7284,6 +7517,10 @@
 		(uuid "a05cc477-3a31-4e18-95d5-e96ca042f396")
 	)
 	(no_connect
+		(at 234.95 153.67)
+		(uuid "a499891d-5317-4c06-93fa-cc3ad35958d3")
+	)
+	(no_connect
 		(at 121.92 161.29)
 		(uuid "a53c1ee6-9a74-4381-a011-17923eeef3c5")
 	)
@@ -7298,6 +7535,14 @@
 	(no_connect
 		(at 81.28 166.37)
 		(uuid "c636cd86-109f-40a3-b4dd-d7ee36a9dd6a")
+	)
+	(no_connect
+		(at 295.91 113.03)
+		(uuid "e53ddcbb-a69a-4346-af6f-b2f72dbfb10b")
+	)
+	(no_connect
+		(at 234.95 156.21)
+		(uuid "e9688a82-b2bd-42bf-897d-fd860c1098ef")
 	)
 	(no_connect
 		(at 81.28 173.99)
@@ -7414,6 +7659,16 @@
 			(type default)
 		)
 		(uuid "0c9311af-3f9c-41a2-8aba-fa962e53f782")
+	)
+	(wire
+		(pts
+			(xy 222.25 110.49) (xy 234.95 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ca13479-f20a-4ece-b0f4-7bd377e1a862")
 	)
 	(wire
 		(pts
@@ -7564,6 +7819,16 @@
 			(type solid)
 		)
 		(uuid "19bbc085-6004-49fd-a6ee-c07e74c43c25")
+	)
+	(wire
+		(pts
+			(xy 220.98 101.6) (xy 220.98 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ae3d672-3959-40f3-a6e7-c44eef5f3d30")
 	)
 	(wire
 		(pts
@@ -8347,6 +8612,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 99.06) (xy 222.25 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63a389c8-ccc6-4501-99cc-cf5c99b563c1")
+	)
+	(wire
+		(pts
 			(xy 304.8 189.23) (xy 309.88 189.23)
 		)
 		(stroke
@@ -8394,6 +8669,16 @@
 			(type solid)
 		)
 		(uuid "68cbbff9-5a2f-4939-9de0-284890131bad")
+	)
+	(wire
+		(pts
+			(xy 270.51 242.57) (xy 273.05 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a27233a-7513-495b-94ac-d388f9d481fc")
 	)
 	(wire
 		(pts
@@ -8674,6 +8959,16 @@
 			(type solid)
 		)
 		(uuid "83d0b048-17ce-4a5f-9171-d342a91ffa52")
+	)
+	(wire
+		(pts
+			(xy 222.25 99.06) (xy 222.25 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "842f28dd-b1ce-420a-8441-4c75b6667641")
 	)
 	(wire
 		(pts
@@ -9207,6 +9502,16 @@
 	)
 	(wire
 		(pts
+			(xy 234.95 176.53) (xy 227.33 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2bbddb6-4195-44ff-a5f4-dbb2bdcdbfd2")
+	)
+	(wire
+		(pts
 			(xy 327.66 91.44) (xy 327.66 93.98)
 		)
 		(stroke
@@ -9337,6 +9642,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 107.95) (xy 234.95 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c321b425-776d-42b6-abba-b016bd144b01")
+	)
+	(wire
+		(pts
 			(xy 360.68 96.52) (xy 353.06 96.52)
 		)
 		(stroke
@@ -9394,6 +9709,16 @@
 			(type solid)
 		)
 		(uuid "c591ce00-c593-4529-9773-5098c0438649")
+	)
+	(wire
+		(pts
+			(xy 257.81 242.57) (xy 260.35 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c744412f-8437-4f27-b84c-5f8df0257133")
 	)
 	(wire
 		(pts
@@ -9584,6 +9909,16 @@
 			(type solid)
 		)
 		(uuid "d6b6f73c-6160-49a4-9405-1570385584ff")
+	)
+	(wire
+		(pts
+			(xy 241.3 242.57) (xy 252.73 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8edc493-946f-4914-beee-65c36b769f02")
 	)
 	(wire
 		(pts
@@ -10017,6 +10352,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 101.6) (xy 220.98 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc1011ac-2955-4375-b20d-d1966f488f13")
+	)
+	(wire
+		(pts
 			(xy 327.66 116.84) (xy 365.76 116.84)
 		)
 		(stroke
@@ -10054,6 +10399,16 @@
 			(type solid)
 		)
 		(uuid "fe34bb5a-8bc9-4b3a-accf-94aebc10e3c4")
+	)
+	(label "ERR_LED"
+		(at 227.33 176.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0abf3d11-6fba-4660-b710-5771db6ea59d")
 	)
 	(label "U3_SWDIO"
 		(at 229.87 135.89 180)
@@ -10114,6 +10469,16 @@
 			(justify right)
 		)
 		(uuid "219e3b65-26fd-4f72-a82c-8d39f3d1fc79")
+	)
+	(label "UART_RX"
+		(at 234.95 110.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "282233c5-bc84-4d01-b1c7-f654adc71fe4")
 	)
 	(label "I2C1_SCL"
 		(at 326.39 114.3 180)
@@ -10194,6 +10559,16 @@
 			(justify left bottom)
 		)
 		(uuid "623f0f70-69ec-411f-bb4b-9f1d5d4d1301")
+	)
+	(label "UART_TX"
+		(at 234.95 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "64037cbe-ead9-4ee2-ba2c-d46bc8515339")
 	)
 	(label "BLE_LED1"
 		(at 299.72 120.65 0)
@@ -10384,6 +10759,16 @@
 			(justify right bottom)
 		)
 		(uuid "cde75271-de39-4272-ba9f-43a92799f287")
+	)
+	(label "ERR_LED"
+		(at 241.3 242.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d37c5546-58dd-4d88-9a04-0cfb8c34d7aa")
 	)
 	(label "U3_RX"
 		(at 119.38 196.85 0)
@@ -11111,6 +11496,96 @@
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
 					(reference "#SUPPLY085")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(at 273.05 245.11 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07d40732-29b5-4091-8f77-c50378037574")
+		(property "Reference" "#SUPPLY97"
+			(at 273.05 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 273.05 247.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" ""
+			(at 273.05 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273.05 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 273.05 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CATEGORY" "Supply"
+			(at 273.05 250.698 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9de91bfa-29b4-464f-b932-412d7dca78dc")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
+					(reference "#SUPPLY97")
 					(unit 1)
 				)
 			)
@@ -13977,6 +14452,154 @@
 		)
 	)
 	(symbol
+		(lib_id "CAN LED Dimmer-eagle-import:CHIP-FLAT-R_0603-0.35MM")
+		(at 255.27 242.57 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53013d29-8b90-4cdd-91b3-8a0abf588422")
+		(property "Reference" "D22"
+			(at 255.27 245.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "CHIP-FLAT-R_0603-0.35MM"
+			(at 255.27 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+			)
+		)
+		(property "Footprint" "CAN_LED_Dimmer-layout:LEDC1608X35N_FLAT-R_D16"
+			(at 255.27 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 255.27 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fehler-LED ERR (rot), PB10"
+			(at 255.27 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CATEGORY" "LED"
+			(at 255.27 255.778 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "COLOR" "Red"
+			(at 255.27 257.302 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_SIZE" "0603"
+			(at 255.27 258.826 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SUBCATEGORY" "Chip LED"
+			(at 255.27 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TYPE" "Square with Flat Top"
+			(at 255.27 261.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_TYPE" "Surface Mount"
+			(at 255.27 263.398 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A"
+			(uuid "3494d06c-39ef-468d-9194-bcd2e23186ad")
+		)
+		(pin "C"
+			(uuid "cbd7e2d5-7274-4204-955c-d8a1c2ffed6e")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
+					(reference "D22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "CAN LED Dimmer-eagle-import:GND")
 		(at 326.39 186.69 0)
 		(mirror y)
@@ -15975,6 +16598,84 @@
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
 					(reference "#SUPPLY60")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(at 215.9 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7d6c5bfc-545b-4927-bfeb-5ff34d088bf2")
+		(property "Reference" "#SUPPLY87"
+			(at 215.9 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 215.9 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 215.9 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c4d4e97f-b8dc-4ef1-ba00-df9c071bb143")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
+					(reference "#SUPPLY87")
 					(unit 1)
 				)
 			)
@@ -18183,6 +18884,121 @@
 		)
 	)
 	(symbol
+		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
+		(at 265.43 242.57 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b2d7dfe5-c77f-4d80-9689-7ae34461ec29")
+		(property "Reference" "R49"
+			(at 265.43 245.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "1k"
+			(at 265.43 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R36"
+			(at 265.43 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Vorwiderstand Fehler-LED D22"
+			(at 265.43 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CATEGORY" "Resistors"
+			(at 265.43 256.286 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_SIZE" "0603"
+			(at 265.43 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_TYPE" "Surface Mount"
+			(at 265.43 259.334 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "29117b6b-1ab5-4473-bd9c-ade5015c35f6")
+		)
+		(pin "1"
+			(uuid "dfdb4ee6-ed82-4db3-b00e-f7c231dd9e83")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
+					(reference "R49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "CAN LED Dimmer-eagle-import:VCC")
 		(at 55.88 161.29 0)
 		(unit 1)
@@ -18355,6 +19171,88 @@
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
 					(reference "#SUPPLY58")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 210.82 101.6 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b6ac5c64-466e-4258-b330-289078759f29")
+		(property "Reference" "J11"
+			(at 205.74 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "UART"
+			(at 205.74 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 210.82 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "UART-Debug USART2: 1 = GND, 2 = TX (PA2), 3 = RX (PA3), 3,3-V-Pegel"
+			(at 210.82 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d750df1f-ef76-49df-9bd9-55cd9806ce41")
+		)
+		(pin "2"
+			(uuid "be3cfd34-5f95-4e01-badb-49762488fcd2")
+		)
+		(pin "3"
+			(uuid "29f09cdc-4c9f-4449-aaf0-ab3053e8b44a")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
+					(reference "J11")
 					(unit 1)
 				)
 			)
@@ -21789,705 +22687,6 @@
 				)
 			)
 		)
-	)
-	(wire
-		(pts
-			(xy 220.98 107.95) (xy 234.95 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c321b425-776d-42b6-abba-b016bd144b01")
-	)
-	(label "UART_TX"
-		(at 234.95 107.95 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "64037cbe-ead9-4ee2-ba2c-d46bc8515339")
-	)
-	(wire
-		(pts
-			(xy 222.25 110.49) (xy 234.95 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ca13479-f20a-4ece-b0f4-7bd377e1a862")
-	)
-	(label "UART_RX"
-		(at 234.95 110.49 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "282233c5-bc84-4d01-b1c7-f654adc71fe4")
-	)
-	(wire
-		(pts
-			(xy 215.9 101.6) (xy 220.98 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc1011ac-2955-4375-b20d-d1966f488f13")
-	)
-	(wire
-		(pts
-			(xy 215.9 99.06) (xy 222.25 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63a389c8-ccc6-4501-99cc-cf5c99b563c1")
-	)
-	(text "UART-Debug (USART2, 3,3 V)"
-		(exclude_from_sim no)
-		(at 187.96 88.9 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "da37e900-7a0f-4d3a-afcc-ce421d0c90df")
-	)
-	(text "PA2 = USART2_TX (AF7) -> J11.2"
-		(exclude_from_sim no)
-		(at 187.96 91.44 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "191e3177-13ce-40eb-91d1-ab9ad9d422a9")
-	)
-	(text "PA3 = USART2_RX (AF7) <- J11.3"
-		(exclude_from_sim no)
-		(at 187.96 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "98504adc-f5a7-42ae-acfa-494a55b74180")
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 210.82 101.6 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b6ac5c64-466e-4258-b330-289078759f29")
-		(property "Reference" "J11"
-			(at 205.74 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "UART"
-			(at 205.74 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 210.82 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 210.82 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "UART-Debug USART2: 1 = GND, 2 = TX (PA2), 3 = RX (PA3), 3,3-V-Pegel"
-			(at 210.82 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d750df1f-ef76-49df-9bd9-55cd9806ce41")
-		)
-		(pin "2"
-			(uuid "be3cfd34-5f95-4e01-badb-49762488fcd2")
-		)
-		(pin "3"
-			(uuid "29f09cdc-4c9f-4449-aaf0-ab3053e8b44a")
-		)
-		(instances
-			(project "CAN LED Dimmer"
-				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "J11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 215.9 106.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7d6c5bfc-545b-4927-bfeb-5ff34d088bf2")
-		(property "Reference" "#SUPPLY87"
-			(at 215.9 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 215.9 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify top)
-			)
-		)
-		(property "Footprint" ""
-			(at 215.9 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 215.9 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 215.9 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c4d4e97f-b8dc-4ef1-ba00-df9c071bb143")
-		)
-		(instances
-			(project "CAN LED Dimmer"
-				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "#SUPPLY87")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(no_connect
-		(at 234.95 102.87)
-		(uuid "85bdbf38-b83b-40f0-8f32-06ddf1a7c4d1")
-	)
-	(no_connect
-		(at 234.95 105.41)
-		(uuid "8febb038-d3d0-4923-96d0-432998e63c89")
-	)
-	(no_connect
-		(at 234.95 151.13)
-		(uuid "4d2c166f-16f1-43b5-8bf0-be9c73edef24")
-	)
-	(no_connect
-		(at 234.95 153.67)
-		(uuid "a499891d-5317-4c06-93fa-cc3ad35958d3")
-	)
-	(no_connect
-		(at 234.95 156.21)
-		(uuid "e9688a82-b2bd-42bf-897d-fd860c1098ef")
-	)
-	(no_connect
-		(at 295.91 113.03)
-		(uuid "e53ddcbb-a69a-4346-af6f-b2f72dbfb10b")
-	)
-	(no_connect
-		(at 295.91 115.57)
-		(uuid "5dbddea7-f403-4068-bebb-3b67f4e49387")
-	)
-	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CHIP-FLAT-R_0603-0.35MM")
-		(at 255.27 242.57 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "53013d29-8b90-4cdd-91b3-8a0abf588422")
-		(property "Reference" "D22"
-			(at 255.27 245.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Value" "CHIP-FLAT-R_0603-0.35MM"
-			(at 255.27 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-			)
-		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:LEDC1608X35N_FLAT-R_D16"
-			(at 255.27 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 255.27 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Fehler-LED ERR (rot), PB10"
-			(at 255.27 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "CATEGORY" "LED"
-			(at 255.27 255.778 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "COLOR" "Red"
-			(at 255.27 257.302 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE_SIZE" "0603"
-			(at 255.27 258.826 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SUBCATEGORY" "Chip LED"
-			(at 255.27 260.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "TYPE" "Square with Flat Top"
-			(at 255.27 261.874 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE_TYPE" "Surface Mount"
-			(at 255.27 263.398 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "A"
-			(uuid "3494d06c-39ef-468d-9194-bcd2e23186ad")
-		)
-		(pin "C"
-			(uuid "cbd7e2d5-7274-4204-955c-d8a1c2ffed6e")
-		)
-		(instances
-			(project "CAN LED Dimmer"
-				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "D22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
-		(at 265.43 242.57 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b2d7dfe5-c77f-4d80-9689-7ae34461ec29")
-		(property "Reference" "R49"
-			(at 265.43 245.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Value" "1k"
-			(at 265.43 240.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify top)
-			)
-		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R36"
-			(at 265.43 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 265.43 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Vorwiderstand Fehler-LED D22"
-			(at 265.43 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "CATEGORY" "Resistors"
-			(at 265.43 256.286 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE_SIZE" "0603"
-			(at 265.43 257.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PACKAGE_TYPE" "Surface Mount"
-			(at 265.43 259.334 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "29117b6b-1ab5-4473-bd9c-ade5015c35f6")
-		)
-		(pin "1"
-			(uuid "dfdb4ee6-ed82-4db3-b00e-f7c231dd9e83")
-		)
-		(instances
-			(project "CAN LED Dimmer"
-				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "R49")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 273.05 245.11 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "07d40732-29b5-4091-8f77-c50378037574")
-		(property "Reference" "#SUPPLY97"
-			(at 273.05 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 273.05 247.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify top)
-			)
-		)
-		(property "Footprint" ""
-			(at 273.05 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 273.05 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 273.05 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "CATEGORY" "Supply"
-			(at 273.05 250.698 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9de91bfa-29b4-464f-b932-412d7dca78dc")
-		)
-		(instances
-			(project "CAN LED Dimmer"
-				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "#SUPPLY97")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 241.3 242.57) (xy 252.73 242.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8edc493-946f-4914-beee-65c36b769f02")
-	)
-	(wire
-		(pts
-			(xy 257.81 242.57) (xy 260.35 242.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c744412f-8437-4f27-b84c-5f8df0257133")
-	)
-	(wire
-		(pts
-			(xy 270.51 242.57) (xy 273.05 242.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a27233a-7513-495b-94ac-d388f9d481fc")
-	)
-	(label "ERR_LED"
-		(at 241.3 242.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d37c5546-58dd-4d88-9a04-0cfb8c34d7aa")
-	)
-	(wire
-		(pts
-			(xy 234.95 176.53) (xy 227.33 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2bbddb6-4195-44ff-a5f4-dbb2bdcdbfd2")
-	)
-	(label "ERR_LED"
-		(at 227.33 176.53 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0abf3d11-6fba-4660-b710-5771db6ea59d")
-	)
-	(wire
-		(pts
-			(xy 220.98 101.6) (xy 220.98 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ae3d672-3959-40f3-a6e7-c44eef5f3d30")
-	)
-	(wire
-		(pts
-			(xy 222.25 99.06) (xy 222.25 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "842f28dd-b1ce-420a-8441-4c75b6667641")
 	)
 	(sheet_instances
 		(path "/"
