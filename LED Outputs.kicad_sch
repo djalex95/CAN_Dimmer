@@ -9,3414 +9,6 @@
 		(rev "0.6")
 	)
 	(lib_symbols
-		(symbol "CAN LED Dimmer-eagle-import:+V"
-			(power global)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#SUPPLY"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+V"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify top)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "SUPPLY SYMBOL  Positive Voltage (+V) Bar"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "CATEGORY" "Supply"
-				(at 0 -1.524 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+V_1_0"
-				(polyline
-					(pts
-						(xy -1.905 0) (xy 1.905 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 0 -2.54 90)
-					(length 2.54)
-					(name "+V"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Value" ""
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify top)
-				)
-			)
-			(property "Footprint" "CAN LED Dimmer:CAPC1608X85"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Capacitor - Generic"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "SPICEMODEL" ""
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify top)
-				)
-			)
-			(property "CATEGORY" "Capacitor"
-				(at 0 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "SPICEEXTRA" ""
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify top)
-				)
-			)
-			(property "PACKAGE_SIZE" "0603"
-				(at 0 -10.668 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "PACKAGE_TYPE" "Surface Mount"
-				(at 0 -12.192 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "SUBCATEGORY" "Ceramic Capacitors"
-				(at 0 -13.716 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "TYPE" "MLCC"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CCHIP-0603(1608-METRIC)__1_0"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -0.254 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.254 2.032) (xy -0.254 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.254 0) (xy -0.254 -2.032)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 2.032) (xy 0.254 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 0) (xy 0.254 -2.032)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 0.254 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -2.54 0 0)
-					(length 0)
-					(name "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 0)
-					(name "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "CAN LED Dimmer-eagle-import:CON_2P_1190297"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 8.89 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" ""
-				(at 8.89 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "CAN LED Dimmer:1190297"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MANUFACTURER" "PHOENIX"
-				(at 8.89 -1.524 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "1190297"
-				(at 8.89 -3.048 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CON_2P_1190297_1_0"
-				(polyline
-					(pts
-						(xy 0 5.08) (xy 0 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 5.08) (xy 7.62 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0 0)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 2.54 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.54) (xy 0 -5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.54) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -5.08) (xy 0 -7.62)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 0 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 -5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -5.08) (xy 0 -5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -7.62) (xy 0 -7.62)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -7.62) (xy 7.62 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin bidirectional line
-					(at -5.08 2.54 0)
-					(length 5.08)
-					(name "1.1"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -5.08 0 0)
-					(length 5.08)
-					(name "1.2"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -5.08 -2.54 0)
-					(length 5.08)
-					(name "2.1"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -5.08 -5.08 0)
-					(length 5.08)
-					(name "2.2"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "CAN LED Dimmer-eagle-import:D_BAV99"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 2.54 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.0795)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" ""
-				(at 2.54 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.0795)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "CAN LED Dimmer:SOT95P237X110-3N"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MANUFACTURER" "PANJIT"
-				(at 2.54 -1.524 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "BAV99"
-				(at 2.54 -3.048 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_BAV99_1_0"
-				(polyline
-					(pts
-						(xy -2.54 0.635) (xy -2.54 -0.635)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -2.54 0.635)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -2.54 -0.635)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -1.27 0.635)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -1.27 -0.635)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0.635) (xy 1.27 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 1.27 -0.635)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 1.27 0.635)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 1.27 -0.635)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 2.54 0.635)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 2.54 -0.635)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin bidirectional line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 0 2.54 270)
-					(length 2.54)
-					(name "COMMON"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "CAN LED Dimmer-eagle-import:D_BZT52C15-G3-18"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at -2.54 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.0795)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "+15V"
-				(at -2.54 -3.048 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.0795)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "CAN LED Dimmer:SODFL4725X110N_SOD128"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MANUFACTURER" "Vishay"
-				(at 0 -4.572 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "BZT52C15-G3-18"
-				(at 0 -6.096 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_BZT52C15-G3-18_1_0"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 1.27) (xy -1.27 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 1.27) (xy 1.27 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 0.6795 -1.27)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin bidirectional line
-					(at -2.54 0 0)
-					(length 0)
-					(name "A"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "A"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 2.54 0 0)
-					(length 0)
-					(name "K"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "C"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "CAN LED Dimmer-eagle-import:GND"
-			(power global)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#SUPPLY"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "GND"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify top)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "SUPPLY SYMBOL - Ground (GND) Arrow"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "CATEGORY" "Supply"
-				(at 0 -4.064 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "GND_1_0"
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.27) (xy -1.27 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 0 -1.27)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 0 2.54 270)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "CAN LED Dimmer-eagle-import:PWR_BTS70202EPAXUMA1"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" ""
-				(at 5.08 12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "CAN LED Dimmer:SOP65P600X114-15T265X400N"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MANUFACTURER" "infineon"
-				(at 5.08 -1.524 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "BTS70202EPAXUMA1"
-				(at 5.08 -3.048 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "PWR_BTS70202EPAXUMA1_1_0"
-				(rectangle
-					(start -12.7 10.16)
-					(end 12.7 -10.16)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin bidirectional line
-					(at 0 -15.24 90)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -17.78 -2.54 0)
-					(length 5.08)
-					(name "IN0"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -17.78 7.62 0)
-					(length 5.08)
-					(name "DEN"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -17.78 5.08 0)
-					(length 5.08)
-					(name "IS"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -17.78 2.54 0)
-					(length 5.08)
-					(name "DSEL"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -17.78 0 0)
-					(length 5.08)
-					(name "IN1"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -17.78 -5.08 0)
-					(length 5.08)
-					(name "NC"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 17.78 -7.62 180)
-					(length 5.08)
-					(name "OUT1_3"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 17.78 -5.08 180)
-					(length 5.08)
-					(name "OUT1_2"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 17.78 -2.54 180)
-					(length 5.08)
-					(name "OUT1_1"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -17.78 -7.62 0)
-					(length 5.08)
-					(name "NC1"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 17.78 2.54 180)
-					(length 5.08)
-					(name "OUT0_3"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 17.78 5.08 180)
-					(length 5.08)
-					(name "OUT0_2"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 17.78 7.62 180)
-					(length 5.08)
-					(name "OUT0_1"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 0 15.24 270)
-					(length 5.08)
-					(name "VS"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "CAN LED Dimmer-eagle-import:PWR_FLAG"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#FLG"
-				(at 0 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "PWR_FLAG"
-				(at 0 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Special symbol for telling ERC where power comes from"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_0"
-				(pin power_out line
-					(at 0 0 90)
-					(length 0)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "CAN LED Dimmer-eagle-import:Q_BSS138_N_CH"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" ""
-				(at 5.08 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "CAN LED Dimmer:SOT95P237X110-3N"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MANUFACTURER" "infineon"
-				(at 5.08 -4.064 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "BSS138"
-				(at 5.08 -5.588 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "PACKAGE" "SOT-23-3"
-				(at 5.08 -7.112 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Q_BSS138_N_CH_1_0"
-				(polyline
-					(pts
-						(xy -2.54 -2.54) (xy -2.54 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.9812 2.54) (xy -1.9812 1.8034)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.9812 1.8034) (xy -1.9812 1.0922)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.9812 1.8034) (xy 2.54 1.8034)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.9812 0.6858) (xy -1.9812 -0.8382)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.9812 0) (xy -1.2192 -0.254) (xy -1.2192 0.254) (xy -1.9812 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.9812 -1.2954) (xy -1.9812 -1.905)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.9812 -1.905) (xy -1.9812 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.9812 -1.905) (xy 0 -1.905)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy -1.2192 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.905) (xy 0 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.6002 0.381) (xy 1.778 0.5588)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.778 -0.7112) (xy 3.302 -0.7112) (xy 2.54 0.5588) (xy 1.778 -0.7112)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 1.8034)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.8034) (xy 2.54 0.5588)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0.5588) (xy 1.778 0.5588)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0.5588) (xy 3.302 0.5588)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -0.7112) (xy 2.54 -1.905)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -1.905) (xy 0 -1.905)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 -1.905)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 0.5588) (xy 3.4798 0.7366)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(text "G"
-					(at -3.302 -0.508 0)
-					(effects
-						(font
-							(size 1.27 1.0795)
-						)
-						(justify right top)
-					)
-				)
-				(text "D"
-					(at 0.508 2.54 0)
-					(effects
-						(font
-							(size 1.27 1.0795)
-						)
-						(justify left bottom)
-					)
-				)
-				(text "S"
-					(at 0.508 -3.81 0)
-					(effects
-						(font
-							(size 1.27 1.0795)
-						)
-						(justify left bottom)
-					)
-				)
-				(pin bidirectional line
-					(at -5.08 -2.54 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "CAN LED Dimmer-eagle-import:Q_IPD50P04P413ATMA2"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" ""
-				(at 5.08 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "CAN LED Dimmer:PG-TO252-3-313"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MANUFACTURER" "infineon"
-				(at 5.08 -1.524 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "IPD50P04P413ATMA2"
-				(at 5.08 -3.048 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Q_IPD50P04P413ATMA2_1_0"
-				(polyline
-					(pts
-						(xy -2.54 2.54) (xy -2.54 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.9812 1.905) (xy -1.9812 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.9812 1.905) (xy 0 1.905)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.9812 1.2954) (xy -1.9812 1.905)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.9812 0) (xy -1.9812 0.8382)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.9812 -0.6858) (xy -1.9812 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.9812 -1.8034) (xy -1.9812 -1.0922)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.9812 -1.8034) (xy 2.54 -1.8034)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.9812 -2.54) (xy -1.9812 -1.8034)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.9398 0.254) (xy -0.9398 -0.254) (xy -0.1778 0) (xy -0.9398 0.254)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.905) (xy 0 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy -1.9812 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.778 0.762) (xy 1.6002 0.9398)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.778 0.762) (xy 3.302 0.762)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.778 -0.508) (xy 3.302 -0.508) (xy 2.54 0.762) (xy 1.778 -0.508)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 1.905)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.905) (xy 0 1.905)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.905) (xy 2.54 0.7874)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -1.8034) (xy 2.54 -0.5842)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 -1.8034)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.4798 0.5842) (xy 3.302 0.762)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(text "G"
-					(at -3.302 0.508 0)
-					(effects
-						(font
-							(size 1.27 1.0795)
-						)
-						(justify right bottom)
-					)
-				)
-				(text "S"
-					(at 0.508 3.81 0)
-					(effects
-						(font
-							(size 1.27 1.0795)
-						)
-						(justify left top)
-					)
-				)
-				(text "D"
-					(at 0.508 -2.54 0)
-					(effects
-						(font
-							(size 1.27 1.0795)
-						)
-						(justify left top)
-					)
-				)
-				(pin bidirectional line
-					(at -5.08 2.54 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Value" ""
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify top)
-				)
-			)
-			(property "Footprint" "CAN LED Dimmer:RESC1608X60"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Chip Resistor 1.60 X 0.82 X 0.60 mm body 0603(1608-METRIC) Package"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "SPICEMODEL" ""
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify top)
-				)
-			)
-			(property "CATEGORY" "Resistors"
-				(at 0 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "SPICEEXTRA" ""
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify top)
-				)
-			)
-			(property "PACKAGE_SIZE" "0603"
-				(at 0 -10.668 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "PACKAGE_TYPE" "Surface Mount"
-				(at 0 -12.192 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "RCHIP-0603(1608-METRIC)__1_0"
-				(polyline
-					(pts
-						(xy -2.54 -0.889) (xy -2.54 0.889)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -0.889) (xy 2.54 -0.889)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0.889) (xy -2.54 0.889)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -0.889) (xy 2.54 0.889)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "CAN LED Dimmer-eagle-import:RCHIP-0805(2012-METRIC)_"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Value" ""
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify top)
-				)
-			)
-			(property "Footprint" "CAN LED Dimmer:RESC2012X65"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Chip Resistor 2.00 X 1.25 X 0.65 mm body 0805(2012-METRIC) Package"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "SPICEMODEL" ""
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify top)
-				)
-			)
-			(property "CATEGORY" "Resistors"
-				(at 0 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "SPICEEXTRA" ""
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify top)
-				)
-			)
-			(property "PACKAGE_SIZE" "0805"
-				(at 0 -10.668 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "PACKAGE_TYPE" "Surface Mount"
-				(at 0 -12.192 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "RCHIP-0805(2012-METRIC)__1_0"
-				(polyline
-					(pts
-						(xy -2.54 -0.889) (xy -2.54 0.889)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -0.889) (xy 2.54 -0.889)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0.889) (xy -2.54 0.889)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -0.889) (xy 2.54 0.889)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "CAN LED Dimmer-eagle-import:RCHIP-1206(3216-METRIC)_"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Value" ""
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify top)
-				)
-			)
-			(property "Footprint" "CAN LED Dimmer:RESC3216X70"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Chip Resistor 3.20 X 1.60 X 0.70 mm body 1206(3216-METRIC) Package"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "SPICEMODEL" ""
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify top)
-				)
-			)
-			(property "CATEGORY" "Resistors"
-				(at 0 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "SPICEEXTRA" ""
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify top)
-				)
-			)
-			(property "PACKAGE_SIZE" "1206"
-				(at 0 -10.668 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "PACKAGE_TYPE" "Surface Mount"
-				(at 0 -12.192 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "RCHIP-1206(3216-METRIC)__1_0"
-				(polyline
-					(pts
-						(xy -2.54 -0.889) (xy -2.54 0.889)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -0.889) (xy 2.54 -0.889)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0.889) (xy -2.54 0.889)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -0.889) (xy 2.54 0.889)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:LED"
 			(pin_numbers
 				(hide yes)
@@ -3618,146 +210,1702 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
+		(symbol "AH_Bauteile:BTS7020-2EPA"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "Q"
+			(at 5.08 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.778 1.5113)
 				)
+				(justify left top)
 			)
-			(property "Value" "R"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
 		)
+		(property "Value" "BTS7020-2EPA"
+			(at 5.08 12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "AH_Bauteile:SOP65P600X114-15T265X400N"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Infineon PROFET+2 12V, 2-Kanal High-Side-Schalter, TSDSO-14 EP"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BTS7020-2EPA_1_0"
+			(rectangle
+				(start -12.7 10.16)
+				(end 12.7 -10.16)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin bidirectional line
+				(at 0 -15.24 90)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 -2.54 0)
+				(length 5.08)
+				(name "IN0"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 7.62 0)
+				(length 5.08)
+				(name "DEN"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 5.08 0)
+				(length 5.08)
+				(name "IS"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 2.54 0)
+				(length 5.08)
+				(name "DSEL"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 0 0)
+				(length 5.08)
+				(name "IN1"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 -5.08 0)
+				(length 5.08)
+				(name "NC"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 -7.62 180)
+				(length 5.08)
+				(name "OUT1_3"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 -5.08 180)
+				(length 5.08)
+				(name "OUT1_2"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 -2.54 180)
+				(length 5.08)
+				(name "OUT1_1"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 -7.62 0)
+				(length 5.08)
+				(name "NC1"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 2.54 180)
+				(length 5.08)
+				(name "OUT0_3"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 5.08 180)
+				(length 5.08)
+				(name "OUT0_2"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 7.62 180)
+				(length 5.08)
+				(name "OUT0_1"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 0 15.24 270)
+				(length 5.08)
+				(name "VS"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "AH_Bauteile:C" (pin_names (offset 0) (hide yes)) (pin_numbers (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "C" (at 2.032 1.27 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "C" (at 2.032 -1.27 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "AH_Bauteile:C_0603_CAPC1608X85" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Kondensator" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (symbol "C_0_1" (polyline (pts (xy -2.032 0.762) (xy 2.032 0.762)) (stroke (width 0.508) (type default)) (fill (type none))) (polyline (pts (xy -2.032 -0.762) (xy 2.032 -0.762)) (stroke (width 0.508) (type default)) (fill (type none))) (polyline (pts (xy 0 2.54) (xy 0 0.762)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 0 -2.54) (xy 0 -0.762)) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "C_1_1" (pin passive line (at 0 3.81 270) (length 1.27) (name "~" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -3.81 90) (length 1.27) (name "~" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+		(symbol "AH_Bauteile:CON_2P_DualPad"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 8.89 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "CON_2P_DualPad"
+			(at 8.89 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "AH_Bauteile:PhoenixLPT_1190297_2P"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Steckverbinder 2-polig, je Kontakt zwei Pads (Phoenix LPT 1190297)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "CON_2P_DualPad_1_0"
+			(polyline
+				(pts
+					(xy 0 5.08) (xy 0 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 5.08) (xy 7.62 5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 0)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 2.54 2.54)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 -5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 2.54 -2.54)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -5.08) (xy 0 -7.62)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 2.54) (xy 2.54 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 0) (xy 0 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 -5.08)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -5.08) (xy 0 -5.08)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 7.62 -7.62) (xy 0 -7.62)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 7.62 -7.62) (xy 7.62 5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin bidirectional line
+				(at -5.08 2.54 0)
+				(length 5.08)
+				(name "1.1"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -5.08 0 0)
+				(length 5.08)
+				(name "1.2"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -5.08 -2.54 0)
+				(length 5.08)
+				(name "2.1"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -5.08 -5.08 0)
+				(length 5.08)
+				(name "2.2"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "AH_Bauteile:D_Dual_Series"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 2.54 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D_Dual_Series"
+			(at 2.54 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "AH_Bauteile:SOT-23_SOT95P237X110-3N"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Doppeldiode in Serie, SOT-23 (BAV99, BAT54S)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "D_Dual_Series_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0.635) (xy -2.54 -0.635)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy -2.54 0.635)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy -2.54 -0.635)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy -1.27 0.635)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy -1.27 -0.635)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0.635) (xy 1.27 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy 1.27 -0.635)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 0) (xy 1.27 0.635)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 0) (xy 1.27 -0.635)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 0) (xy 2.54 0.635)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 0) (xy 2.54 -0.635)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin bidirectional line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 0 2.54 270)
+				(length 2.54)
+				(name "COMMON"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "AH_Bauteile:D_Zener"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at -2.54 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D_Zener"
+			(at -2.54 -3.048 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "AH_Bauteile:D_SOD-123_AC"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Z-Diode (SOD-123 / SMA)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "D_Zener_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 1.27) (xy -1.27 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 1.27) (xy 1.27 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy -1.27 -1.27)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 1.27) (xy 1.27 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 -1.27)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy 2.54 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 0.6795 -1.27)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin bidirectional line
+				(at -2.54 0 0)
+				(length 0)
+				(name "A"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "A"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 2.54 0 0)
+				(length 0)
+				(name "K"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "C"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "AH_Bauteile:GND" (power global) (pin_names (offset 0) (hide yes)) (pin_numbers (hide yes)) (exclude_from_sim no) (in_bom no) (on_board no) (property "Reference" "#PWR" (at 0 -6.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "GND" (at 0 -3.81 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Masse" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (symbol "GND_0_1" (polyline (pts (xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "GND_1_1" (pin power_in line (at 0 0 270) (length 0) (hide yes) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+		(symbol "AH_Bauteile:NMOS_GSD" (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "Q" (at 5.08 1.27 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "DMN62D0U" (at 5.08 -1.27 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "AH_Bauteile:SOT-23_SOT95P237X110-3N" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "N-MOSFET SOT-23 (1=G, 2=S, 3=D)" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "DMN62D0U-7" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (symbol "NMOS_GSD_0_1" (polyline (pts (xy -2.54 0) (xy -1.27 0)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -1.27 1.905) (xy -1.27 -1.905)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -0.508 2.286) (xy -0.508 1.27)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -0.508 0.508) (xy -0.508 -0.508)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -0.508 -1.27) (xy -0.508 -2.286)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -0.508 1.778) (xy 2.54 1.778) (xy 2.54 2.54)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -0.508 -1.778) (xy 2.54 -1.778) (xy 2.54 -2.54)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -0.508 0) (xy 2.54 0) (xy 2.54 -1.778)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -0.254 0) (xy 0.508 0.381) (xy 0.508 -0.381) (xy -0.254 0)) (stroke (width 0.254) (type default)) (fill (type outline))) (circle (center 0.635 0) (radius 3.175) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "NMOS_GSD_1_1" (pin passive line (at -5.08 0 0) (length 2.54) (name "G" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 2.54 5.08 270) (length 2.54) (name "D" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin passive line (at 2.54 -5.08 90) (length 2.54) (name "S" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+		(symbol "AH_Bauteile:PMOS_TO252"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "Q"
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left top)
+			)
+		)
+		(property "Value" "PMOS"
+			(at 5.08 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "AH_Bauteile:PG-TO252-3-313"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "P-Kanal-MOSFET TO-252 (IPD50P04P4-13, IPD90P04P4L-04)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PMOS_TO252_1_0"
+			(polyline
+				(pts
+					(xy -2.54 2.54) (xy -2.54 -2.54)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.9812 1.905) (xy -1.9812 2.54)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.9812 1.905) (xy 0 1.905)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.9812 1.2954) (xy -1.9812 1.905)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.9812 0) (xy -1.9812 0.8382)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.9812 -0.6858) (xy -1.9812 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.9812 -1.8034) (xy -1.9812 -1.0922)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.9812 -1.8034) (xy 2.54 -1.8034)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.9812 -2.54) (xy -1.9812 -1.8034)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.9398 0.254) (xy -0.9398 -0.254) (xy -0.1778 0) (xy -0.9398 0.254)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.905) (xy 0 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy -1.9812 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.778 0.762) (xy 1.6002 0.9398)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.778 0.762) (xy 3.302 0.762)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.778 -0.508) (xy 3.302 -0.508) (xy 2.54 0.762) (xy 1.778 -0.508)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 2.54) (xy 2.54 1.905)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.905) (xy 0 1.905)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.905) (xy 2.54 0.7874)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -1.8034) (xy 2.54 -0.5842)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 -1.8034)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.4798 0.5842) (xy 3.302 0.762)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(text "G"
+				(at -3.302 0.508 0)
+				(effects
+					(font
+						(size 1.27 1.0795)
+					)
+					(justify right bottom)
+				)
+			)
+			(text "S"
+				(at 0.508 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.0795)
+					)
+					(justify left top)
+				)
+			)
+			(text "D"
+				(at 0.508 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.0795)
+					)
+					(justify left top)
+				)
+			)
+			(pin bidirectional line
+				(at -5.08 2.54 0)
+				(length 2.54)
+				(name "G"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "D"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "AH_Bauteile:PWR_FLAG" (power) (pin_names (offset 0) (hide yes)) (pin_numbers (hide yes)) (exclude_from_sim no) (in_bom no) (on_board no) (property "Reference" "#FLG" (at 0 1.905 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "PWR_FLAG" (at 0 3.81 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power flag" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (symbol "PWR_FLAG_0_1" (polyline (pts (xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "PWR_FLAG_1_1" (pin power_out line (at 0 0 90) (length 0) (name "pwr" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+		(symbol "AH_Bauteile:R" (pin_names (offset 0) (hide yes)) (pin_numbers (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "R" (at 2.032 1.27 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "R" (at 2.032 -1.27 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "AH_Bauteile:R_0603_RESC1608X60" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Widerstand" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (symbol "R_0_1" (rectangle (start -1.016 -2.54) (end 1.016 2.54) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "R_1_1" (pin passive line (at 0 3.81 270) (length 1.27) (name "~" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -3.81 90) (length 1.27) (name "~" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+		(symbol "AH_Bauteile:VCC"
+		(power global)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#SUPPLY"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Versorgungssymbol allgemein, Netzname = Wert (z. B. V_IN_A, V_MCU)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "VCC_1_0"
+			(polyline
+				(pts
+					(xy 1.905 2.54) (xy -1.905 2.54)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at 0 0 90)
+				(length 2.54)
+				(name "VCC"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	)
 	(text "VS (Pin 15) Q2: C28 100 nF (CVS)"
 		(exclude_from_sim no)
@@ -6556,8 +4704,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
-		(at 213.36 233.68 90)
+		(lib_id "AH_Bauteile:R")
+		(at 213.36 233.68 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6588,7 +4736,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R16"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 213.36 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -6676,10 +4824,13 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "bcbf52f4-cede-4e8e-85a4-ceccbdcdf849")
+		)
 		(pin "2"
 			(uuid "a4439a38-ca3e-48a3-9b1d-ceefc164255d")
 		)
-		(pin "1"
+(pin "1"
 			(uuid "bcbf52f4-cede-4e8e-85a4-ceccbdcdf849")
 		)
 		(instances
@@ -6692,8 +4843,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
-		(at 213.36 175.26 90)
+		(lib_id "AH_Bauteile:R")
+		(at 213.36 175.26 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6724,7 +4875,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R12"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 213.36 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -6818,6 +4969,9 @@
 		(pin "2"
 			(uuid "f427ec95-25d8-4b47-8f96-44b38a8e4f41")
 		)
+(pin "2"
+			(uuid "f427ec95-25d8-4b47-8f96-44b38a8e4f41")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -6828,7 +4982,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:Q_BSS138_N_CH")
+		(lib_id "AH_Bauteile:NMOS_GSD")
 		(at 233.68 48.26 0)
 		(unit 1)
 		(body_style 1)
@@ -6860,7 +5014,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:SOT95P237X110-3N_Q9"
+		(property "Footprint" "AH_Bauteile:SOT-23_SOT95P237X110-3N"
 			(at 233.68 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6929,7 +5083,13 @@
 		(pin "1"
 			(uuid "cbeb48e7-073e-4d13-bcd3-1c24d0e36625")
 		)
+		(pin "3"
+			(uuid "1876baed-ee41-43c4-a495-26040ee0faa0")
+		)
 		(pin "2"
+			(uuid "f49527ff-225d-40d5-bfb9-bc79338c7cf1")
+		)
+(pin "2"
 			(uuid "f49527ff-225d-40d5-bfb9-bc79338c7cf1")
 		)
 		(pin "3"
@@ -6945,8 +5105,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
-		(at 177.8 104.14 90)
+		(lib_id "AH_Bauteile:C")
+		(at 177.8 104.14 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6975,7 +5135,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:C_0603_CAPC1608X85"
+		(property "Footprint" "AH_Bauteile:C_0603_CAPC1608X85"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -7091,6 +5251,9 @@
 		(pin "2"
 			(uuid "110172fa-c279-4787-91d3-47deb6842610")
 		)
+(pin "2"
+			(uuid "110172fa-c279-4787-91d3-47deb6842610")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -7101,8 +5264,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 162.56 101.6 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 162.56 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7180,7 +5343,7 @@
 		(pin "1"
 			(uuid "38977720-2827-4301-9c38-6c4f6acf11de")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY9")
@@ -7190,7 +5353,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:Q_IPD50P04P413ATMA2")
+		(lib_id "AH_Bauteile:PMOS_TO252")
 		(at 243.84 147.32 0)
 		(unit 1)
 		(body_style 1)
@@ -7222,7 +5385,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:PG-TO252-3-313_Q6"
+		(property "Footprint" "AH_Bauteile:PG-TO252-3-313"
 			(at 243.84 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -7277,10 +5440,16 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "35c40eb3-7f32-4314-993a-d4e0eac6f05f")
+		)
 		(pin "2"
 			(uuid "3303f4e4-2495-4adc-b2e5-0152c16af3e4")
 		)
 		(pin "3"
+			(uuid "7672c673-3c7a-486e-8854-d65b403658c1")
+		)
+(pin "3"
 			(uuid "7672c673-3c7a-486e-8854-d65b403658c1")
 		)
 		(pin "1"
@@ -7296,8 +5465,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 162.56 170.18 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 162.56 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7375,7 +5544,7 @@
 		(pin "1"
 			(uuid "2a15a3ec-bae6-4848-8367-d3eb9f1554cd")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY10")
@@ -7385,7 +5554,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:PWR_FLAG")
+		(lib_id "AH_Bauteile:PWR_FLAG")
 		(at 218.44 66.04 0)
 		(unit 1)
 		(body_style 1)
@@ -7453,7 +5622,7 @@
 		(pin "1"
 			(uuid "6653625e-87ff-4df4-9090-3933fa13b158")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#FLG03")
@@ -7463,8 +5632,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 307.34 165.1 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 307.34 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7542,7 +5711,7 @@
 		(pin "1"
 			(uuid "76dc66e4-3fea-4033-af1f-1f47eb28bcab")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY68")
@@ -7552,7 +5721,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:D_BZT52C15-G3-18")
+		(lib_id "AH_Bauteile:D_Zener")
 		(at 228.6 22.86 90)
 		(unit 1)
 		(body_style 1)
@@ -7582,7 +5751,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:D_SMA_AC_D7"
+		(property "Footprint" "AH_Bauteile:D_SMA_AC"
 			(at 228.6 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -7637,10 +5806,13 @@
 				)
 			)
 		)
+		(pin "A"
+			(uuid "1db710f9-2e04-42b0-bdc4-95e6a97125fd")
+		)
 		(pin "C"
 			(uuid "6518ff5d-12db-47e8-aad3-c2bb7459cc43")
 		)
-		(pin "A"
+(pin "A"
 			(uuid "1db710f9-2e04-42b0-bdc4-95e6a97125fd")
 		)
 		(instances
@@ -7653,7 +5825,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "AH_Bauteile:R")
 		(at 25.4 180.34 0)
 		(unit 1)
 		(body_style 1)
@@ -7685,7 +5857,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R41"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 25.4 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -7761,6 +5933,9 @@
 		(pin "2"
 			(uuid "098b0417-7b5b-4fa3-8c23-f2b1c95b2b9e")
 		)
+(pin "2"
+			(uuid "098b0417-7b5b-4fa3-8c23-f2b1c95b2b9e")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -7771,8 +5946,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
-		(at 88.9 144.78 0)
+		(lib_id "AH_Bauteile:R")
+		(at 88.9 144.78 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7803,7 +5978,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R19"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 88.9 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -7902,10 +6077,13 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "bb66d5b0-b36e-4e07-99a3-b76e72ead185")
+		)
 		(pin "2"
 			(uuid "3c802dc5-8c96-48f1-971c-b0796ad4f25c")
 		)
-		(pin "1"
+(pin "1"
 			(uuid "bb66d5b0-b36e-4e07-99a3-b76e72ead185")
 		)
 		(instances
@@ -7918,8 +6096,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 236.22 68.58 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 236.22 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7997,7 +6175,7 @@
 		(pin "1"
 			(uuid "d9504691-2c37-4e89-b797-2dff0372ded8")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY2")
@@ -8007,8 +6185,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0805(2012-METRIC)_")
-		(at 220.98 167.64 0)
+		(lib_id "AH_Bauteile:R")
+		(at 220.98 167.64 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8039,7 +6217,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC2012X65_R11"
+		(property "Footprint" "AH_Bauteile:R_0805_RESC2012X65"
 			(at 220.98 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -8127,10 +6305,13 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "d4724b0c-4c8c-4755-951f-2bcd4f3aa604")
+		)
 		(pin "2"
 			(uuid "126db54d-de4f-47c4-b564-a783c495fe71")
 		)
-		(pin "1"
+(pin "1"
 			(uuid "d4724b0c-4c8c-4755-951f-2bcd4f3aa604")
 		)
 		(instances
@@ -8143,8 +6324,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 88.9 157.48 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 88.9 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8222,7 +6403,7 @@
 		(pin "1"
 			(uuid "390e6635-df06-461a-b479-175fa671f66f")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY14")
@@ -8232,8 +6413,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-1206(3216-METRIC)_")
-		(at 236.22 81.28 90)
+		(lib_id "AH_Bauteile:R")
+		(at 236.22 81.28 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8264,7 +6445,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC3216X70_R4"
+		(property "Footprint" "AH_Bauteile:C_1206_CAPC3216X135"
 			(at 236.22 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8363,10 +6544,13 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "11bdb728-5a80-49f9-b5be-1b1943eaf285")
+		)
 		(pin "2"
 			(uuid "2cd98f63-1af1-45f5-ace4-08a0f7ebea6a")
 		)
-		(pin "1"
+(pin "1"
 			(uuid "11bdb728-5a80-49f9-b5be-1b1943eaf285")
 		)
 		(instances
@@ -8379,8 +6563,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
-		(at 81.28 81.28 90)
+		(lib_id "AH_Bauteile:C")
+		(at 81.28 81.28 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8411,7 +6595,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:CAPC1608X85_C1"
+		(property "Footprint" "AH_Bauteile:C_0603_CAPC1608X85"
 			(at 81.28 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8527,6 +6711,9 @@
 		(pin "2"
 			(uuid "41328b98-2c77-49dc-a631-f1340253dbe6")
 		)
+(pin "2"
+			(uuid "41328b98-2c77-49dc-a631-f1340253dbe6")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -8537,7 +6724,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:D_BZT52C15-G3-18")
+		(lib_id "AH_Bauteile:D_Zener")
 		(at 228.6 81.28 90)
 		(unit 1)
 		(body_style 1)
@@ -8567,7 +6754,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:D_SMA_AC_D8"
+		(property "Footprint" "AH_Bauteile:D_SMA_AC"
 			(at 228.6 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8622,10 +6809,13 @@
 				)
 			)
 		)
+		(pin "A"
+			(uuid "69ee9e62-d307-4b80-83e3-a5b2b68b824a")
+		)
 		(pin "C"
 			(uuid "65c7c90e-2816-47f3-97e2-139a7fb7897f")
 		)
-		(pin "A"
+(pin "A"
 			(uuid "69ee9e62-d307-4b80-83e3-a5b2b68b824a")
 		)
 		(instances
@@ -8638,7 +6828,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:Q_BSS138_N_CH")
+		(lib_id "AH_Bauteile:NMOS_GSD")
 		(at 233.68 106.68 0)
 		(unit 1)
 		(body_style 1)
@@ -8670,7 +6860,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:SOT95P237X110-3N_Q5"
+		(property "Footprint" "AH_Bauteile:SOT-23_SOT95P237X110-3N"
 			(at 233.68 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -8736,10 +6926,16 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "fdec7d14-906f-448e-be9a-6331dbed9a7b")
+		)
+		(pin "3"
+			(uuid "f7a36d4c-e853-49a0-92cf-4c8b23958217")
+		)
 		(pin "2"
 			(uuid "2931d475-7ac6-4670-bde0-abf0d1dfd67f")
 		)
-		(pin "1"
+(pin "1"
 			(uuid "fdec7d14-906f-448e-be9a-6331dbed9a7b")
 		)
 		(pin "3"
@@ -8755,8 +6951,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-1206(3216-METRIC)_")
-		(at 236.22 22.86 90)
+		(lib_id "AH_Bauteile:R")
+		(at 236.22 22.86 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8787,7 +6983,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC3216X70_R1"
+		(property "Footprint" "AH_Bauteile:C_1206_CAPC3216X135"
 			(at 236.22 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -8892,6 +7088,9 @@
 		(pin "2"
 			(uuid "7027fbc2-d471-4235-9ce3-b346e3306323")
 		)
+(pin "2"
+			(uuid "7027fbc2-d471-4235-9ce3-b346e3306323")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -8902,7 +7101,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:PWR_BTS70202EPAXUMA1")
+		(lib_id "AH_Bauteile:BTS7020-2EPA")
 		(at 152.4 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -8934,7 +7133,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:SOP65P600X114-15T265X400N_Q1"
+		(property "Footprint" "AH_Bauteile:SOP65P600X114-15T265X400N"
 			(at 152.4 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8989,10 +7188,52 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "a8fd7e6f-899d-417e-a800-a193ebb8523f")
+		)
+		(pin "2"
+			(uuid "2999145d-b41c-4dad-bf2e-6be9ed98376b")
+		)
+		(pin "3"
+			(uuid "a46bf682-695f-4711-b875-bcdec39c684c")
+		)
+		(pin "4"
+			(uuid "9a861fc5-d4e2-490a-9098-94b3dd3eba04")
+		)
 		(pin "5"
 			(uuid "94a075ae-7b44-49bc-a6a4-4945fcb7fb31")
 		)
+		(pin "6"
+			(uuid "df46bc97-61d6-491c-ba53-6eb49ed30a70")
+		)
+		(pin "7"
+			(uuid "dd2410f4-bc6b-4ee2-9a75-af22392462f1")
+		)
+		(pin "8"
+			(uuid "31ddffaf-72dc-4470-9b3c-bf71acd0e9f6")
+		)
 		(pin "9"
+			(uuid "10c1a62c-40f0-4d38-8f7a-cbe6617d8495")
+		)
+		(pin "10"
+			(uuid "36a2cb7c-7803-4fd6-8c6f-3d7b9b58b0cc")
+		)
+		(pin "11"
+			(uuid "1ff2f127-ac95-4752-b98e-16a1b3b92717")
+		)
+		(pin "12"
+			(uuid "8f773753-1e43-4e45-b452-e02c04e4a5c2")
+		)
+		(pin "13"
+			(uuid "ac89d9df-b823-470a-b04b-e2d314913d74")
+		)
+		(pin "14"
+			(uuid "36cc5933-e840-4996-9b37-2f40616b4e52")
+		)
+		(pin "15"
+			(uuid "55823233-61ae-4304-884e-c8508614d274")
+		)
+(pin "9"
 			(uuid "10c1a62c-40f0-4d38-8f7a-cbe6617d8495")
 		)
 		(pin "6"
@@ -9044,8 +7285,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0805(2012-METRIC)_")
-		(at 236.22 152.4 270)
+		(lib_id "AH_Bauteile:R")
+		(at 236.22 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9076,7 +7317,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:R_1206_3216Metric_R10"
+		(property "Footprint" "AH_Bauteile:R_1206_3216Metric"
 			(at 236.22 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -9181,6 +7422,9 @@
 		(pin "2"
 			(uuid "13e6bad2-1bce-4045-b7c6-9ebc519b3290")
 		)
+(pin "2"
+			(uuid "13e6bad2-1bce-4045-b7c6-9ebc519b3290")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -9191,8 +7435,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 213.36 127 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 213.36 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9270,7 +7514,7 @@
 		(pin "1"
 			(uuid "bfb31c82-6102-4ea9-b697-aa5f8788ecc5")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY3")
@@ -9280,7 +7524,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "AH_Bauteile:R")
 		(at 120.65 99.06 90)
 		(unit 1)
 		(body_style 1)
@@ -9310,7 +7554,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R17"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 120.65 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -9404,6 +7648,9 @@
 		(pin "2"
 			(uuid "417b3926-df91-46b7-b0f8-e949967df70f")
 		)
+(pin "2"
+			(uuid "417b3926-df91-46b7-b0f8-e949967df70f")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -9414,8 +7661,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
-		(at 81.28 149.86 90)
+		(lib_id "AH_Bauteile:C")
+		(at 81.28 149.86 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9446,7 +7693,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:CAPC1608X85_C2"
+		(property "Footprint" "AH_Bauteile:C_0603_CAPC1608X85"
 			(at 81.28 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -9562,6 +7809,9 @@
 		(pin "2"
 			(uuid "dc62c24b-dd96-4b68-a0ff-c85bdffc7fd2")
 		)
+(pin "2"
+			(uuid "dc62c24b-dd96-4b68-a0ff-c85bdffc7fd2")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -9572,8 +7822,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
-		(at 96.52 149.86 90)
+		(lib_id "AH_Bauteile:R")
+		(at 96.52 149.86 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9604,7 +7854,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R20"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 96.52 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -9692,10 +7942,13 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "a5bce05e-2d54-466a-8def-f6b99fcb131a")
+		)
 		(pin "2"
 			(uuid "3fa7c93c-9f42-4b32-b5ec-98eae2d1afdb")
 		)
-		(pin "1"
+(pin "1"
 			(uuid "a5bce05e-2d54-466a-8def-f6b99fcb131a")
 		)
 		(instances
@@ -9708,7 +7961,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "AH_Bauteile:R")
 		(at 120.65 180.34 0)
 		(unit 1)
 		(body_style 1)
@@ -9740,7 +7993,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R44"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 120.65 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9816,6 +8069,9 @@
 		(pin "2"
 			(uuid "f9c83f89-07f8-448a-81e0-fe6c1fe26575")
 		)
+(pin "2"
+			(uuid "f9c83f89-07f8-448a-81e0-fe6c1fe26575")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -9826,8 +8082,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 193.04 177.8 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 193.04 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9905,7 +8161,7 @@
 		(pin "1"
 			(uuid "e2bcf856-5d31-4f19-bd1f-b67798d7d6e6")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY95")
@@ -9915,8 +8171,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:+V")
-		(at 116.84 55.88 0)
+		(lib_id "AH_Bauteile:VCC")
+		(at 116.84 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9994,7 +8250,7 @@
 		(pin "1"
 			(uuid "f87dce44-e6e1-4343-ac38-08451cb7a936")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY90")
@@ -10004,8 +8260,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 200.66 96.52 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 200.66 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10083,7 +8339,7 @@
 		(pin "1"
 			(uuid "c157c15d-f0da-464b-aa67-b66820153863")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY93")
@@ -10093,7 +8349,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:PWR_FLAG")
+		(lib_id "AH_Bauteile:PWR_FLAG")
 		(at 157.48 64.77 0)
 		(unit 1)
 		(body_style 1)
@@ -10161,7 +8417,7 @@
 		(pin "1"
 			(uuid "24c48569-b5af-4b78-9216-4e43cb0d0562")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#FLG01")
@@ -10171,8 +8427,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0805(2012-METRIC)_")
-		(at 220.98 226.06 0)
+		(lib_id "AH_Bauteile:R")
+		(at 220.98 226.06 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10203,7 +8459,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC2012X65_R15"
+		(property "Footprint" "AH_Bauteile:R_0805_RESC2012X65"
 			(at 220.98 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -10291,10 +8547,13 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "6e50106a-bb4b-49cd-b7d9-f8cbeef0e2c9")
+		)
 		(pin "2"
 			(uuid "56a0483f-6fa4-49f6-915c-991db4851db9")
 		)
-		(pin "1"
+(pin "1"
 			(uuid "6e50106a-bb4b-49cd-b7d9-f8cbeef0e2c9")
 		)
 		(instances
@@ -10307,7 +8566,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:Q_BSS138_N_CH")
+		(lib_id "AH_Bauteile:NMOS_GSD")
 		(at 233.68 223.52 0)
 		(unit 1)
 		(body_style 1)
@@ -10339,7 +8598,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:SOT95P237X110-3N_Q12"
+		(property "Footprint" "AH_Bauteile:SOT-23_SOT95P237X110-3N"
 			(at 233.68 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -10405,10 +8664,16 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "3a84dd5b-7d56-44d0-97ab-a8f9c72691c8")
+		)
+		(pin "3"
+			(uuid "d0137d9d-ab92-4ecb-a77e-f8f099834c0e")
+		)
 		(pin "2"
 			(uuid "55eda6d6-7fa8-4bd1-a1a3-629783ccba74")
 		)
-		(pin "3"
+(pin "3"
 			(uuid "d0137d9d-ab92-4ecb-a77e-f8f099834c0e")
 		)
 		(pin "1"
@@ -10424,8 +8689,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
-		(at 193.04 172.72 90)
+		(lib_id "AH_Bauteile:C")
+		(at 193.04 172.72 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10454,7 +8719,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:C_0603_CAPC1608X85"
+		(property "Footprint" "AH_Bauteile:C_0603_CAPC1608X85"
 			(at 193.04 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -10570,6 +8835,9 @@
 		(pin "2"
 			(uuid "d49c44d0-9d2c-4c64-b320-a83dfbf6351f")
 		)
+(pin "2"
+			(uuid "d49c44d0-9d2c-4c64-b320-a83dfbf6351f")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -10580,7 +8848,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "AH_Bauteile:R")
 		(at 120.65 142.24 90)
 		(unit 1)
 		(body_style 1)
@@ -10610,7 +8878,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R17"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 120.65 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -10704,6 +8972,9 @@
 		(pin "2"
 			(uuid "3e258a24-225f-4688-940a-0f9e1dd43446")
 		)
+(pin "2"
+			(uuid "3e258a24-225f-4688-940a-0f9e1dd43446")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -10714,8 +8985,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 307.34 48.26 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 307.34 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10793,7 +9064,7 @@
 		(pin "1"
 			(uuid "769cc181-59c3-4b27-9abc-c72833076892")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY70")
@@ -10803,8 +9074,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
-		(at 157.48 167.64 0)
+		(lib_id "AH_Bauteile:R")
+		(at 157.48 167.64 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10835,7 +9106,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:R_0603_RESC1608X60"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 157.48 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -10929,6 +9200,9 @@
 		(pin "2"
 			(uuid "d88224a9-1110-4ef6-a218-464815b714df")
 		)
+(pin "2"
+			(uuid "d88224a9-1110-4ef6-a218-464815b714df")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -10939,8 +9213,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 88.9 88.9 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 88.9 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11018,7 +9292,7 @@
 		(pin "1"
 			(uuid "d12da009-16c4-4b76-93c6-84fad4b77ef9")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY13")
@@ -11028,7 +9302,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CON_2P_1190297")
+		(lib_id "AH_Bauteile:CON_2P_DualPad")
 		(at 312.42 213.36 0)
 		(unit 1)
 		(body_style 1)
@@ -11060,7 +9334,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:1190297_J10"
+		(property "Footprint" "AH_Bauteile:PhoenixLPT_1190297_2P"
 			(at 312.42 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -11115,10 +9389,19 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "9c4ceea3-6c96-49e9-b3ca-a3a6913d75f8")
+		)
 		(pin "2"
 			(uuid "d3d9a130-de75-4d0a-838b-23458aa3f225")
 		)
+		(pin "3"
+			(uuid "3947ccf3-400c-4fe0-9614-f81d67e6045e")
+		)
 		(pin "4"
+			(uuid "e42713df-162b-4983-9780-2e6345c3fc4f")
+		)
+(pin "4"
 			(uuid "e42713df-162b-4983-9780-2e6345c3fc4f")
 		)
 		(pin "1"
@@ -11137,8 +9420,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 177.8 177.8 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 177.8 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11216,7 +9499,7 @@
 		(pin "1"
 			(uuid "560d345d-8d8b-4917-ac22-02d5a4bcd4e2")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY96")
@@ -11226,8 +9509,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 213.36 243.84 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 213.36 241.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11305,7 +9588,7 @@
 		(pin "1"
 			(uuid "0ddfb866-764b-4ae8-8e93-71332aa2e691")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY7")
@@ -11315,8 +9598,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 236.22 243.84 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 236.22 241.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11394,7 +9677,7 @@
 		(pin "1"
 			(uuid "814d1999-12a4-420a-9a82-9d9e09a17410")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY8")
@@ -11404,7 +9687,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CON_2P_1190297")
+		(lib_id "AH_Bauteile:CON_2P_DualPad")
 		(at 312.42 96.52 0)
 		(unit 1)
 		(body_style 1)
@@ -11436,7 +9719,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:1190297_J8"
+		(property "Footprint" "AH_Bauteile:PhoenixLPT_1190297_2P"
 			(at 312.42 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -11491,10 +9774,19 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "bc3d3ea5-b2f3-49db-b873-83514fcd1fa5")
+		)
+		(pin "2"
+			(uuid "e512a36b-abf9-433e-82b1-28ecbcde2f8f")
+		)
 		(pin "3"
 			(uuid "1d5ac469-ae83-4695-96de-6c04f639ebe3")
 		)
-		(pin "2"
+		(pin "4"
+			(uuid "33504a0e-ce5e-4b36-8009-58a81d108be7")
+		)
+(pin "2"
 			(uuid "e512a36b-abf9-433e-82b1-28ecbcde2f8f")
 		)
 		(pin "4"
@@ -11513,8 +9805,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-1206(3216-METRIC)_")
-		(at 236.22 198.12 90)
+		(lib_id "AH_Bauteile:R")
+		(at 236.22 198.12 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11545,7 +9837,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC3216X70_R13"
+		(property "Footprint" "AH_Bauteile:C_1206_CAPC3216X135"
 			(at 236.22 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -11644,10 +9936,13 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "e8e32254-2d39-4e70-9d23-1a081e837d59")
+		)
 		(pin "2"
 			(uuid "922d6465-2d75-4e36-9171-8a8e0f0e2dbc")
 		)
-		(pin "1"
+(pin "1"
 			(uuid "e8e32254-2d39-4e70-9d23-1a081e837d59")
 		)
 		(instances
@@ -11660,8 +9955,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
-		(at 88.9 76.2 0)
+		(lib_id "AH_Bauteile:R")
+		(at 88.9 76.2 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11692,7 +9987,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R17"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 88.9 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -11791,10 +10086,13 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "4255cea3-f210-4ad9-9fcc-6409c16027b3")
+		)
 		(pin "2"
 			(uuid "4d5c0f23-5485-4d5f-8f23-7370801b4389")
 		)
-		(pin "1"
+(pin "1"
 			(uuid "4255cea3-f210-4ad9-9fcc-6409c16027b3")
 		)
 		(instances
@@ -11807,8 +10105,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 236.22 127 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 236.22 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11886,7 +10184,7 @@
 		(pin "1"
 			(uuid "0e7baf69-02b0-4c94-8947-7b1365bd21ed")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY4")
@@ -11896,7 +10194,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "AH_Bauteile:R")
 		(at 88.9 180.34 0)
 		(unit 1)
 		(body_style 1)
@@ -11928,7 +10226,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R43"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 88.9 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -12004,6 +10302,9 @@
 		(pin "2"
 			(uuid "24575bc1-693b-4fe7-88f4-7369d13d70ad")
 		)
+(pin "2"
+			(uuid "24575bc1-693b-4fe7-88f4-7369d13d70ad")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -12014,7 +10315,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:Q_IPD50P04P413ATMA2")
+		(lib_id "AH_Bauteile:PMOS_TO252")
 		(at 243.84 88.9 0)
 		(unit 1)
 		(body_style 1)
@@ -12046,7 +10347,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:PG-TO252-3-313_Q4"
+		(property "Footprint" "AH_Bauteile:PG-TO252-3-313"
 			(at 243.84 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -12101,10 +10402,16 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "538eeb52-3086-4e36-bbe9-c376f304a0e2")
+		)
+		(pin "2"
+			(uuid "2de5f0eb-bda3-449e-af2f-65e0fc993687")
+		)
 		(pin "3"
 			(uuid "1b1b018e-b6ed-48ad-b7b1-cc664f31dab7")
 		)
-		(pin "2"
+(pin "2"
 			(uuid "2de5f0eb-bda3-449e-af2f-65e0fc993687")
 		)
 		(pin "1"
@@ -12120,7 +10427,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "AH_Bauteile:R")
 		(at 57.15 180.34 0)
 		(unit 1)
 		(body_style 1)
@@ -12152,7 +10459,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R42"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 57.15 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -12228,6 +10535,9 @@
 		(pin "2"
 			(uuid "bcd2071a-9913-4c1c-a9af-38ec01e55026")
 		)
+(pin "2"
+			(uuid "bcd2071a-9913-4c1c-a9af-38ec01e55026")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -12238,8 +10548,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 116.84 66.04 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 116.84 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12317,7 +10627,7 @@
 		(pin "1"
 			(uuid "0db752da-675d-43b9-a352-7ddafa3bd6d4")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY89")
@@ -12359,7 +10669,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:LED_0603_1608Metric_D18"
+		(property "Footprint" "AH_Bauteile:LED_0603_1608Metric"
 			(at 25.4 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -12456,8 +10766,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0805(2012-METRIC)_")
-		(at 220.98 109.22 0)
+		(lib_id "AH_Bauteile:R")
+		(at 220.98 109.22 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12488,7 +10798,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC2012X65_R7"
+		(property "Footprint" "AH_Bauteile:R_0805_RESC2012X65"
 			(at 220.98 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -12576,10 +10886,13 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "ad0bef57-8e18-4d63-999f-9f9d4e99af16")
+		)
 		(pin "2"
 			(uuid "e007171f-1d92-4e52-9781-436732d801ea")
 		)
-		(pin "1"
+(pin "1"
 			(uuid "ad0bef57-8e18-4d63-999f-9f9d4e99af16")
 		)
 		(instances
@@ -12592,8 +10905,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 236.22 185.42 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 236.22 182.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12671,7 +10984,7 @@
 		(pin "1"
 			(uuid "a2c8b095-ce73-46c0-bde8-4d73584e3d03")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY6")
@@ -12681,7 +10994,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:Q_IPD50P04P413ATMA2")
+		(lib_id "AH_Bauteile:PMOS_TO252")
 		(at 243.84 205.74 0)
 		(unit 1)
 		(body_style 1)
@@ -12713,7 +11026,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:PG-TO252-3-313_Q11"
+		(property "Footprint" "AH_Bauteile:PG-TO252-3-313"
 			(at 243.84 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -12777,6 +11090,12 @@
 		(pin "3"
 			(uuid "9c9d47a0-58b4-42d6-a3bd-89cc8256ed99")
 		)
+(pin "2"
+			(uuid "02b0059e-0674-4e2b-8e8c-4adcdf59c7ed")
+		)
+		(pin "3"
+			(uuid "9c9d47a0-58b4-42d6-a3bd-89cc8256ed99")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -12787,7 +11106,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "AH_Bauteile:R")
 		(at 120.65 88.9 90)
 		(unit 1)
 		(body_style 1)
@@ -12817,7 +11136,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R17"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 120.65 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -12911,6 +11230,9 @@
 		(pin "2"
 			(uuid "e24b3640-0599-422f-9599-d520d3aef708")
 		)
+(pin "2"
+			(uuid "e24b3640-0599-422f-9599-d520d3aef708")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -12921,9 +11243,9 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:D_BAV99")
+		(lib_id "AH_Bauteile:D_Dual_Series")
 		(at 58.42 144.78 270)
-		(mirror x)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13009,10 +11331,16 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "0d033635-b8cb-4886-a2f6-bcf267519928")
+		)
+		(pin "2"
+			(uuid "0ccafd10-e25e-4417-98fd-4d83f9daec66")
+		)
 		(pin "3"
 			(uuid "84ff943a-cac5-45f6-a992-f99568f0349a")
 		)
-		(pin "2"
+(pin "2"
 			(uuid "0ccafd10-e25e-4417-98fd-4d83f9daec66")
 		)
 		(pin "1"
@@ -13028,7 +11356,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CON_2P_1190297")
+		(lib_id "AH_Bauteile:CON_2P_DualPad")
 		(at 312.42 38.1 0)
 		(unit 1)
 		(body_style 1)
@@ -13060,7 +11388,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:1190297_J7"
+		(property "Footprint" "AH_Bauteile:PhoenixLPT_1190297_2P"
 			(at 312.42 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -13115,10 +11443,19 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "1f4f2f06-fe29-4ef7-9700-45d2bf70ca31")
+		)
 		(pin "2"
 			(uuid "e4efa34f-e65c-48f3-8301-1bf2c05d688a")
 		)
-		(pin "1"
+		(pin "3"
+			(uuid "ac32ec73-3a0e-4bf6-bfd9-dde259f471c6")
+		)
+		(pin "4"
+			(uuid "3adae48d-cbae-418e-91d7-a39ecd44d0e4")
+		)
+(pin "1"
 			(uuid "1f4f2f06-fe29-4ef7-9700-45d2bf70ca31")
 		)
 		(pin "3"
@@ -13137,8 +11474,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 116.84 134.62 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 116.84 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13216,7 +11553,7 @@
 		(pin "1"
 			(uuid "6188ecb6-50cb-4911-b855-8af48d8e0904")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY91")
@@ -13226,7 +11563,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "AH_Bauteile:R")
 		(at 120.65 157.48 90)
 		(unit 1)
 		(body_style 1)
@@ -13256,7 +11593,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R17"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 120.65 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -13350,6 +11687,9 @@
 		(pin "2"
 			(uuid "7e1f23bb-270f-40f6-a127-2e3296bc00da")
 		)
+(pin "2"
+			(uuid "7e1f23bb-270f-40f6-a127-2e3296bc00da")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -13360,7 +11700,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "AH_Bauteile:R")
 		(at 120.65 167.64 90)
 		(unit 1)
 		(body_style 1)
@@ -13390,7 +11730,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R17"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 120.65 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -13484,6 +11824,9 @@
 		(pin "2"
 			(uuid "88349f04-d729-4744-8c3c-ff029734a177")
 		)
+(pin "2"
+			(uuid "88349f04-d729-4744-8c3c-ff029734a177")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -13494,8 +11837,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:+V")
-		(at 152.4 62.23 0)
+		(lib_id "AH_Bauteile:VCC")
+		(at 152.4 64.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13573,7 +11916,7 @@
 		(pin "1"
 			(uuid "23c56096-2fa0-4e89-87a8-5bd6877c2a56")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY11")
@@ -13583,8 +11926,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
-		(at 96.52 81.28 90)
+		(lib_id "AH_Bauteile:R")
+		(at 96.52 81.28 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13615,7 +11958,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R18"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 96.52 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -13709,6 +12052,9 @@
 		(pin "2"
 			(uuid "54eced58-b273-4169-ae9f-5e518454ad12")
 		)
+(pin "2"
+			(uuid "54eced58-b273-4169-ae9f-5e518454ad12")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -13719,7 +12065,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "AH_Bauteile:R")
 		(at 120.65 162.56 90)
 		(unit 1)
 		(body_style 1)
@@ -13749,7 +12095,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R17"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 120.65 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -13843,6 +12189,9 @@
 		(pin "2"
 			(uuid "ebaa2224-0a63-4874-8154-d2c2147dc78b")
 		)
+(pin "2"
+			(uuid "ebaa2224-0a63-4874-8154-d2c2147dc78b")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -13853,8 +12202,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 213.36 185.42 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 213.36 182.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13932,7 +12281,7 @@
 		(pin "1"
 			(uuid "7392f7a2-b584-4fe4-88ee-4b7fdca73f3e")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY5")
@@ -13942,8 +12291,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 307.34 106.68 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 307.34 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14021,7 +12370,7 @@
 		(pin "1"
 			(uuid "8b9b606e-4d8b-4572-b8c7-a3413fb3d711")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY69")
@@ -14031,8 +12380,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0805(2012-METRIC)_")
-		(at 220.98 50.8 0)
+		(lib_id "AH_Bauteile:R")
+		(at 220.98 50.8 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14063,7 +12412,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC2012X65_R2"
+		(property "Footprint" "AH_Bauteile:R_0805_RESC2012X65"
 			(at 220.98 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -14151,10 +12500,13 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "3b980934-9784-42bd-abb7-121dec2a6911")
+		)
 		(pin "2"
 			(uuid "e3dc9c08-1eb5-49a8-af03-6226d9d23d51")
 		)
-		(pin "1"
+(pin "1"
 			(uuid "3b980934-9784-42bd-abb7-121dec2a6911")
 		)
 		(instances
@@ -14167,8 +12519,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:+V")
-		(at 152.4 130.81 0)
+		(lib_id "AH_Bauteile:VCC")
+		(at 152.4 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14246,7 +12598,7 @@
 		(pin "1"
 			(uuid "bad885b7-fb28-4a2c-a73d-7bc285f9a307")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY12")
@@ -14256,7 +12608,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:PWR_FLAG")
+		(lib_id "AH_Bauteile:PWR_FLAG")
 		(at 157.48 133.35 0)
 		(unit 1)
 		(body_style 1)
@@ -14324,7 +12676,7 @@
 		(pin "1"
 			(uuid "d544fa01-f07f-4d3f-86c4-20629c674960")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#FLG02")
@@ -14334,7 +12686,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:PWR_BTS70202EPAXUMA1")
+		(lib_id "AH_Bauteile:BTS7020-2EPA")
 		(at 152.4 149.86 0)
 		(unit 1)
 		(body_style 1)
@@ -14366,7 +12718,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:SOP65P600X114-15T265X400N_Q2"
+		(property "Footprint" "AH_Bauteile:SOP65P600X114-15T265X400N"
 			(at 152.4 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -14421,10 +12773,52 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "3a666af7-8b23-4117-91fa-00271067865e")
+		)
+		(pin "2"
+			(uuid "76fc482d-281e-4729-9b2f-bba4379ade49")
+		)
+		(pin "3"
+			(uuid "c25002bd-6fad-423f-a50c-d8cdc8206edb")
+		)
+		(pin "4"
+			(uuid "a12b9a20-c87f-4198-a661-b3ad2b5bfc54")
+		)
+		(pin "5"
+			(uuid "9764a51a-1c0d-43b2-8542-aca44817e373")
+		)
 		(pin "6"
 			(uuid "e708f133-a862-4bde-861d-b5fa8a4a298f")
 		)
+		(pin "7"
+			(uuid "27108385-a525-457f-9119-3bdd09d5198e")
+		)
+		(pin "8"
+			(uuid "348095de-82e1-4d86-a05a-1d728dd0cb25")
+		)
+		(pin "9"
+			(uuid "b503a2f6-36e8-4aef-8a6e-ef7f68ce91b0")
+		)
+		(pin "10"
+			(uuid "8135ed2e-8ff7-4b3f-902c-182ef5ae7eaf")
+		)
+		(pin "11"
+			(uuid "cb6584e1-93b8-4034-9f3e-cb9d479b43e8")
+		)
+		(pin "12"
+			(uuid "7696ae76-aed4-4898-ba6c-7146185f99cd")
+		)
 		(pin "13"
+			(uuid "0a2f1f30-40e3-422c-a821-5b9040635262")
+		)
+		(pin "14"
+			(uuid "b2b84dbc-2740-4cbc-92fe-a5f7ffba4c47")
+		)
+		(pin "15"
+			(uuid "b89e6f57-1a2b-48b0-bcd0-36fa9f4ab8ef")
+		)
+(pin "13"
 			(uuid "0a2f1f30-40e3-422c-a821-5b9040635262")
 		)
 		(pin "5"
@@ -14476,7 +12870,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:Q_IPD50P04P413ATMA2")
+		(lib_id "AH_Bauteile:PMOS_TO252")
 		(at 243.84 30.48 0)
 		(unit 1)
 		(body_style 1)
@@ -14508,7 +12902,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:PG-TO252-3-313_Q3"
+		(property "Footprint" "AH_Bauteile:PG-TO252-3-313"
 			(at 243.84 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -14563,10 +12957,16 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "dfc801ee-0fea-4f57-b296-0114c3e04b0b")
+		)
 		(pin "2"
 			(uuid "67e6d311-6e50-4bf3-bb76-0e82b9daccf3")
 		)
-		(pin "1"
+		(pin "3"
+			(uuid "8c2314e5-2449-4792-a23b-5a56dc6f55b7")
+		)
+(pin "1"
 			(uuid "dfc801ee-0fea-4f57-b296-0114c3e04b0b")
 		)
 		(pin "3"
@@ -14582,8 +12982,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
-		(at 157.48 99.06 0)
+		(lib_id "AH_Bauteile:R")
+		(at 157.48 99.06 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14614,7 +13014,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:R_0603_RESC1608X60"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 157.48 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -14708,6 +13108,9 @@
 		(pin "2"
 			(uuid "ed39f3b8-6b4f-4652-b843-7aa9573570a7")
 		)
+(pin "2"
+			(uuid "ed39f3b8-6b4f-4652-b843-7aa9573570a7")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -14718,8 +13121,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
-		(at 177.8 172.72 90)
+		(lib_id "AH_Bauteile:C")
+		(at 177.8 172.72 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14748,7 +13151,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:C_0603_CAPC1608X85"
+		(property "Footprint" "AH_Bauteile:C_0603_CAPC1608X85"
 			(at 177.8 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -14864,6 +13267,9 @@
 		(pin "2"
 			(uuid "eaf60744-3acf-4fb0-8f2a-19df27db2513")
 		)
+(pin "2"
+			(uuid "eaf60744-3acf-4fb0-8f2a-19df27db2513")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -14874,8 +13280,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 213.36 68.58 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 213.36 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14953,7 +13359,7 @@
 		(pin "1"
 			(uuid "f4f71aad-9df0-4d3d-8b35-782659d8ca7d")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY1")
@@ -14995,7 +13401,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:LED_0603_1608Metric_D19"
+		(property "Footprint" "AH_Bauteile:LED_0603_1608Metric"
 			(at 57.15 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -15092,8 +13498,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
-		(at 213.36 116.84 90)
+		(lib_id "AH_Bauteile:R")
+		(at 213.36 116.84 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15124,7 +13530,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R8"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 213.36 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -15218,6 +13624,9 @@
 		(pin "2"
 			(uuid "c9cb12ea-b2e2-4b10-af6a-83bb26a2286a")
 		)
+(pin "2"
+			(uuid "c9cb12ea-b2e2-4b10-af6a-83bb26a2286a")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -15260,7 +13669,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:LED_0603_1608Metric_D20"
+		(property "Footprint" "AH_Bauteile:LED_0603_1608Metric"
 			(at 88.9 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -15357,7 +13766,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:D_BZT52C15-G3-18")
+		(lib_id "AH_Bauteile:D_Zener")
 		(at 228.6 139.7 90)
 		(unit 1)
 		(body_style 1)
@@ -15387,7 +13796,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:D_SMA_AC_D9"
+		(property "Footprint" "AH_Bauteile:D_SMA_AC"
 			(at 228.6 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -15442,10 +13851,13 @@
 				)
 			)
 		)
+		(pin "A"
+			(uuid "a9747ca3-c0cf-420d-9aef-ed7ceddbc1a2")
+		)
 		(pin "C"
 			(uuid "6a5a5f16-cf95-4672-b7b2-ae94133013b7")
 		)
-		(pin "A"
+(pin "A"
 			(uuid "a9747ca3-c0cf-420d-9aef-ed7ceddbc1a2")
 		)
 		(instances
@@ -15458,8 +13870,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0805(2012-METRIC)_")
-		(at 236.22 93.98 270)
+		(lib_id "AH_Bauteile:R")
+		(at 236.22 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15490,7 +13902,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:R_1206_3216Metric_R6"
+		(property "Footprint" "AH_Bauteile:R_1206_3216Metric"
 			(at 236.22 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -15595,6 +14007,9 @@
 		(pin "2"
 			(uuid "355894ff-ba43-4570-af0c-7ff4d13cde59")
 		)
+(pin "2"
+			(uuid "355894ff-ba43-4570-af0c-7ff4d13cde59")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -15605,7 +14020,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:D_BZT52C15-G3-18")
+		(lib_id "AH_Bauteile:D_Zener")
 		(at 228.6 198.12 90)
 		(unit 1)
 		(body_style 1)
@@ -15635,7 +14050,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:D_SMA_AC_D10"
+		(property "Footprint" "AH_Bauteile:D_SMA_AC"
 			(at 228.6 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -15690,10 +14105,13 @@
 				)
 			)
 		)
+		(pin "A"
+			(uuid "1ade950d-cca7-4178-b7a4-1e6e68339f32")
+		)
 		(pin "C"
 			(uuid "cad86912-24e7-426b-a444-b3580ca7de03")
 		)
-		(pin "A"
+(pin "A"
 			(uuid "1ade950d-cca7-4178-b7a4-1e6e68339f32")
 		)
 		(instances
@@ -15738,7 +14156,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:LED_0603_1608Metric_D21"
+		(property "Footprint" "AH_Bauteile:LED_0603_1608Metric"
 			(at 120.65 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -15835,7 +14253,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "AH_Bauteile:R")
 		(at 120.65 93.98 90)
 		(unit 1)
 		(body_style 1)
@@ -15865,7 +14283,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R17"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 120.65 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -15959,6 +14377,9 @@
 		(pin "2"
 			(uuid "effad1a9-1f98-49c0-a484-b58b587d04c4")
 		)
+(pin "2"
+			(uuid "effad1a9-1f98-49c0-a484-b58b587d04c4")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -15969,8 +14390,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 307.34 223.52 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 307.34 220.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16048,7 +14469,7 @@
 		(pin "1"
 			(uuid "415c868a-f4ea-4f1c-bcd4-30577349efcc")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY71")
@@ -16058,8 +14479,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
-		(at 213.36 58.42 90)
+		(lib_id "AH_Bauteile:R")
+		(at 213.36 58.42 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16090,7 +14511,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R3"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 213.36 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -16178,10 +14599,13 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "208fd736-d802-458d-9ae5-2f2f978dc566")
+		)
 		(pin "2"
 			(uuid "c140e3a1-f3f6-4996-a116-ca25fa7dd285")
 		)
-		(pin "1"
+(pin "1"
 			(uuid "208fd736-d802-458d-9ae5-2f2f978dc566")
 		)
 		(instances
@@ -16194,8 +14618,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0805(2012-METRIC)_")
-		(at 236.22 35.56 270)
+		(lib_id "AH_Bauteile:R")
+		(at 236.22 35.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16226,7 +14650,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:R_1206_3216Metric_R5"
+		(property "Footprint" "AH_Bauteile:R_1206_3216Metric"
 			(at 236.22 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -16325,10 +14749,13 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "f03f3afc-efd8-4752-8275-8a5b33ffb327")
+		)
 		(pin "2"
 			(uuid "1e4acb91-5741-4f5c-9fa5-f3af5606a8d2")
 		)
-		(pin "1"
+(pin "1"
 			(uuid "f03f3afc-efd8-4752-8275-8a5b33ffb327")
 		)
 		(instances
@@ -16341,8 +14768,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
-		(at 116.84 129.54 90)
+		(lib_id "AH_Bauteile:C")
+		(at 116.84 129.54 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16371,7 +14798,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:C_0603_CAPC1608X85"
+		(property "Footprint" "AH_Bauteile:C_0603_CAPC1608X85"
 			(at 116.84 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -16487,6 +14914,9 @@
 		(pin "2"
 			(uuid "dd183ca3-654f-4314-8f22-831c209448ed")
 		)
+(pin "2"
+			(uuid "dd183ca3-654f-4314-8f22-831c209448ed")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -16497,8 +14927,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
-		(at 116.84 60.96 90)
+		(lib_id "AH_Bauteile:C")
+		(at 116.84 60.96 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16527,7 +14957,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:C_0603_CAPC1608X85"
+		(property "Footprint" "AH_Bauteile:C_0603_CAPC1608X85"
 			(at 116.84 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -16643,6 +15073,9 @@
 		(pin "2"
 			(uuid "b7c2ffff-0be1-44c5-a735-d30e5588a415")
 		)
+(pin "2"
+			(uuid "b7c2ffff-0be1-44c5-a735-d30e5588a415")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -16653,9 +15086,9 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:D_BAV99")
+		(lib_id "AH_Bauteile:D_Dual_Series")
 		(at 58.42 76.2 270)
-		(mirror x)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16741,10 +15174,16 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "070cd146-74ee-44ec-b7a2-e7b2a5c1f7f7")
+		)
+		(pin "2"
+			(uuid "8ef094ce-39da-48f9-a857-8a3f1e63feff")
+		)
 		(pin "3"
 			(uuid "1edc7ff8-bf94-46bb-b9c8-b849fcc5dde1")
 		)
-		(pin "2"
+(pin "2"
 			(uuid "8ef094ce-39da-48f9-a857-8a3f1e63feff")
 		)
 		(pin "1"
@@ -16760,8 +15199,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:+V")
-		(at 116.84 124.46 0)
+		(lib_id "AH_Bauteile:VCC")
+		(at 116.84 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16839,7 +15278,7 @@
 		(pin "1"
 			(uuid "6c999b3b-4927-4006-8235-0d2d1c466518")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY92")
@@ -16849,8 +15288,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
-		(at 200.66 91.44 90)
+		(lib_id "AH_Bauteile:C")
+		(at 200.66 91.44 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16879,7 +15318,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:C_0603_CAPC1608X85"
+		(property "Footprint" "AH_Bauteile:C_0603_CAPC1608X85"
 			(at 200.66 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -16995,6 +15434,9 @@
 		(pin "2"
 			(uuid "6f603e53-9e23-45f3-8427-267925640525")
 		)
+(pin "2"
+			(uuid "6f603e53-9e23-45f3-8427-267925640525")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -17005,7 +15447,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CON_2P_1190297")
+		(lib_id "AH_Bauteile:CON_2P_DualPad")
 		(at 312.42 154.94 0)
 		(unit 1)
 		(body_style 1)
@@ -17037,7 +15479,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:1190297_J9"
+		(property "Footprint" "AH_Bauteile:PhoenixLPT_1190297_2P"
 			(at 312.42 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -17092,10 +15534,19 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "f94aefe6-8938-4fe4-9bff-fc054a1690a3")
+		)
+		(pin "2"
+			(uuid "d6673b8d-28a2-4517-b93f-ef8c37c72c02")
+		)
 		(pin "3"
 			(uuid "099a4171-45d8-4407-b0f3-305e996fd783")
 		)
-		(pin "2"
+		(pin "4"
+			(uuid "46f7d678-949f-48bf-af03-2cb1ce85c895")
+		)
+(pin "2"
 			(uuid "d6673b8d-28a2-4517-b93f-ef8c37c72c02")
 		)
 		(pin "1"
@@ -17114,8 +15565,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0805(2012-METRIC)_")
-		(at 236.22 210.82 270)
+		(lib_id "AH_Bauteile:R")
+		(at 236.22 210.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17146,7 +15597,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:R_1206_3216Metric_R14"
+		(property "Footprint" "AH_Bauteile:R_1206_3216Metric"
 			(at 236.22 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -17245,10 +15696,13 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "303d6184-b79b-47ef-b25a-78263f9427ce")
+		)
 		(pin "2"
 			(uuid "eb6ff7fc-0c17-4c7f-a7dc-022b38aac587")
 		)
-		(pin "1"
+(pin "1"
 			(uuid "303d6184-b79b-47ef-b25a-78263f9427ce")
 		)
 		(instances
@@ -17261,7 +15715,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "AH_Bauteile:R")
 		(at 120.65 73.66 90)
 		(unit 1)
 		(body_style 1)
@@ -17291,7 +15745,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC1608X60_R17"
+		(property "Footprint" "AH_Bauteile:R_0603_RESC1608X60"
 			(at 120.65 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -17385,6 +15839,9 @@
 		(pin "2"
 			(uuid "b5c97115-37b2-4c54-af82-23947b12eea1")
 		)
+(pin "2"
+			(uuid "b5c97115-37b2-4c54-af82-23947b12eea1")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
@@ -17395,7 +15852,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:Q_BSS138_N_CH")
+		(lib_id "AH_Bauteile:NMOS_GSD")
 		(at 233.68 165.1 0)
 		(unit 1)
 		(body_style 1)
@@ -17427,7 +15884,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:SOT95P237X110-3N_Q10"
+		(property "Footprint" "AH_Bauteile:SOT-23_SOT95P237X110-3N"
 			(at 233.68 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -17493,10 +15950,16 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "b06ac693-a857-49a0-8979-0e9266e9b2ad")
+		)
 		(pin "3"
 			(uuid "983dc7e5-346c-4755-9186-66c6bec8f369")
 		)
-		(pin "1"
+		(pin "2"
+			(uuid "ab90ba7c-90f3-482b-a86c-462751105693")
+		)
+(pin "1"
 			(uuid "b06ac693-a857-49a0-8979-0e9266e9b2ad")
 		)
 		(pin "2"
@@ -17512,8 +15975,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
-		(at 177.8 109.22 0)
+		(lib_id "AH_Bauteile:GND")
+		(at 177.8 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17591,7 +16054,7 @@
 		(pin "1"
 			(uuid "f5be78bb-7e98-4f4e-b8c7-73b9b40d8716")
 		)
-		(instances
+(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "#SUPPLY94")
@@ -17601,8 +16064,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-1206(3216-METRIC)_")
-		(at 236.22 139.7 90)
+		(lib_id "AH_Bauteile:R")
+		(at 236.22 139.7 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17633,7 +16096,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:RESC3216X70_R9"
+		(property "Footprint" "AH_Bauteile:C_1206_CAPC3216X135"
 			(at 236.22 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -17732,10 +16195,13 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "2696e022-4253-44a1-9619-5028e3882858")
+		)
 		(pin "2"
 			(uuid "2b5e9290-b02a-4e47-b48e-c398c691b468")
 		)
-		(pin "1"
+(pin "1"
 			(uuid "2696e022-4253-44a1-9619-5028e3882858")
 		)
 		(instances
@@ -17751,5 +16217,645 @@
 		(path "/"
 			(page "4")
 		)
+	)
+	(wire
+		(pts
+			(xy 213.36 237.49) (xy 213.36 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f1d7592-9c5c-47a9-9523-64a332cf4f83")
+	)
+	(wire
+		(pts
+			(xy 213.36 229.87) (xy 213.36 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0a4f040-767e-4ce4-abea-679dbda0ae70")
+	)
+	(wire
+		(pts
+			(xy 213.36 179.07) (xy 213.36 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0259e98-ea63-404c-8526-91d28799b578")
+	)
+	(wire
+		(pts
+			(xy 213.36 171.45) (xy 213.36 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2de4a9b0-84c2-4190-adf1-30744b46f8b9")
+	)
+	(wire
+		(pts
+			(xy 228.6 48.26) (xy 228.6 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21314107-c787-41dd-8dd9-27ddf0b5f9be")
+	)
+	(wire
+		(pts
+			(xy 177.8 107.95) (xy 177.8 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d5a6bcc-e9f7-465d-afce-f9c53ebda1f4")
+	)
+	(wire
+		(pts
+			(xy 177.8 100.33) (xy 177.8 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e039022-d541-4c17-9856-d67a8ae611ca")
+	)
+	(wire
+		(pts
+			(xy 85.09 144.78) (xy 83.82 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce538e46-3cf8-4831-9306-af636a23482e")
+	)
+	(wire
+		(pts
+			(xy 92.71 144.78) (xy 93.98 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b3b9618-f3d1-43ff-b0f9-ced979f0c2a1")
+	)
+	(wire
+		(pts
+			(xy 217.17 167.64) (xy 215.9 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fccb3f9d-7054-441a-a5d0-80e826d61b7b")
+	)
+	(wire
+		(pts
+			(xy 224.79 167.64) (xy 226.06 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f433f8f-0e95-4a4c-998f-bd7103045d26")
+	)
+	(wire
+		(pts
+			(xy 236.22 85.09) (xy 236.22 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "654d2139-ceac-4456-bab9-cb7b67dadc32")
+	)
+	(wire
+		(pts
+			(xy 236.22 77.47) (xy 236.22 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97f98518-0937-438c-8550-49db81ec6417")
+	)
+	(wire
+		(pts
+			(xy 81.28 85.09) (xy 81.28 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71e4201a-f00f-4903-bb39-bfa8e6187936")
+	)
+	(wire
+		(pts
+			(xy 81.28 77.47) (xy 81.28 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e044dbc-ed29-4f63-897a-fa5ee44839e3")
+	)
+	(wire
+		(pts
+			(xy 228.6 106.68) (xy 228.6 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebad065a-987d-41fb-b13e-e9686ab1fdd5")
+	)
+	(wire
+		(pts
+			(xy 236.22 26.67) (xy 236.22 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "733eff69-26c4-4f20-a8e7-fecd319ea7bb")
+	)
+	(wire
+		(pts
+			(xy 236.22 19.05) (xy 236.22 17.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5eae7c04-aa39-4aec-855d-98b93f9cd591")
+	)
+	(wire
+		(pts
+			(xy 236.22 148.59) (xy 236.22 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "125104f4-a57e-4b74-8883-b96bb97fc8a3")
+	)
+	(wire
+		(pts
+			(xy 236.22 156.21) (xy 236.22 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebb00f08-72ed-4b71-84a7-34c830b667a0")
+	)
+	(wire
+		(pts
+			(xy 81.28 153.67) (xy 81.28 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18059338-5064-4c79-9638-2aacf7083487")
+	)
+	(wire
+		(pts
+			(xy 81.28 146.05) (xy 81.28 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da6be73c-a0f4-4832-a0fc-4c0978a29238")
+	)
+	(wire
+		(pts
+			(xy 96.52 153.67) (xy 96.52 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cac183bd-bf00-4e51-ba44-eadee358ca7c")
+	)
+	(wire
+		(pts
+			(xy 96.52 146.05) (xy 96.52 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89b44aac-485e-4d2d-8a2b-904654105adc")
+	)
+	(wire
+		(pts
+			(xy 217.17 226.06) (xy 215.9 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d9b112c-3c5b-4029-a853-2b18663100e8")
+	)
+	(wire
+		(pts
+			(xy 224.79 226.06) (xy 226.06 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92c30db1-c08c-4928-ac5d-127711903a6c")
+	)
+	(wire
+		(pts
+			(xy 228.6 223.52) (xy 228.6 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10975bec-960a-49bd-8fa4-5cd9555b015e")
+	)
+	(wire
+		(pts
+			(xy 193.04 176.53) (xy 193.04 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "165ef322-2772-452f-a651-b153adfc0448")
+	)
+	(wire
+		(pts
+			(xy 193.04 168.91) (xy 193.04 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06cfc473-1bfd-43c1-be1f-9dd78cf397c7")
+	)
+	(wire
+		(pts
+			(xy 153.67 167.64) (xy 152.4 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82cf4f5d-2637-42ec-8fb2-242af4b20f04")
+	)
+	(wire
+		(pts
+			(xy 161.29 167.64) (xy 162.56 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7c7113a-0f0c-497d-b9b3-0abe7a085207")
+	)
+	(wire
+		(pts
+			(xy 236.22 201.93) (xy 236.22 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be6f188a-e03e-4c41-b9e8-e6acad4af28d")
+	)
+	(wire
+		(pts
+			(xy 236.22 194.31) (xy 236.22 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d77a8e5d-2fef-4453-921d-e1c1cec24cb5")
+	)
+	(wire
+		(pts
+			(xy 85.09 76.2) (xy 83.82 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17070dfc-3bcd-406e-9827-3ea24c26633c")
+	)
+	(wire
+		(pts
+			(xy 92.71 76.2) (xy 93.98 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47b849a1-772a-4b3f-a47c-e92472dc1b2a")
+	)
+	(wire
+		(pts
+			(xy 217.17 109.22) (xy 215.9 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ebca6ef-178c-442f-8b85-356a36d38331")
+	)
+	(wire
+		(pts
+			(xy 224.79 109.22) (xy 226.06 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "298be82f-3fcd-4311-a4c4-a6485a8b21e5")
+	)
+	(wire
+		(pts
+			(xy 96.52 85.09) (xy 96.52 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62c98623-3d07-4883-8714-75c3c5daa15c")
+	)
+	(wire
+		(pts
+			(xy 96.52 77.47) (xy 96.52 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef4ef77a-398a-4889-bf5c-8834ed261d3a")
+	)
+	(wire
+		(pts
+			(xy 217.17 50.8) (xy 215.9 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da8a5d09-3db0-40f6-8327-b57028227917")
+	)
+	(wire
+		(pts
+			(xy 224.79 50.8) (xy 226.06 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cb8cb04-544a-49fd-a039-11936ea5f99a")
+	)
+	(wire
+		(pts
+			(xy 153.67 99.06) (xy 152.4 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9b74fd8-5552-460b-b862-f61b6f57e8e5")
+	)
+	(wire
+		(pts
+			(xy 161.29 99.06) (xy 162.56 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a72d6fe3-976e-4130-8591-1c3dbbd455a2")
+	)
+	(wire
+		(pts
+			(xy 177.8 176.53) (xy 177.8 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b5b766b-375c-44da-8508-a88146e2c383")
+	)
+	(wire
+		(pts
+			(xy 177.8 168.91) (xy 177.8 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "555f0232-efde-480e-98d5-c9d75e1d765c")
+	)
+	(wire
+		(pts
+			(xy 213.36 120.65) (xy 213.36 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b76f6284-cc16-4ecd-afef-1d624758837a")
+	)
+	(wire
+		(pts
+			(xy 213.36 113.03) (xy 213.36 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ed02971-4cf6-4d0a-b2cb-e87253e01a5b")
+	)
+	(wire
+		(pts
+			(xy 236.22 90.17) (xy 236.22 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f876ff62-e8c5-4a83-9953-d612a4fa4df1")
+	)
+	(wire
+		(pts
+			(xy 236.22 97.79) (xy 236.22 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f7e2f33-002f-4bc0-b956-bab54fe6c72e")
+	)
+	(wire
+		(pts
+			(xy 213.36 62.23) (xy 213.36 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "948b3283-3738-4a46-89fd-c5e0e5b46616")
+	)
+	(wire
+		(pts
+			(xy 213.36 54.61) (xy 213.36 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bab0b5b9-8a37-48f4-8661-11fae73352ac")
+	)
+	(wire
+		(pts
+			(xy 236.22 31.75) (xy 236.22 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52b52299-1bb7-450f-b707-ec1fa3e66919")
+	)
+	(wire
+		(pts
+			(xy 236.22 39.37) (xy 236.22 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48d23637-828c-4390-a764-fee040258e88")
+	)
+	(wire
+		(pts
+			(xy 116.84 133.35) (xy 116.84 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5070c092-526f-4c67-af5f-ff431a2d1575")
+	)
+	(wire
+		(pts
+			(xy 116.84 125.73) (xy 116.84 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ecdb3c9-d301-4b2d-ba98-23f9603dab46")
+	)
+	(wire
+		(pts
+			(xy 116.84 64.77) (xy 116.84 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "039c41f8-5318-4ca7-a943-4d6e71a4491b")
+	)
+	(wire
+		(pts
+			(xy 116.84 57.15) (xy 116.84 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7838b484-6c94-499a-90ed-fb4b04d84d88")
+	)
+	(wire
+		(pts
+			(xy 200.66 95.25) (xy 200.66 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b11e53ca-5cf2-436b-a0d3-a1df8b3d970c")
+	)
+	(wire
+		(pts
+			(xy 200.66 87.63) (xy 200.66 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66ad4eb7-a203-4721-9f5f-6e46709d75ed")
+	)
+	(wire
+		(pts
+			(xy 236.22 207.01) (xy 236.22 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11810cd6-7572-4fea-80f3-c5eb01ca7a75")
+	)
+	(wire
+		(pts
+			(xy 236.22 214.63) (xy 236.22 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de3ca518-679c-4c16-8b15-bd96c59f1c91")
+	)
+	(wire
+		(pts
+			(xy 228.6 165.1) (xy 228.6 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee811f91-63bf-4856-a4a0-c8770ab30561")
+	)
+	(wire
+		(pts
+			(xy 236.22 143.51) (xy 236.22 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "695eae5b-e253-4727-b63d-3c6b923e4c4d")
+	)
+	(wire
+		(pts
+			(xy 236.22 135.89) (xy 236.22 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b93baa6-092e-419a-97a5-49127f7d2333")
 	)
 )

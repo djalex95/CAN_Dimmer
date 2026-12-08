@@ -11,6 +11,7 @@ KiCad-10-Projekt fuer einen vierkanaligen CAN-/Bluetooth-LED-Dimmer.
 - Strommessung BTS7020 (Variante A): R18/R20 = R_SENSE **1,8 kΩ** 1 % (vorher 180 Ω), Teiler R50/R51 entfallen, neu **D23/D24 BAT54S** (SOT-23) als Schottky-Klemmung der ADC-Knoten IS_A_ADC/IS_B_ADC auf 3V3/GND. Details unter „Rev 0.6 – Strommessung“.
 - Schaltplan optisch bereinigt (08.12.2026), elektrisch unverändert: Netzliste vorher/nachher identisch (139 Bauteile, 153 Netze, Namen und Knoten), ERC 0. Details unter „Rev 0.6 – Schaltplan optisch bereinigt“.
 - Layout 08.12.2026: R52–R59 platziert und geroutet, Bauteile auf Lagerteile umgestellt (MPN/MPN2, u. a. SM6T30CA, LTST-LEDs). Details unter „Rev 0.6 – Layout R52–R59, Bereinigung“.
+- Bibliothek 08.12.2026: Schaltplan und Layout auf die gemeinsame Bibliothek **AH_Bauteile** umgestellt (Projektbibliotheken entfernt), elektrisch unverändert. Details unter „Rev 0.6 – Umstellung auf AH_Bauteile“.
 - ERC 0. DRC (08.12.2026, Zonen neu gefüllt): 0 Fehler, 0 offene Verbindungen, 0 Footprint-Fehler; 6 Warnungen wie Rev 0.5 (5 × Schrifthöhe 0,6 mm vor J5, ungespiegelter Lagenmarker „4“). Netzliste Schaltplan ↔ PCB verglichen: 514 Pins, keine Abweichung (nur H1–H4/LOGO1 ohne Symbol).
 
 Der Export ist für unbestückte Prototyp-Platinen vorgesehen: **100 × 80 mm, 4 Lagen, 1,6 mm**. Betrieb weiterhin nur im **12-V-Bordnetz**. Die alte „24 V optional“-Notiz im Schaltplan ist keine Freigabe. Für die Bestückung D22/R49 in der bisherigen Einkaufs-BOM ergänzen. Sicherungsangaben (10 A im Schaltplan, 15 A in dieser README) vor Inbetriebnahme konsistent festlegen.
@@ -41,7 +42,7 @@ Die SVGs sind zoombare Exporte des aktuellen Schaltplans. Vorhandene Textüberla
 
 ## Projekt oeffnen
 
-`CAN LED Dimmer.kicad_pro` oeffnen. Bibliotheken und 3D-Modelle sind projektlokal ueber `${KIPRJMOD}` eingebunden.
+`CAN LED Dimmer.kicad_pro` oeffnen. Symbole, Footprints und 3D-Modelle kommen aus der gemeinsamen Bibliothek **AH_Bauteile** (`HW_Projects/_lib/AH_Bauteile`, eigenes Git-Repo). Voraussetzung: in KiCad global eingetragene Bibliothek `AH_Bauteile` und Pfadvariable `AH_LIB` (Einstellungen → Pfade konfigurieren). Die projektlokalen Tabellen `sym-lib-table`/`fp-lib-table` sind leer. Aus den KiCad-Standardbibliotheken stammen nur PinHeader_1x03 (J11), LQFP-64 (U3), SOT-23 (D23/D24) und die Befestigungsbohrungen H1–H4.
 
 ## Dateien
 
@@ -53,11 +54,7 @@ Die SVGs sind zoombare Exporte des aktuellen Schaltplans. Vorhandene Textüberla
 | LED Outputs.kicad_sch | Ausgangsstufen |
 | CAN LED Dimmer.kicad_pcb | Aktueller Layoutstand |
 | CAN LED Dimmer.kicad_dru | Benutzerdefinierte Designregeln |
-| CAN LED Dimmer-eagle-import.kicad_sym | Bauteilbibliothek, aus Import weiterentwickelt |
-| CAN_LED_Dimmer-MCU.kicad_sym | STM32C552RET6_GROUPED |
-| CAN_LED_Dimmer-layout.pretty | Projekt-Footprints |
-| 3dmodels | Modelle fuer Platine und Bibliotheks-Footprints |
-| sym-lib-table / fp-lib-table | Bibliothekszuordnungen |
+| sym-lib-table / fp-lib-table | leer (Bibliotheken global: AH_Bauteile) |
 
 ## Weiterbearbeitung
 
@@ -72,6 +69,15 @@ Der gemeinsame ACT45B/SRF0504-Footprint hat Kupferpads fuer beide Gehaeuse, aber
 ## Historisches Änderungsprotokoll
 
 Die folgenden Abschnitte dokumentieren Zwischenstände. Dort als offen bezeichnete Routingprobleme sind nicht automatisch aktuelle Befunde; maßgebend ist das oben verlinkte Review.
+
+## Rev 0.6 – Umstellung auf AH_Bauteile (08.12.2026)
+
+- Alle Symbole im Schaltplan aus `AH_Bauteile` (statt `CAN LED Dimmer-eagle-import` und `CAN_LED_Dimmer-MCU`), Footprints und 3D-Modelle aus `AH_Bauteile` (`${AH_LIB}/3dmodels`). Projektbibliotheken und `3dmodels` aus dem Repo entfernt (im Git-Verlauf weiterhin vorhanden).
+- Symbole mit anderer Pinanordnung neu angeschlossen; an Mehrpin-ICs teils Labels bzw. Power-Symbole statt Leitungen (z. B. U4_SW, U4_ILIM, U3_PH0/PH1, J3_CAN_H, U2_CANH, J2_SWDIO_TMS). L1 und Y1 um 5,08 mm, U2 um (−5,08/−10,16) mm verschoben. PWR_FLAG am NCP730-Ausgang entfernt (Ausgang treibt das Netz selbst). Y1-Pins 2/4 mit NC-Marker.
+- **Optische Nacharbeit offen:** Feldpositionen (Referenz/Wert) der getauschten Symbole und die Label-Anordnung an U2/U3/U4 im Schaltplan prüfen.
+- Netzliste vorher/nachher: 147 Bauteile, gleiche Verbindungen, Netznamen und Werte; 163 statt 161 Netze nur durch die zwei NC-Pins von Y1. ERC 0.
+- Layout: Footprint-Grafik bei 65 Bauteilen auf den Bibliotheksstand gebracht. Bei 26 Bauteilen in dichter Platzierung (u. a. R2/R3/R41, R15/R16/R19/R20/R48, R24–R26/D3/D4/D6/C11–C13, Q5/Q12, C9/C10, U4/C7, Y1) bleiben die lokal gekürzten Bestückungsdruck-Linien, damit sich keine Umrisse überlappen. Dafür meldet der DRC 26 × „lib_footprint_mismatch“ (bewusst).
+- DRC: 0 Fehler, 0 offene Verbindungen, 0 Footprint-Fehler; 32 Warnungen (26 lib_footprint_mismatch wie oben, 5 × Schrifthöhe vor J5, Lagenmarker „4“). Keine silk_overlap/silk_over_copper mehr.
 
 ## Rev 0.6 – Layout R52–R59, Bereinigung (08.12.2026)
 
