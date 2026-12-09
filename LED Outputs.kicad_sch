@@ -9,7 +9,7 @@
 		(rev "0.6")
 	)
 	(lib_symbols
-		(symbol "Device:LED"
+		(symbol "AH_Bauteile:LED_KA"
 			(pin_numbers
 				(hide yes)
 			)
@@ -64,7 +64,7 @@
 					)
 				)
 			)
-			(property "Description" "Light emitting diode"
+			(property "Description" "LED, Pin 1 = Kathode, Pin 2 = Anode (fuer Footprints mit Pads 1/2)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -108,7 +108,7 @@
 					)
 				)
 			)
-			(symbol "LED_0_1"
+			(symbol "LED_KA_0_1"
 				(polyline
 					(pts
 						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
@@ -170,7 +170,7 @@
 					)
 				)
 			)
-			(symbol "LED_1_1"
+			(symbol "LED_KA_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -6445,7 +6445,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "AH_Bauteile:C_1206_CAPC3216X135"
+		(property "Footprint" "AH_Bauteile:R_1206_RESC3216X70"
 			(at 236.22 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6983,7 +6983,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "AH_Bauteile:C_1206_CAPC3216X135"
+		(property "Footprint" "AH_Bauteile:R_1206_RESC3216X70"
 			(at 236.22 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -9837,7 +9837,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "AH_Bauteile:C_1206_CAPC3216X135"
+		(property "Footprint" "AH_Bauteile:R_1206_RESC3216X70"
 			(at 236.22 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -10637,7 +10637,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
+		(lib_id "AH_Bauteile:LED_KA")
 		(at 25.4 193.04 90)
 		(unit 1)
 		(body_style 1)
@@ -13369,7 +13369,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
+		(lib_id "AH_Bauteile:LED_KA")
 		(at 57.15 193.04 90)
 		(unit 1)
 		(body_style 1)
@@ -13637,7 +13637,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
+		(lib_id "AH_Bauteile:LED_KA")
 		(at 88.9 193.04 90)
 		(unit 1)
 		(body_style 1)
@@ -14124,7 +14124,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
+		(lib_id "AH_Bauteile:LED_KA")
 		(at 120.65 193.04 90)
 		(unit 1)
 		(body_style 1)
@@ -16096,7 +16096,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "AH_Bauteile:C_1206_CAPC3216X135"
+		(property "Footprint" "AH_Bauteile:R_1206_RESC3216X70"
 			(at 236.22 139.7 0)
 			(hide yes)
 			(show_name no)

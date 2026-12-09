@@ -42,7 +42,7 @@ Die SVGs sind zoombare Exporte des aktuellen Schaltplans. Vorhandene Textüberla
 
 ## Projekt oeffnen
 
-`CAN LED Dimmer.kicad_pro` oeffnen. Symbole, Footprints und 3D-Modelle kommen aus der gemeinsamen Bibliothek **AH_Bauteile** (`HW_Projects/_lib/AH_Bauteile`, eigenes Git-Repo). Voraussetzung: in KiCad global eingetragene Bibliothek `AH_Bauteile` und Pfadvariable `AH_LIB` (Einstellungen → Pfade konfigurieren). Die projektlokalen Tabellen `sym-lib-table`/`fp-lib-table` sind leer. Aus den KiCad-Standardbibliotheken stammen nur PinHeader_1x03 (J11), LQFP-64 (U3), SOT-23 (D23/D24) und die Befestigungsbohrungen H1–H4.
+`CAN LED Dimmer.kicad_pro` oeffnen. Symbole, Footprints und 3D-Modelle kommen aus der gemeinsamen Bibliothek **AH_Bauteile** (`HW_Projects/_lib/AH_Bauteile`, eigenes Git-Repo). Voraussetzung: in KiCad global eingetragene Bibliothek `AH_Bauteile` und Pfadvariable `AH_LIB` (Einstellungen → Pfade konfigurieren). Die projektlokalen Tabellen `sym-lib-table`/`fp-lib-table` sind leer. Aus den KiCad-Standardbibliotheken stammen nur J11 (Symbol Conn_01x03, Footprint PinHeader_1x03), die Footprints LQFP-64 (U3) und SOT-23 (D23/D24) sowie die Befestigungsbohrungen H1–H4.
 
 ## Dateien
 
@@ -77,6 +77,7 @@ Die folgenden Abschnitte dokumentieren Zwischenstände. Dort als offen bezeichne
 - **Optische Nacharbeit offen:** Feldpositionen (Referenz/Wert) der getauschten Symbole und die Label-Anordnung an U2/U3/U4 im Schaltplan prüfen.
 - Netzliste vorher/nachher: 147 Bauteile, gleiche Verbindungen, Netznamen und Werte; 163 statt 161 Netze nur durch die zwei NC-Pins von Y1. ERC 0.
 - Layout: Footprint-Grafik bei 65 Bauteilen auf den Bibliotheksstand gebracht. Bei 26 Bauteilen in dichter Platzierung (u. a. R2/R3/R41, R15/R16/R19/R20/R48, R24–R26/D3/D4/D6/C11–C13, Q5/Q12, C9/C10, U4/C7, Y1) bleiben die lokal gekürzten Bestückungsdruck-Linien, damit sich keine Umrisse überlappen. Dafür meldet der DRC 26 × „lib_footprint_mismatch“ (bewusst).
+- Nachtrag 09.12.2026: D18–D21 von `Device:LED` auf das neue Symbol `AH_Bauteile:LED_KA` umgestellt (Pins 1 = K, 2 = A, passend zu LED_0603_1608Metric; Form und Pinlage unverändert). R1/R4/R9/R13 (3,3 kΩ 1206) lagen auf dem Kondensator-Footprint C_1206_CAPC3216X135 (gleiche Pads) und sind jetzt auf R_1206_RESC3216X70 mit Widerstands-3D-Modell. Netzliste unverändert (147 Bauteile, 163 Netze), ERC 0, DRC unverändert 0 Fehler / 32 Warnungen.
 - DRC: 0 Fehler, 0 offene Verbindungen, 0 Footprint-Fehler; 32 Warnungen (26 lib_footprint_mismatch wie oben, 5 × Schrifthöhe vor J5, Lagenmarker „4“). Keine silk_overlap/silk_over_copper mehr.
 
 ## Rev 0.6 – Layout R52–R59, Bereinigung (08.12.2026)
