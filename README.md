@@ -73,6 +73,16 @@ Der gemeinsame ACT45B/SRF0504-Footprint hat Kupferpads fuer beide Gehaeuse, aber
 
 Die folgenden Abschnitte dokumentieren Zwischenstände. Dort als offen bezeichnete Routingprobleme sind nicht automatisch aktuelle Befunde; maßgebend ist das oben verlinkte Review.
 
+## Rev 0.6 – Bestückungsdruck und Wärmefallen nach Inbetriebnahme Rev 0.5 (11.12.2026)
+
+Befunde beim Handlöten von Prototyp 1 (Rev 0.5):
+
+- **Wärmefallen:** Die GND-Flächen verbinden Pads massiv (`connect_pads yes`), 0603-Teile an der großen Massefläche ließen sich kaum löten. Die GND-Pads aller 0603-Widerstände/-Kondensatoren/-LEDs und der SOT-23-Teile (Q5, Q9, Q10, Q12, D3–D6, D23, D24) haben jetzt eine Pad-Einstellung Wärmefalle (`zone_connect 1`, Spalt 0,5 mm, Steg 0,5 mm aus der Zone). 56 Pads.
+- Bewusst massiv gelassen: C26 (Eingangskondensator im Schaltknoten-Loop von U4, Induktivität klein halten), C5/C6 (1206/1210), sowie R3, R12, R16, R38, C10, C28 – dort passte nur ein Steg (DRC „starved thermal“).
+- **Bestückungsdruck:** R39 hatte keinen sichtbaren Bezeichner (nur F.Fab) und war vom benachbarten R40/D13 nicht zu unterscheiden. R39 sitzt jetzt über R39, C2 direkt unter C2, D13 unter D13 (vorher zwischen R37 und Q8), Q8 links zwischen seinen beiden Anschlusspins.
+- Nicht geändert: R24–R31, C11–C14, D3–D6 (Taster-Block) bleiben nur auf F.Fab, weil der freie Streifen die J5-Pinbeschriftung BTN1–4/GND trägt. Position siehe Bestückungsplan.
+- DRC: 0 Fehler, 0 offene Pads, 0 Footprint-Fehler; 6 Warnungen wie bisher (BTN-Texte 0,6 mm, Lagenmarker „4“ auf B.Cu).
+
 ## Rev 0.6 – Layout R52–R59, Bereinigung (08.12.2026)
 
 - **Bauteilangaben:** MPN/Hersteller auf die Lagerteile (LCSC, Mouser, DigiKey) umgestellt; Alternativen als MPN2. D11/D12 SM6T30CA statt SM6T27CA, LEDs LTST-C190/C193 (MPN2 KT-0603), BAV99,215, C20 GRT188R61H225KE13D (50 V). Netzliste unverändert.
