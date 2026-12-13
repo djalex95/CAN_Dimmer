@@ -3770,6 +3770,11 @@
 		)
 		(uuid "073c6c3d-8cd4-4743-bbb6-2a50758de8c1")
 	)
+	(text "Option zur Reduktion der Rückspeisung über D23/D24 nach +3V3 (Bestueckungsalternative)\nIst: R17/R19 = 4,7 kΩ, C1/C2 = 1 nF. Alternative: 10 kΩ und 560 pF. R18/R20 bleiben 1,8 kΩ.\nBei 14,8 V und angenommener Klemmung auf 3,6 V: I je Zweig ≤ (14,8 V - 3,6 V) / R.\nBeide Zweige zusammen: bis ca. 4,77 mA bzw. 2,24 mA (stationär, nominal, ohne Spannungsspitzen).\nIm linearen Bereich: τ ≈ (1,8 kΩ + R) × C = 6,5 bzw. 6,6 µs. ADC-Abtastzeit und Leckstrom prüfen.\nVor Umstellung +3V3 und PC2/PC3 bei minimaler Last, Reset und gleichzeitiger Klemmung messen."
+		(at 20 32.5 0)
+		(effects (font (size 1.27 1.27)) (justify left top))
+		(uuid "4da9cba0-9289-40e9-bbcc-1e3d5517c81e")
+	)
 	(text "Sense-Netzwerk je IC (Variante A, 06.12.2026): R18/R20 = R_SENSE 1.8k, 1%, 0603, >= 0.2 W (Anti-Surge, z. B. ERJ-P03; 1206 passt im Layout nicht); R17/R19 = 4.7k Vorwiderstand;\nD23/D24 = BAT54S Schottky-Klemmung des ADC-Knotens auf 3V3/GND; kein Teiler (R50/R51 entfallen). C1/C2 = 1 nF.\nNormalbetrieb: U_ADC = U_IS = I_L / 3700 * 1.8k -> 5 A: 2.43 V (kILIS +-4.1 % bei 4 A), 1 A: 0.49 V, 0.5 A: 0.24 V.\nFehler: I_IS(FAULT) min 4.4 mA -> >= 7.9 V, begrenzt auf V_S - ca. 1 V -> ADC geklemmt. FW-Schwelle ca. 3.0 V = Fehler/Ueberstrom (ab ca. 6.2 A typ.).\nKlemmstrom je Knoten durch IS-Stromquelle begrenzt: I_IS(FAULT) 10 mA -> U_IS 14.0 V, 2.2 mA; I_IS(SAT) 15 mA -> 3.6 mA. Nur 2 Knoten (A/B): max. ca. 7 mA in 3V3.\nSTM32C5: PC2/PC3 keine positive Injektion, Pin max. 4.0 V im Analogmodus -> Schottky noetig (BAV99/Si waere zu hoch).\nP(R_SENSE): 110 mW bei Fault, max. 230 mW bei I_IS(SAT). R_SENSE > 820 Ohm erfuellt, keine Obergrenze im Datenblatt; V_S - V_IS >= 1 V bis ca. 6 A erfuellt.\nLeckstrom BAT54S bei hoher Temperatur erzeugt Offset ueber 4.7k + 1.8k: Kalibrierung pro Kanal."
 		(exclude_from_sim no)
 		(at 22.86 226 0)
