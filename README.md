@@ -4,14 +4,16 @@ KiCad-10-Projekt fuer einen vierkanaligen CAN-/Bluetooth-LED-Dimmer.
 
 ![CAN LED Dimmer – 3D-Ansicht der Oberseite, Rev 0.5](docs/design/assets/pcb_render.png)
 
-## Aktueller Stand – Rev 0.6, 06.12.2026
+## Aktueller Stand – Rev 0.6, 14.12.2026
 
-**Fertigungsdaten Rev 0.6 noch nicht erzeugt.** Die Gerber von Rev 0.5 (unten) enthalten die neue Strommessbeschaltung nicht.
+**Fertigungsdaten Rev 0.6 noch nicht erzeugt.** Schaltplan fertig, Layout in Arbeit (Alex). Details und offene Punkte: `STATUS.md`.
 
-- Strommessung BTS7020 (Variante A): R18/R20 = R_SENSE **1,8 kΩ** 1 % (vorher 180 Ω), Teiler R50/R51 entfallen, neu **D23/D24 BAT54S** (SOT-23) als Schottky-Klemmung der ADC-Knoten IS_A_ADC/IS_B_ADC auf 3V3/GND. Details unter „Rev 0.6 – Strommessung“.
-- Schaltplan optisch bereinigt (08.12.2026), elektrisch unverändert: Netzliste vorher/nachher identisch (139 Bauteile, 153 Netze, Namen und Knoten), ERC 0. Details unter „Rev 0.6 – Schaltplan optisch bereinigt“.
-- Layout 08.12.2026: R52–R59 platziert und geroutet, Bauteile auf Lagerteile umgestellt (MPN/MPN2, u. a. SM6T30CA, LTST-LEDs). Details unter „Rev 0.6 – Layout R52–R59, Bereinigung“.
-- ERC 0. DRC (08.12.2026, Zonen neu gefüllt): 0 Fehler, 0 offene Verbindungen, 0 Footprint-Fehler; 6 Warnungen wie Rev 0.5 (5 × Schrifthöhe 0,6 mm vor J5, ungespiegelter Lagenmarker „4“). Netzliste Schaltplan ↔ PCB verglichen: 514 Pins, keine Abweichung (nur H1–H4/LOGO1 ohne Symbol).
+- Ausgangsstufe neu: BTS7020 entfernt, je Kanal Shunt 2 mΩ, INA301A3 (Gain 100) mit Abschaltschwelle per DAC (PA4), P-FET IPD50P04P4-13 mit Gegentakttreiber BC846BPN, Z-Diode BZT52C15.
+- Überstrom: ALERT je Kanal an die MCU (PB8, PB9, PC13, PD2) und per Schottky 1PS76SB40 direkt ans BSS138-Gate des eigenen Kanals (Abschaltung in Hardware, Latch über INA_LATCH PB0).
+- Quarz 16 MHz (ABM10AIG, 2520), PWM-Pull-downs 4,7 kΩ (PB4-JTAG-Pull-up beim Reset), BTN1 auf PB7.
+- Eine Symbol- und eine Footprint-Bibliothek; Bauteile seit 14.12.2026 nach Block nummeriert (Zuordnung `docs/Umnummerierung_Rev06.csv`).
+- Kanal-Simulation in `sim/kanal1` (ngspice aus KiCad).
+- ERC 0, Parität Schaltplan ↔ PCB 0. PDF: `outputs/Schaltplan_Rev06_INA301A3_DAC.pdf`.
 
 Der Export ist für unbestückte Prototyp-Platinen vorgesehen: **100 × 80 mm, 4 Lagen, 1,6 mm**. Betrieb weiterhin nur im **12-V-Bordnetz**. Die alte „24 V optional“-Notiz im Schaltplan ist keine Freigabe. Für die Bestückung D22/R49 in der bisherigen Einkaufs-BOM ergänzen. Sicherungsangaben (10 A im Schaltplan, 15 A in dieser README) vor Inbetriebnahme konsistent festlegen.
 
@@ -21,6 +23,8 @@ Der Export ist für unbestückte Prototyp-Platinen vorgesehen: **100 × 80 mm, 4
 ![CAN LED Dimmer – Unterseite](docs/design/assets/pcb_bottom.png)
 
 </details>
+
+> Bauteilnummern seit 14.12.2026 nach Block (1xx MCU, 2xx Versorgung, 3xx gemeinsam Ausgänge, 4xx–7xx Kanal 1–4). Ältere Abschnitte nennen die alten Nummern, Zuordnung: `docs/Umnummerierung_Rev06.csv`.
 
 ## Schaltplan
 

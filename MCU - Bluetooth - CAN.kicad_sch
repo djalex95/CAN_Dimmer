@@ -9,7 +9,30 @@
 		(rev "0.6")
 	)
 	(lib_symbols
-		(symbol "CAN LED Dimmer-eagle-import:ACT45B-510-2P-TL003"
+		(symbol "CAN_LED_Dimmer:RS-282G05A3-SM_RT"
+ (pin_names (offset 0) (hide yes))
+ (exclude_from_sim no) (in_bom yes) (on_board yes)
+ (property "Reference" "SW" (at 0 5.08 0) (effects (font (size 1.27 1.27))))
+			(property "Value" "RS-282G05A3-SM RT" (at 0 -3.81 0) (effects (font (size 1.27 1.27))))
+			(property "Footprint" "CAN_LED_Dimmer-layout:SW_RS-282G05A3-SM_RT" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Datasheet" "https://www.mouser.com/ds/2/60/RS-282G05A-SM_RT-1159762.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Description" "Taster, Schliesser, SMD, 6 x 3.6 mm, H=2.5 mm, 250 gf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Manufacturer" "C&K" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "MPN" "RS-282G05A3-SM RT" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "DigiKey" "CKN10384CT-ND" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "PACKAGE_TYPE" "Surface Mount" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (symbol "RS-282G05A3-SM_RT_0_1"
+  (circle (center -2.032 0) (radius 0.508) (stroke (width 0.254) (type default)) (fill (type none)))
+  (circle (center 2.032 0) (radius 0.508) (stroke (width 0.254) (type default)) (fill (type none)))
+  (polyline (pts (xy -2.54 1.27) (xy 2.54 1.27)) (stroke (width 0.508) (type default)) (fill (type none)))
+  (polyline (pts (xy 0 1.27) (xy 0 2.54)) (stroke (width 0.254) (type default)) (fill (type none)))
+ )
+ (symbol "RS-282G05A3-SM_RT_1_1"
+  (pin passive line (at -5.08 0 0) (length 2.54) (name "1" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1)))))
+  (pin passive line (at 5.08 0 180) (length 2.54) (name "2" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1)))))
+ )
+)
+		(symbol "CAN_LED_Dimmer:ACT45B-510-2P-TL003"
 			(pin_names
 				(offset 0.254)
 				(hide yes)
@@ -395,7 +418,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_"
+		(symbol "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -657,7 +680,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CAN LED Dimmer-eagle-import:CHIP-FLAT-B_0603-0.35MM"
+		(symbol "CAN_LED_Dimmer:CHIP-FLAT-B_0603-0.35MM"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -989,7 +1012,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CAN LED Dimmer-eagle-import:CHIP-FLAT-G_0603-0.35MM"
+		(symbol "CAN_LED_Dimmer:CHIP-FLAT-G_0603-0.35MM"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1321,7 +1344,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CAN LED Dimmer-eagle-import:CHIP-FLAT-R_0603-0.35MM"
+		(symbol "CAN_LED_Dimmer:CHIP-FLAT-R_0603-0.35MM"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1653,7 +1676,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CAN LED Dimmer-eagle-import:CON_5P_TBP02R2-381-05BE"
+		(symbol "CAN_LED_Dimmer:CON_5P_TBP02R2-381-05BE"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1899,7 +1922,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CAN LED Dimmer-eagle-import:CON_TC2030_SWD"
+		(symbol "CAN_LED_Dimmer:CON_TC2030_SWD"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2264,35 +2287,37 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CAN LED Dimmer-eagle-import:CRY_ABMM-8.000MHZ-D-4-T"
+		(symbol "CAN_LED_Dimmer:ABM10AIG-16.000MHZ-4Z-T3"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at -3.81 7.62 0)
+			(property "Reference" "Y"
+				(at 0 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.778 1.5113)
 					)
-					(justify left)
 				)
 			)
-			(property "Value" "8MHz"
-				(at -3.81 5.08 0)
+			(property "Value" "16MHz"
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.778 1.5113)
 					)
-					(justify left)
 				)
 			)
-			(property "Footprint" "CAN LED Dimmer:OSCCC720X520X130N_7X5X1.3"
+			(property "Footprint" "CAN_LED_Dimmer-layout:Crystal_SMD_2520-4Pin_2.5x2.0mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2303,7 +2328,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://abracon.com/AIGcrystals/ABM10AIG.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2314,7 +2339,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "Quarz 16 MHz 2520, CL 10 pF. Gehaeusepads 2 und 4 an GND. Anschwingen am Muster pruefen."
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2326,44 +2351,34 @@
 				)
 			)
 			(property "MANUFACTURER" "Abracon"
-				(at 0 -1.524 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "ABMM-8.000MHZ-D-4-T"
-				(at 0 -3.048 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(symbol "CRY_ABMM-8.000MHZ-D-4-T_1_0"
+			(property "MPN" "ABM10AIG-16.000MHZ-4Z-T3"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ABM10AIG-16.000MHZ-4Z-T3_1_0"
 				(polyline
 					(pts
-						(xy -2.54 2.54) (xy -2.54 -2.54)
+						(xy -1.905 1.905) (xy -1.905 -1.905)
 					)
 					(stroke
-						(width 0.1524)
+						(width 0.3048)
 						(type solid)
 					)
 					(fill
@@ -2372,10 +2387,10 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 2.54) (xy 1.27 2.54)
+						(xy 1.905 1.905) (xy 1.905 -1.905)
 					)
 					(stroke
-						(width 0.1524)
+						(width 0.3048)
 						(type solid)
 					)
 					(fill
@@ -2384,10 +2399,10 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 -2.54) (xy -1.27 2.54)
+						(xy -0.889 -1.905) (xy -0.889 1.905) (xy 0.889 1.905) (xy 0.889 -1.905) (xy -0.889 -1.905)
 					)
 					(stroke
-						(width 0.1524)
+						(width 0.254)
 						(type solid)
 					)
 					(fill
@@ -2396,72 +2411,84 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 2.54) (xy 1.27 -2.54)
+						(xy -2.54 -2.54) (xy -2.54 -3.175) (xy 2.54 -3.175) (xy 2.54 -2.54)
 					)
 					(stroke
-						(width 0.1524)
+						(width 0.2032)
 						(type solid)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 1.27 -2.54) (xy -1.27 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin bidirectional line
+				(pin passive line
 					(at -5.08 0 0)
-					(length 2.54)
-					(name "P$1"
+					(length 3.175)
+					(name "X1"
 						(effects
 							(font
-								(size 0 0)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 0 0)
+								(size 1.016 1.016)
 							)
 						)
 					)
 				)
-				(pin bidirectional line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "P$2"
+				(pin passive line
+					(at -1.27 -6.35 90)
+					(length 3.175)
+					(name "CASE"
 						(effects
 							(font
-								(size 0 0)
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.175)
+					(name "X2"
+						(effects
+							(font
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "3"
 						(effects
 							(font
-								(size 0 0)
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 -6.35 90)
+					(length 3.175)
+					(name "CASE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
 							)
 						)
 					)
@@ -2469,7 +2496,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CAN LED Dimmer-eagle-import:D_BAV99"
+		(symbol "CAN_LED_Dimmer:D_BAV99"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2764,7 +2791,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CAN LED Dimmer-eagle-import:EEPROM_M24C04-FMC6TG"
+		(symbol "CAN_LED_Dimmer:EEPROM_M24C04-FMC6TG"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3034,7 +3061,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CAN LED Dimmer-eagle-import:GND"
+		(symbol "CAN_LED_Dimmer:GND"
 			(power global)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3175,7 +3202,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_"
+		(symbol "CAN_LED_Dimmer:RCHIP-0603(1608-METRIC)_"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3391,7 +3418,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CAN LED Dimmer-eagle-import:RJ45_8P8C"
+		(symbol "CAN_LED_Dimmer:RJ45_8P8C"
 			(pin_names
 				(offset 0.762)
 			)
@@ -3656,7 +3683,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CAN LED Dimmer-eagle-import:TLT9251VLEXUMA1"
+		(symbol "CAN_LED_Dimmer:TLT9251VLEXUMA1"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3904,7 +3931,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CAN LED Dimmer-eagle-import:VCC"
+		(symbol "CAN_LED_Dimmer:VCC"
 			(power global)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4021,7 +4048,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CAN LED Dimmer-eagle-import:WIRL-BTLE_2621011024000"
+		(symbol "CAN_LED_Dimmer:WIRL-BTLE_2621011024000"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5458,7 +5485,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CAN_LED_Dimmer-MCU:STM32C552RET6_GROUPED"
+		(symbol "CAN_LED_Dimmer:STM32C552RET6_GROUPED"
 			(pin_names
 				(offset 1.016)
 			)
@@ -5487,7 +5514,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_QFP:LQFP-64_10x10mm_P0.5mm"
+			(property "Footprint" "CAN_LED_Dimmer-layout:LQFP-64_10x10mm_P0.5mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6791,7 +6818,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x03"
+		(symbol "CAN_LED_Dimmer:Conn_01x03"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -6979,7 +7006,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Schirm: R46 1M || C25 4,7nF"
+	(text "Schirm: R101 1M || C101 4,7nF"
 		(exclude_from_sim no)
 		(at 21.59 246.38 0)
 		(effects
@@ -6990,7 +7017,7 @@
 		)
 		(uuid "0fd663c7-96a2-477f-96ec-6731b87bab51")
 	)
-	(text "PA2 = USART2_TX (AF7) -> J11.2"
+	(text "PA2 = USART2_TX (AF7) -> J106.2"
 		(exclude_from_sim no)
 		(at 187.96 91.44 0)
 		(effects
@@ -7012,7 +7039,7 @@
 		)
 		(uuid "66dc2b9b-ec2e-4f33-8414-6e0df5038217")
 	)
-	(text "PA3 = USART2_RX (AF7) <- J11.3"
+	(text "PA3 = USART2_RX (AF7) <- J106.3"
 		(exclude_from_sim no)
 		(at 187.96 93.98 0)
 		(effects
@@ -7023,7 +7050,7 @@
 		)
 		(uuid "98504adc-f5a7-42ae-acfa-494a55b74180")
 	)
-	(text "J3/J4 parallel, ohne Magnetics"
+	(text "J102/J103 parallel, ohne Magnetics"
 		(exclude_from_sim no)
 		(at 21.59 243.84 0)
 		(effects
@@ -7045,6 +7072,18 @@
 			(justify left bottom)
 		)
 		(uuid "da37e900-7a0f-4d3a-afcc-ce421d0c90df")
+	)
+	(junction
+		(at 257.81 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fe411b94-8edd-5489-aa66-31ae2fcc3074")
+	)
+	(junction
+		(at 337.82 166.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f20a8072-6fba-58ad-a924-a04da3f0d9f9")
 	)
 	(junction
 		(at 154.94 64.77)
@@ -7401,6 +7440,10 @@
 		(uuid "fa111f8c-7e1a-4e92-a5fa-9d684fe653be")
 	)
 	(no_connect
+		(at 295.91 115.57)
+		(uuid "d232030e-9952-4bd6-be68-51f186d8d084")
+	)
+	(no_connect
 		(at 95.25 242.57)
 		(uuid "1ab35c3a-8ee4-45d1-bd52-44b9abfcf4ce")
 	)
@@ -7440,10 +7483,7 @@
 		(at 99.06 194.31)
 		(uuid "4c08d494-2613-4b44-97a1-f785fa5f4b63")
 	)
-	(no_connect
-		(at 234.95 151.13)
-		(uuid "4d2c166f-16f1-43b5-8bf0-be9c73edef24")
-	)
+	
 	(no_connect
 		(at 95.25 250.19)
 		(uuid "4d754367-52a3-43e7-a248-1e8a037632af")
@@ -7464,10 +7504,7 @@
 		(at 86.36 194.31)
 		(uuid "5877fa7b-d07c-4e5d-a07f-7e00614693a8")
 	)
-	(no_connect
-		(at 295.91 115.57)
-		(uuid "5dbddea7-f403-4068-bebb-3b67f4e49387")
-	)
+	
 	(no_connect
 		(at 121.92 153.67)
 		(uuid "69bdc01e-1df0-4e48-8e75-bf679406b1b2")
@@ -7516,10 +7553,7 @@
 		(at 81.28 179.07)
 		(uuid "a05cc477-3a31-4e18-95d5-e96ca042f396")
 	)
-	(no_connect
-		(at 234.95 153.67)
-		(uuid "a499891d-5317-4c06-93fa-cc3ad35958d3")
-	)
+	
 	(no_connect
 		(at 121.92 161.29)
 		(uuid "a53c1ee6-9a74-4381-a011-17923eeef3c5")
@@ -7536,14 +7570,7 @@
 		(at 81.28 166.37)
 		(uuid "c636cd86-109f-40a3-b4dd-d7ee36a9dd6a")
 	)
-	(no_connect
-		(at 295.91 113.03)
-		(uuid "e53ddcbb-a69a-4346-af6f-b2f72dbfb10b")
-	)
-	(no_connect
-		(at 234.95 156.21)
-		(uuid "e9688a82-b2bd-42bf-897d-fd860c1098ef")
-	)
+	
 	(no_connect
 		(at 81.28 173.99)
 		(uuid "ef94b586-a3a4-4424-b123-b3dfae99afa8")
@@ -7559,6 +7586,56 @@
 	(no_connect
 		(at 95.25 219.71)
 		(uuid "fab68511-390e-4170-ac2f-c09ef3e6148e")
+	)
+	(wire
+		(pts
+			(xy 257.81 46.99) (xy 246.38 46.99)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "75dd6a26-3b0b-5c6b-bbea-e421a65447cf")
+	)
+	(wire
+		(pts
+			(xy 257.81 46.99) (xy 257.81 63.5)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "0baec5ed-b839-5c2f-91a1-33ddb2bad6a5")
+	)
+	(wire
+		(pts
+			(xy 337.82 165.1) (xy 337.82 166.37)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f69948ea-21a2-55f8-8194-9c67e3098d2e")
+	)
+	(wire
+		(pts
+			(xy 337.82 166.37) (xy 337.82 167.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "3da3da48-03cd-5941-a778-7228e85863df")
+	)
+	(wire
+		(pts
+			(xy 337.82 166.37) (xy 349.25 166.37)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "583cb6aa-25e0-5373-abcc-16605baf2d07")
 	)
 	(wire
 		(pts
@@ -7740,16 +7817,7 @@
 		)
 		(uuid "0f0406f7-b0e7-4ab9-8d59-85a906ecb356")
 	)
-	(wire
-		(pts
-			(xy 295.91 153.67) (xy 300.99 153.67)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "0f0f2d70-cf5e-42ef-97c9-7e182e6df7bb")
-	)
+	
 	(wire
 		(pts
 			(xy 55.88 166.37) (xy 60.96 166.37)
@@ -8160,16 +8228,7 @@
 		)
 		(uuid "37c5ed1b-2a5e-4779-a516-b949556447ed")
 	)
-	(wire
-		(pts
-			(xy 295.91 151.13) (xy 300.99 151.13)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "39805228-e3e9-4218-865d-be24615e3f40")
-	)
+	
 	(wire
 		(pts
 			(xy 161.29 110.49) (xy 154.94 110.49)
@@ -8180,16 +8239,7 @@
 		)
 		(uuid "3a5ce3b4-93c4-4261-9f1e-408eb4e56cb7")
 	)
-	(wire
-		(pts
-			(xy 295.91 140.97) (xy 300.99 140.97)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "3d70fdc9-e56c-40ba-a161-fddcad625a29")
-	)
+	
 	(wire
 		(pts
 			(xy 295.91 105.41) (xy 300.99 105.41)
@@ -8360,16 +8410,7 @@
 		)
 		(uuid "4f2ce4c3-7347-49dd-a9b0-4f0c8d0b2b41")
 	)
-	(wire
-		(pts
-			(xy 300.99 138.43) (xy 295.91 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4fb30f0f-3799-40ee-a865-cff77954476f")
-	)
+	
 	(wire
 		(pts
 			(xy 175.26 125.73) (xy 175.26 179.07)
@@ -8592,7 +8633,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 113.03) (xy 234.95 113.03)
+			(xy 172.72 113.03) (xy 205.74 113.03)
 		)
 		(stroke
 			(width 0.1524)
@@ -9590,16 +9631,7 @@
 		)
 		(uuid "bb4c3e7c-4ae5-48b7-ae8b-85a903c9e833")
 	)
-	(wire
-		(pts
-			(xy 227.33 173.99) (xy 234.95 173.99)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "bba03c8a-4631-448e-b4c7-e8581f0fb1b1")
-	)
+	
 	(wire
 		(pts
 			(xy 121.92 179.07) (xy 133.35 179.07)
@@ -9840,16 +9872,7 @@
 		)
 		(uuid "ce3e5b8e-8e4c-4610-98a2-fa363a15082a")
 	)
-	(wire
-		(pts
-			(xy 234.95 171.45) (xy 229.87 171.45)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "cecbd28c-20dc-4324-b0fe-7f0ff20f3e60")
-	)
+	
 	(wire
 		(pts
 			(xy 295.91 196.85) (xy 317.5 196.85)
@@ -9970,16 +9993,7 @@
 		)
 		(uuid "dd000f17-ff1c-435f-bb72-843804782a89")
 	)
-	(wire
-		(pts
-			(xy 234.95 168.91) (xy 229.87 168.91)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "dd2fb929-d696-45cf-a51b-42951741ce88")
-	)
+	
 	(wire
 		(pts
 			(xy 125.73 228.6) (xy 125.73 227.33)
@@ -10160,16 +10174,7 @@
 		)
 		(uuid "eda80d85-14a1-40b6-8d91-fd2b3c69d663")
 	)
-	(wire
-		(pts
-			(xy 295.91 135.89) (xy 300.99 135.89)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "edcce005-e0d3-4cab-9396-edef5244053d")
-	)
+	
 	(wire
 		(pts
 			(xy 184.15 234.95) (xy 179.07 234.95)
@@ -10551,7 +10556,7 @@
 		(uuid "5e0c2fca-cbe0-47f0-9a74-c04244e445fb")
 	)
 	(label "GPIO_BTN1"
-		(at 222.25 113.03 0)
+		(at 205.74 113.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10800,30 +10805,7 @@
 		)
 		(uuid "f16e2a05-4dfd-416e-8a40-2c6072b5fa81")
 	)
-	(global_label "IN1_A"
-		(shape bidirectional)
-		(at 229.87 171.45 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify right)
-		)
-		(uuid "00c66af6-ef31-41fb-b0eb-065fe5f71b6c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 220.7588 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
+	
 	(global_label "PWM_3"
 		(shape bidirectional)
 		(at 229.87 166.37 180)
@@ -10848,7 +10830,7 @@
 			)
 		)
 	)
-	(global_label "IS_A_ADC"
+	(global_label "I_SENSE_1"
 		(shape bidirectional)
 		(at 300.99 107.95 0)
 		(fields_autoplaced yes)
@@ -10920,7 +10902,7 @@
 			)
 		)
 	)
-	(global_label "IS_B_ADC"
+	(global_label "I_SENSE_2"
 		(shape bidirectional)
 		(at 300.99 110.49 0)
 		(fields_autoplaced yes)
@@ -10944,102 +10926,10 @@
 			)
 		)
 	)
-	(global_label "IN0_B"
-		(shape bidirectional)
-		(at 300.99 153.67 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left)
-		)
-		(uuid "45475853-1035-4d5c-8ea6-d90f46df463d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 310.279 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "DEN_B"
-		(shape bidirectional)
-		(at 300.99 138.43 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left)
-		)
-		(uuid "545e770e-5658-40e4-bcf8-3c0900d15d25")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 310.8717 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "DSEL_B"
-		(shape bidirectional)
-		(at 300.99 140.97 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left)
-		)
-		(uuid "55c2d52b-27fd-44aa-b63b-84e9b4b8942c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 311.7606 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "DEN_A"
-		(shape bidirectional)
-		(at 227.33 173.99 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify right)
-		)
-		(uuid "60e213e9-a282-46a9-9df6-af9f79fc5a2b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 220.1661 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
+	
+	
+	
+	
 	(global_label "VIN2_ADC"
 		(shape bidirectional)
 		(at 300.99 105.41 0)
@@ -11112,80 +11002,11 @@
 			)
 		)
 	)
-	(global_label "DSEL_A"
-		(shape bidirectional)
-		(at 300.99 151.13 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left)
-		)
-		(uuid "927c811a-0f82-4135-ab9c-41a9ff2b5911")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 311.5828 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "IN0_A"
-		(shape bidirectional)
-		(at 229.87 168.91 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify right)
-		)
-		(uuid "ae3b5c10-6659-4e35-b929-debca9c1457b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 220.7588 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "IN1_B"
-		(shape bidirectional)
-		(at 300.99 135.89 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left)
-		)
-		(uuid "d1f1c21a-1c0a-41f5-b6ae-1edecc0b50fb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 310.279 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
+	
+	
+	
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 142.24 120.65 0)
 		(mirror y)
 		(unit 1)
@@ -11275,7 +11096,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_")
 		(at 353.06 99.06 270)
 		(mirror x)
 		(unit 1)
@@ -11286,7 +11107,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "064ce4be-583d-4643-b28f-7d59caa2e278")
-		(property "Reference" "C15"
+		(property "Reference" "C120"
 			(at 355.6 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11427,14 +11248,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "C15")
+					(reference "C120")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 58.42 265.43 0)
 		(mirror y)
 		(unit 1)
@@ -11524,7 +11345,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 273.05 245.11 0)
 		(mirror y)
 		(unit 1)
@@ -11614,7 +11435,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 203.2 158.75 0)
 		(mirror y)
 		(unit 1)
@@ -11704,7 +11525,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:RCHIP-0603(1608-METRIC)_")
 		(at 121.92 80.01 0)
 		(mirror y)
 		(unit 1)
@@ -11715,7 +11536,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0b319f1d-9de1-4337-a723-8821312f0faf")
-		(property "Reference" "R29"
+		(property "Reference" "R105"
 			(at 121.92 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11834,14 +11655,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "R29")
+					(reference "R105")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 109.22 102.87 0)
 		(mirror y)
 		(unit 1)
@@ -11931,7 +11752,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_")
 		(at 184.15 237.49 270)
 		(mirror x)
 		(unit 1)
@@ -11942,7 +11763,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1290ddce-94be-4a0d-bda5-b805a33579a4")
-		(property "Reference" "C19"
+		(property "Reference" "C110"
 			(at 186.69 237.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12083,14 +11904,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "C19")
+					(reference "C110")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 43.18 156.21 0)
 		(unit 1)
 		(body_style 1)
@@ -12179,7 +12000,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:D_BAV99")
+		(lib_id "CAN_LED_Dimmer:D_BAV99")
 		(at 144.78 80.01 270)
 		(mirror x)
 		(unit 1)
@@ -12190,7 +12011,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1a27d91e-e58d-4edc-8a5c-3486e98c0409")
-		(property "Reference" "D6"
+		(property "Reference" "D102"
 			(at 149.86 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12279,14 +12100,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "D6")
+					(reference "D102")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:VCC")
+		(lib_id "CAN_LED_Dimmer:VCC")
 		(at 273.05 80.01 0)
 		(mirror y)
 		(unit 1)
@@ -12376,7 +12197,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_")
 		(at 154.94 82.55 270)
 		(mirror x)
 		(unit 1)
@@ -12387,7 +12208,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "20cf9dac-8d0e-443f-a3c7-b58224388e54")
-		(property "Reference" "C12"
+		(property "Reference" "C107"
 			(at 157.48 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12528,14 +12349,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "C12")
+					(reference "C107")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN_LED_Dimmer-MCU:STM32C552RET6_GROUPED")
+		(lib_id "CAN_LED_Dimmer:STM32C552RET6_GROUPED")
 		(at 265.43 146.05 0)
 		(unit 1)
 		(body_style 1)
@@ -12546,7 +12367,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2153217c-1e28-4fa2-a8ba-642f1c603ffa")
-		(property "Reference" "U3"
+		(property "Reference" "U101"
 			(at 287.7186 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12568,7 +12389,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_QFP:LQFP-64_10x10mm_P0.5mm"
+		(property "Footprint" "CAN_LED_Dimmer-layout:LQFP-64_10x10mm_P0.5mm"
 			(at 265.43 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -12818,14 +12639,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "U3")
+					(reference "U101")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 393.7 121.92 0)
 		(mirror y)
 		(unit 1)
@@ -12915,7 +12736,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 273.05 232.41 0)
 		(mirror y)
 		(unit 1)
@@ -13005,7 +12826,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:VCC")
+		(lib_id "CAN_LED_Dimmer:VCC")
 		(at 130.81 237.49 0)
 		(mirror y)
 		(unit 1)
@@ -13095,7 +12916,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_")
 		(at 279.4 63.5 0)
 		(mirror y)
 		(unit 1)
@@ -13106,7 +12927,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ab20fcd-e1e9-4ac3-a5bf-a3d962144619")
-		(property "Reference" "C21"
+		(property "Reference" "C113"
 			(at 279.4 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13247,14 +13068,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "C21")
+					(reference "C113")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:RCHIP-0603(1608-METRIC)_")
 		(at 129.54 59.69 270)
 		(mirror x)
 		(unit 1)
@@ -13265,7 +13086,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2af63a18-a983-427a-a0f5-24c3d6ec52f3")
-		(property "Reference" "R24"
+		(property "Reference" "R108"
 			(at 132.08 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13384,14 +13205,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "R24")
+					(reference "R108")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_")
 		(at 243.84 80.01 0)
 		(unit 1)
 		(body_style 1)
@@ -13401,7 +13222,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2bab9925-d7da-4a59-909f-477c1625dfe0")
-		(property "Reference" "C16"
+		(property "Reference" "C112"
 			(at 243.84 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13542,14 +13363,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "C16")
+					(reference "C112")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:D_BAV99")
+		(lib_id "CAN_LED_Dimmer:D_BAV99")
 		(at 144.78 95.25 270)
 		(mirror x)
 		(unit 1)
@@ -13560,7 +13381,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "35ba3224-2e9f-497e-9986-546842cfc1f4")
-		(property "Reference" "D4"
+		(property "Reference" "D103"
 			(at 149.86 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13649,14 +13470,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "D4")
+					(reference "D103")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:VCC")
+		(lib_id "CAN_LED_Dimmer:VCC")
 		(at 184.15 234.95 0)
 		(mirror y)
 		(unit 1)
@@ -13746,7 +13567,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 261.62 212.09 0)
 		(unit 1)
 		(body_style 1)
@@ -13835,7 +13656,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 99.06 214.63 0)
 		(mirror y)
 		(unit 1)
@@ -13925,7 +13746,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:RCHIP-0603(1608-METRIC)_")
 		(at 337.82 99.06 270)
 		(mirror x)
 		(unit 1)
@@ -13936,7 +13757,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3f53c9ce-a029-433b-95fe-7489decc53d7")
-		(property "Reference" "R32"
+		(property "Reference" "R118"
 			(at 340.36 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14055,15 +13876,15 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "R32")
+					(reference "R118")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:VCC")
-		(at 257.81 63.5 0)
+		(lib_id "CAN_LED_Dimmer:VCC")
+		(at 257.81 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14073,7 +13894,7 @@
 		(dnp no)
 		(uuid "4631e9af-aa71-4c5f-9f8e-55d975cafb22")
 		(property "Reference" "#SUPPLY55"
-			(at 257.81 63.5 0)
+			(at 257.81 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14084,7 +13905,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 257.81 58.42 0)
+			(at 257.81 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14095,7 +13916,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 257.81 63.5 0)
+			(at 257.81 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14106,7 +13927,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 257.81 63.5 0)
+			(at 257.81 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14117,7 +13938,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 257.81 63.5 0)
+			(at 257.81 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14128,7 +13949,7 @@
 			)
 		)
 		(property "CATEGORY" "Supply"
-			(at 257.81 66.548 0)
+			(at 257.81 50.038 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14151,7 +13972,96 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:VCC")
+		(lib_id "CAN_LED_Dimmer:GND")
+		(at 238.76 46.99 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1ffa2198-d1a3-54bf-b46f-da8ccbb90e7f")
+		(property "Reference" "#SUPPLY098"
+			(at 238.76 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 236.22 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 238.76 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CATEGORY" "Supply"
+			(at 233.172 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c334a5fa-5f44-52c6-a71f-70ef3e391f4a")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
+					(reference "#SUPPLY098")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CAN_LED_Dimmer:VCC")
 		(at 139.7 57.15 0)
 		(mirror y)
 		(unit 1)
@@ -14241,7 +14151,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_")
 		(at 55.88 163.83 90)
 		(unit 1)
 		(body_style 1)
@@ -14251,7 +14161,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "500bf14c-e585-4f87-82fd-562fcdd2e92d")
-		(property "Reference" "C9"
+		(property "Reference" "C102"
 			(at 53.34 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14392,14 +14302,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "C9")
+					(reference "C102")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_")
 		(at 45.72 255.27 270)
 		(mirror x)
 		(unit 1)
@@ -14410,7 +14320,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "50abddff-e61e-4141-9798-b59392edeeaf")
-		(property "Reference" "C25"
+		(property "Reference" "C101"
 			(at 42.672 254.762 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14551,14 +14461,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "C25")
+					(reference "C101")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:RCHIP-0603(1608-METRIC)_")
 		(at 170.18 166.37 90)
 		(unit 1)
 		(body_style 1)
@@ -14568,7 +14478,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "51a474ed-485a-442c-85f5-1c0fef6ea5a8")
-		(property "Reference" "R35"
+		(property "Reference" "R113"
 			(at 167.64 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14687,14 +14597,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "R35")
+					(reference "R113")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CHIP-FLAT-R_0603-0.35MM")
+		(lib_id "CAN_LED_Dimmer:CHIP-FLAT-R_0603-0.35MM")
 		(at 255.27 242.57 0)
 		(mirror x)
 		(unit 1)
@@ -14705,7 +14615,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53013d29-8b90-4cdd-91b3-8a0abf588422")
-		(property "Reference" "D22"
+		(property "Reference" "D108"
 			(at 255.27 245.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14868,14 +14778,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "D22")
+					(reference "D108")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 326.39 186.69 0)
 		(mirror y)
 		(unit 1)
@@ -14965,7 +14875,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CHIP-FLAT-B_0603-0.35MM")
+		(lib_id "CAN_LED_Dimmer:CHIP-FLAT-B_0603-0.35MM")
 		(at 255.27 229.87 0)
 		(mirror x)
 		(unit 1)
@@ -14976,7 +14886,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "57887eed-48bc-454f-a2ef-f19f9afe92e0")
-		(property "Reference" "D17"
+		(property "Reference" "D107"
 			(at 255.27 232.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15139,14 +15049,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "D17")
+					(reference "D107")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_")
 		(at 344.17 171.45 0)
 		(mirror y)
 		(unit 1)
@@ -15157,26 +15067,24 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5881a7f8-0962-4ac9-9900-4394d3433684")
-		(property "Reference" "C4"
-			(at 344.17 168.91 0)
+		(property "Reference" "C119"
+			(at 344.17 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
-				(justify bottom)
 			)
 		)
-		(property "Value" "27pF"
-			(at 344.17 173.99 0)
+		(property "Value" "12pF"
+			(at 344.17 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
-				(justify top)
 			)
 		)
 		(property "Footprint" "CAN_LED_Dimmer-layout:CAPC1608X85_C4"
@@ -15201,7 +15109,7 @@
 				)
 			)
 		)
-		(property "Description" "C0G 50V 5%; HCI crystal CL=18pF, assumed effective stray 4.5pF; verify oscillator on prototype"
+		(property "Description" "Vishay C0G 25 V 1 %; Lastkondensator Y101 (CL 10 pF, angenommene Streukapazitaet ca. 4 pF)"
 			(at 344.17 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -15267,7 +15175,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C270JB8NNNC"
+		(property "MPN" "VJ0603A120FXJPW1BC"
 			(at 344.17 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -15287,14 +15195,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "C4")
+					(reference "C119")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_")
 		(at 154.94 113.03 270)
 		(mirror x)
 		(unit 1)
@@ -15305,7 +15213,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d3d610a-50e8-4273-b8d6-ca097b464eac")
-		(property "Reference" "C14"
+		(property "Reference" "C109"
 			(at 157.48 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15446,14 +15354,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "C14")
+					(reference "C109")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:RCHIP-0603(1608-METRIC)_")
 		(at 265.43 229.87 0)
 		(mirror x)
 		(unit 1)
@@ -15464,7 +15372,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5eef943a-44cc-4692-a96d-915e705b9711")
-		(property "Reference" "R36"
+		(property "Reference" "R114"
 			(at 265.43 232.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15583,14 +15491,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "R36")
+					(reference "R114")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 353.06 104.14 0)
 		(mirror y)
 		(unit 1)
@@ -15680,7 +15588,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 130.81 245.11 0)
 		(mirror y)
 		(unit 1)
@@ -15770,7 +15678,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:D_BAV99")
+		(lib_id "CAN_LED_Dimmer:D_BAV99")
 		(at 144.78 110.49 270)
 		(mirror x)
 		(unit 1)
@@ -15781,7 +15689,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "661c1644-7b0a-45e5-8d88-c35547718a2d")
-		(property "Reference" "D3"
+		(property "Reference" "D104"
 			(at 149.86 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15870,14 +15778,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "D3")
+					(reference "D104")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:VCC")
+		(lib_id "CAN_LED_Dimmer:VCC")
 		(at 43.18 138.43 0)
 		(unit 1)
 		(body_style 1)
@@ -15966,7 +15874,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:RCHIP-0603(1608-METRIC)_")
 		(at 121.92 110.49 0)
 		(mirror y)
 		(unit 1)
@@ -15977,7 +15885,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6eb1d2bb-5c2d-4799-b93b-fba862949fd4")
-		(property "Reference" "R31"
+		(property "Reference" "R107"
 			(at 121.92 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16096,14 +16004,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "R31")
+					(reference "R107")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_")
 		(at 154.94 67.31 270)
 		(mirror x)
 		(unit 1)
@@ -16114,7 +16022,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6ff817ef-48f3-4af2-8991-27ed2007aa25")
-		(property "Reference" "C11"
+		(property "Reference" "C106"
 			(at 157.48 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16255,14 +16163,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "C11")
+					(reference "C106")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:RCHIP-0603(1608-METRIC)_")
 		(at 129.54 90.17 270)
 		(mirror x)
 		(unit 1)
@@ -16273,7 +16181,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "717db4b5-1337-48c2-810f-f0060c0de301")
-		(property "Reference" "R26"
+		(property "Reference" "R110"
 			(at 132.08 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16392,14 +16300,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "R26")
+					(reference "R110")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CON_TC2030_SWD")
+		(lib_id "CAN_LED_Dimmer:CON_TC2030_SWD")
 		(at 190.5 148.59 0)
 		(mirror y)
 		(unit 1)
@@ -16410,7 +16318,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "735c9e49-9eba-4795-90a3-3c4d3b2fc4a8")
-		(property "Reference" "J1"
+		(property "Reference" "J105"
 			(at 198.12 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16486,14 +16394,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "J1")
+					(reference "J105")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:EEPROM_M24C04-FMC6TG")
+		(lib_id "CAN_LED_Dimmer:EEPROM_M24C04-FMC6TG")
 		(at 378.46 114.3 0)
 		(mirror y)
 		(unit 1)
@@ -16504,7 +16412,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "75a19972-3c2a-44bd-86d1-7d726a406cc2")
-		(property "Reference" "U1"
+		(property "Reference" "U103"
 			(at 386.08 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16611,14 +16519,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "U1")
+					(reference "U103")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 317.5 204.47 0)
 		(mirror y)
 		(unit 1)
@@ -16708,7 +16616,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:ACT45B-510-2P-TL003")
+		(lib_id "CAN_LED_Dimmer:ACT45B-510-2P-TL003")
 		(at 119.38 226.06 0)
 		(unit 1)
 		(body_style 1)
@@ -16718,7 +16626,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c5d5b8a-d6a0-4b18-8827-83cffb17176d")
-		(property "Reference" "L1"
+		(property "Reference" "L101"
 			(at 119.38 221.742 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16819,14 +16727,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "L1")
+					(reference "L101")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:D_BAV99")
+		(lib_id "CAN_LED_Dimmer:D_BAV99")
 		(at 144.78 64.77 270)
 		(mirror x)
 		(unit 1)
@@ -16837,7 +16745,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7cd1c3d6-fcd8-4a31-aaa1-541a0913edf1")
-		(property "Reference" "D5"
+		(property "Reference" "D101"
 			(at 149.86 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16926,14 +16834,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "D5")
+					(reference "D101")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 165.1 173.99 0)
 		(unit 1)
 		(body_style 1)
@@ -17022,7 +16930,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 215.9 106.68 0)
 		(unit 1)
 		(body_style 1)
@@ -17100,7 +17008,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 76.2 166.37 0)
 		(unit 1)
 		(body_style 1)
@@ -17189,7 +17097,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:RCHIP-0603(1608-METRIC)_")
 		(at 129.54 74.93 270)
 		(mirror x)
 		(unit 1)
@@ -17200,7 +17108,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "887f697f-e636-40ec-82be-58f45d20f024")
-		(property "Reference" "R25"
+		(property "Reference" "R109"
 			(at 132.08 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17319,14 +17227,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "R25")
+					(reference "R109")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:RCHIP-0603(1608-METRIC)_")
 		(at 160.02 166.37 90)
 		(unit 1)
 		(body_style 1)
@@ -17336,7 +17244,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8b563603-5ca8-4e3b-ab8f-66247a3338fe")
-		(property "Reference" "R34"
+		(property "Reference" "R112"
 			(at 158.12 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17455,14 +17363,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "R34")
+					(reference "R112")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_")
 		(at 344.17 161.29 0)
 		(mirror y)
 		(unit 1)
@@ -17473,26 +17381,24 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8b5ef641-9a27-4b3d-aec9-cda6cd9cd92a")
-		(property "Reference" "C3"
-			(at 344.17 158.75 0)
+		(property "Reference" "C118"
+			(at 344.17 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
-				(justify bottom)
 			)
 		)
-		(property "Value" "27pF"
-			(at 344.17 163.83 0)
+		(property "Value" "12pF"
+			(at 344.17 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
-				(justify top)
 			)
 		)
 		(property "Footprint" "CAN_LED_Dimmer-layout:CAPC1608X85_C3"
@@ -17517,7 +17423,7 @@
 				)
 			)
 		)
-		(property "Description" "C0G 50V 5%; HCI crystal CL=18pF, assumed effective stray 4.5pF; verify oscillator on prototype"
+		(property "Description" "Vishay C0G 25 V 1 %; Lastkondensator Y101 (CL 10 pF, angenommene Streukapazitaet ca. 4 pF)"
 			(at 344.17 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -17583,7 +17489,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C270JB8NNNC"
+		(property "MPN" "VJ0603A120FXJPW1BC"
 			(at 344.17 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -17603,14 +17509,172 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "C3")
+					(reference "C118")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_")
+		(at 243.84 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ab4bb65b-7d6e-533e-87b9-aed3cbcc8e27")
+		(property "Reference" "C121"
+			(at 243.84 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "4.7u/25V"
+			(at 243.84 50.546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "CAN_LED_Dimmer-layout:CAPC1608X85_C8"
+			(at 243.84 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4,7 uF 25 V X5R 0603, TDK C1608X5R1E475K080AC. Lokaler Puffer fuer +3V3 an U101."
+			(at 243.84 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 243.84 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C1608X5R1E475K080AC"
+			(at 243.84 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CATEGORY" "Capacitor"
+			(at 227.076 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_SIZE" "0603"
+			(at 225.552 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_TYPE" "Surface Mount"
+			(at 224.028 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SUBCATEGORY" "Ceramic Capacitors"
+			(at 222.504 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TYPE" "MLCC"
+			(at 220.98 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d10060e5-9b0f-5180-b02f-6f3cc7239c52")
+		)
+		(pin "1"
+			(uuid "52a19981-e43b-594f-86fd-c47ad13910ac")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
+					(reference "C121")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_")
 		(at 243.84 63.5 0)
 		(unit 1)
 		(body_style 1)
@@ -17620,7 +17684,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8cf7f73f-6d54-46fc-87b6-5c1d783de89f")
-		(property "Reference" "C17"
+		(property "Reference" "C111"
 			(at 243.84 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17761,14 +17825,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "C17")
+					(reference "C111")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:VCC")
+		(lib_id "CAN_LED_Dimmer:VCC")
 		(at 317.5 196.85 0)
 		(mirror y)
 		(unit 1)
@@ -17858,9 +17922,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CRY_ABMM-8.000MHZ-D-4-T")
-		(at 331.47 166.37 270)
-		(mirror x)
+		(lib_id "CAN_LED_Dimmer:ABM10AIG-16.000MHZ-4Z-T3")
+		(at 331.47 166.37 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17869,29 +17932,27 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9aa860f0-6654-4ff2-9bd7-eef9150d830d")
-		(property "Reference" "Y1"
-			(at 339.09 170.18 0)
+		(property "Reference" "Y101"
+			(at 331.47 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "8MHz"
-			(at 336.55 170.18 0)
+		(property "Value" "16MHz"
+			(at 331.47 157.48 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.778 1.5113)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "CAN_LED_Dimmer-layout:OSCCC720X520X130N_7X5X1.3_Y1"
+		(property "Footprint" "CAN_LED_Dimmer-layout:Crystal_SMD_2520-4Pin_2.5x2.0mm"
 			(at 331.47 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -17902,7 +17963,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://abracon.com/AIGcrystals/ABM10AIG.pdf"
 			(at 331.47 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -17913,7 +17974,7 @@
 				)
 			)
 		)
-		(property "Description" "HCI 8MHz CL18pF ESR100ohm; LCSC C19674316; oscillator startup and frequency require prototype verification"
+		(property "Description" "Quarz 16 MHz 2520, CL 10 pF. Gehaeusepads 2 und 4 an GND. Anschwingen am Muster pruefen."
 			(at 331.47 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -17935,7 +17996,7 @@
 				)
 			)
 		)
-		(property "MPN" "0175M4-8.000F18DTNJL"
+		(property "MPN" "ABM10AIG-16.000MHZ-4Z-T3"
 			(at 331.47 172.466 0)
 			(hide yes)
 			(show_name no)
@@ -17952,17 +18013,23 @@
 		(pin "3"
 			(uuid "f2fe014a-9d3b-4e74-90d3-b82a68acb1fe")
 		)
+		(pin "2"
+			(uuid "a9269efd-ddd9-5618-9a44-dcf58ca844ca")
+		)
+		(pin "4"
+			(uuid "f985bbc4-fd57-5370-ae62-1c9b1924ce21")
+		)
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "Y1")
+					(reference "Y101")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 238.76 63.5 270)
 		(unit 1)
 		(body_style 1)
@@ -18051,7 +18118,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CON_5P_TBP02R2-381-05BE")
+		(lib_id "CAN_LED_Dimmer:CON_5P_TBP02R2-381-05BE")
 		(at 99.06 95.25 0)
 		(mirror y)
 		(unit 1)
@@ -18062,7 +18129,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a00692c8-c6b7-4f26-9ce6-955f13cf700b")
-		(property "Reference" "J5"
+		(property "Reference" "J104"
 			(at 97.79 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18168,14 +18235,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "J5")
+					(reference "J104")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_")
 		(at 326.39 181.61 90)
 		(mirror x)
 		(unit 1)
@@ -18186,7 +18253,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a101716f-c264-442a-b1b5-1ca98dbedb81")
-		(property "Reference" "C24"
+		(property "Reference" "C117"
 			(at 323.85 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18327,14 +18394,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "C24")
+					(reference "C117")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:VCC")
+		(lib_id "CAN_LED_Dimmer:VCC")
 		(at 265.43 63.5 0)
 		(mirror y)
 		(unit 1)
@@ -18424,7 +18491,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_")
 		(at 279.4 80.01 0)
 		(mirror y)
 		(unit 1)
@@ -18435,7 +18502,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a50e66f5-5aaf-4371-a613-00ddd0252f71")
-		(property "Reference" "C22"
+		(property "Reference" "C114"
 			(at 279.4 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18576,14 +18643,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "C22")
+					(reference "C114")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CON_TC2030_SWD")
+		(lib_id "CAN_LED_Dimmer:CON_TC2030_SWD")
 		(at 30.48 148.59 0)
 		(mirror y)
 		(unit 1)
@@ -18594,7 +18661,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a968c423-6a7e-4bfe-88c0-226bfb49662f")
-		(property "Reference" "J2"
+		(property "Reference" "J101"
 			(at 38.1 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18670,14 +18737,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "J2")
+					(reference "J101")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 147.32 161.29 0)
 		(unit 1)
 		(body_style 1)
@@ -18766,7 +18833,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:WIRL-BTLE_2621011024000")
+		(lib_id "CAN_LED_Dimmer:WIRL-BTLE_2621011024000")
 		(at 101.6 161.29 0)
 		(unit 1)
 		(body_style 1)
@@ -18776,7 +18843,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aecd00ee-3f59-4e5a-a384-299b76da0d43")
-		(property "Reference" "IC1"
+		(property "Reference" "IC101"
 			(at 114.3 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19032,14 +19099,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "IC1")
+					(reference "IC101")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:RCHIP-0603(1608-METRIC)_")
 		(at 327.66 99.06 270)
 		(mirror x)
 		(unit 1)
@@ -19050,7 +19117,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aeeb78bb-3104-4446-9771-41561e4ac51a")
-		(property "Reference" "R33"
+		(property "Reference" "R117"
 			(at 330.2 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19169,14 +19236,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "R33")
+					(reference "R117")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 101.6 199.39 0)
 		(unit 1)
 		(body_style 1)
@@ -19265,7 +19332,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 284.48 63.5 90)
 		(mirror x)
 		(unit 1)
@@ -19355,7 +19422,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 354.33 168.91 0)
 		(mirror y)
 		(unit 1)
@@ -19445,7 +19512,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:RCHIP-0603(1608-METRIC)_")
 		(at 265.43 242.57 0)
 		(mirror x)
 		(unit 1)
@@ -19456,7 +19523,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b2d7dfe5-c77f-4d80-9689-7ae34461ec29")
-		(property "Reference" "R49"
+		(property "Reference" "R115"
 			(at 265.43 245.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19500,7 +19567,7 @@
 				)
 			)
 		)
-		(property "Description" "Vorwiderstand Fehler-LED D22"
+		(property "Description" "Vorwiderstand Fehler-LED D108"
 			(at 265.43 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -19575,14 +19642,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "R49")
+					(reference "R115")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:VCC")
+		(lib_id "CAN_LED_Dimmer:VCC")
 		(at 55.88 161.29 0)
 		(unit 1)
 		(body_style 1)
@@ -19671,7 +19738,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 129.54 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -19760,7 +19827,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
+		(lib_id "CAN_LED_Dimmer:Conn_01x03")
 		(at 210.82 101.6 180)
 		(unit 1)
 		(body_style 1)
@@ -19770,7 +19837,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6ac5c64-466e-4258-b330-289078759f29")
-		(property "Reference" "J11"
+		(property "Reference" "J106"
 			(at 205.74 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19790,7 +19857,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+		(property "Footprint" "CAN_LED_Dimmer-layout:PinHeader_1x03_P2.54mm_Vertical"
 			(at 210.82 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -19835,14 +19902,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "J11")
+					(reference "J106")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 295.91 201.93 0)
 		(mirror y)
 		(unit 1)
@@ -19932,7 +19999,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:RCHIP-0603(1608-METRIC)_")
 		(at 121.92 64.77 0)
 		(mirror y)
 		(unit 1)
@@ -19943,7 +20010,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be3bcf6a-b49f-4cc6-b3d1-fd7840b24f9a")
-		(property "Reference" "R28"
+		(property "Reference" "R104"
 			(at 121.92 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20062,14 +20129,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "R28")
+					(reference "R104")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 184.15 242.57 0)
 		(mirror y)
 		(unit 1)
@@ -20159,7 +20226,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 45.72 260.35 0)
 		(mirror y)
 		(unit 1)
@@ -20249,7 +20316,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RJ45_8P8C")
+		(lib_id "CAN_LED_Dimmer:RJ45_8P8C")
 		(at 86.36 251.46 0)
 		(mirror y)
 		(unit 1)
@@ -20260,7 +20327,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c24e0e7e-1144-4696-b56b-f3ac8c231d48")
-		(property "Reference" "J4"
+		(property "Reference" "J103"
 			(at 78.74 240.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20367,14 +20434,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "J4")
+					(reference "J103")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_")
 		(at 130.81 240.03 270)
 		(mirror x)
 		(unit 1)
@@ -20385,7 +20452,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca80c699-9413-44c0-9c61-b95a5828435f")
-		(property "Reference" "C18"
+		(property "Reference" "C105"
 			(at 133.35 240.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20526,14 +20593,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "C18")
+					(reference "C105")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RJ45_8P8C")
+		(lib_id "CAN_LED_Dimmer:RJ45_8P8C")
 		(at 86.36 218.44 0)
 		(mirror y)
 		(unit 1)
@@ -20544,7 +20611,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d56b3599-15ff-42bb-bc9f-a18807c14171")
-		(property "Reference" "J3"
+		(property "Reference" "J102"
 			(at 78.74 207.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20651,14 +20718,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "J3")
+					(reference "J102")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 378.46 132.08 0)
 		(mirror y)
 		(unit 1)
@@ -20748,7 +20815,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:VCC")
+		(lib_id "CAN_LED_Dimmer:VCC")
 		(at 332.74 91.44 0)
 		(mirror y)
 		(unit 1)
@@ -20838,7 +20905,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 99.06 247.65 0)
 		(mirror y)
 		(unit 1)
@@ -20928,7 +20995,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CHIP-FLAT-G_0603-0.35MM")
+		(lib_id "CAN_LED_Dimmer:CHIP-FLAT-G_0603-0.35MM")
 		(at 160.02 158.75 270)
 		(unit 1)
 		(body_style 1)
@@ -20938,7 +21005,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d82bab0d-fa50-4560-988b-99be79e8ef5f")
-		(property "Reference" "D15"
+		(property "Reference" "D105"
 			(at 162.56 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21101,14 +21168,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "D15")
+					(reference "D105")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 284.48 80.01 90)
 		(mirror x)
 		(unit 1)
@@ -21198,7 +21265,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:TLT9251VLEXUMA1")
+		(lib_id "CAN_LED_Dimmer:TLT9251VLEXUMA1")
 		(at 168.91 222.25 0)
 		(mirror y)
 		(unit 1)
@@ -21209,7 +21276,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dd3d74ea-cb6a-430a-b3ad-78beadb13249")
-		(property "Reference" "U2"
+		(property "Reference" "U102"
 			(at 164.084 216.916 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21316,14 +21383,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "U2")
+					(reference "U102")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:RCHIP-0603(1608-METRIC)_")
 		(at 121.92 95.25 0)
 		(mirror y)
 		(unit 1)
@@ -21334,7 +21401,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e19b0bcb-72be-450a-a8a2-0200bed5c87f")
-		(property "Reference" "R30"
+		(property "Reference" "R106"
 			(at 121.92 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21453,14 +21520,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "R30")
+					(reference "R106")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:RCHIP-0603(1608-METRIC)_")
 		(at 304.8 168.91 0)
 		(mirror y)
 		(unit 1)
@@ -21471,7 +21538,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e2caef2c-ca21-489b-af53-5a6ebfedd102")
-		(property "Reference" "R45"
+		(property "Reference" "R116"
 			(at 309.626 168.656 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21590,14 +21657,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "R45")
+					(reference "R116")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_")
 		(at 302.26 189.23 0)
 		(unit 1)
 		(body_style 1)
@@ -21607,7 +21674,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e2cba6ba-6622-4f11-adeb-73d0003615c6")
-		(property "Reference" "C20"
+		(property "Reference" "C115"
 			(at 302.26 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21748,14 +21815,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "C20")
+					(reference "C115")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 71.12 143.51 0)
 		(unit 1)
 		(body_style 1)
@@ -21844,7 +21911,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 171.45 234.95 0)
 		(mirror y)
 		(unit 1)
@@ -21934,7 +22001,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 238.76 80.01 270)
 		(unit 1)
 		(body_style 1)
@@ -22023,7 +22090,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:VCC")
+		(lib_id "CAN_LED_Dimmer:VCC")
 		(at 203.2 140.97 0)
 		(mirror y)
 		(unit 1)
@@ -22113,7 +22180,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CHIP-FLAT-R_0603-0.35MM")
+		(lib_id "CAN_LED_Dimmer:CHIP-FLAT-R_0603-0.35MM")
 		(at 170.18 158.75 270)
 		(unit 1)
 		(body_style 1)
@@ -22123,7 +22190,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e879b481-dbc4-4aef-bf2c-b4985d3a21af")
-		(property "Reference" "D16"
+		(property "Reference" "D106"
 			(at 172.72 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22286,14 +22353,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "D16")
+					(reference "D106")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_")
 		(at 154.94 97.79 270)
 		(mirror x)
 		(unit 1)
@@ -22304,7 +22371,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb16680a-a005-40ce-965a-ceed1b0ac41b")
-		(property "Reference" "C13"
+		(property "Reference" "C108"
 			(at 157.48 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22445,14 +22512,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "C13")
+					(reference "C108")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 60.96 168.91 0)
 		(unit 1)
 		(body_style 1)
@@ -22541,7 +22608,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 153.67 247.65 0)
 		(mirror y)
 		(unit 1)
@@ -22631,7 +22698,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_")
 		(at 66.04 163.83 90)
 		(unit 1)
 		(body_style 1)
@@ -22641,7 +22708,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f2efa95a-f244-4cdd-8da9-46a3040f73b0")
-		(property "Reference" "C10"
+		(property "Reference" "C103"
 			(at 63.5 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22782,14 +22849,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "C10")
+					(reference "C103")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:VCC")
+		(lib_id "CAN_LED_Dimmer:VCC")
 		(at 250.19 80.01 0)
 		(unit 1)
 		(body_style 1)
@@ -22878,7 +22945,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:VCC")
+		(lib_id "CAN_LED_Dimmer:VCC")
 		(at 353.06 96.52 0)
 		(mirror y)
 		(unit 1)
@@ -22968,7 +23035,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:RCHIP-0603(1608-METRIC)_")
 		(at 58.42 257.81 90)
 		(unit 1)
 		(body_style 1)
@@ -22978,7 +23045,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f5c876bc-a2af-4796-81ea-5957a77e3974")
-		(property "Reference" "R46"
+		(property "Reference" "R101"
 			(at 56.896 256.54 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23097,14 +23164,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "R46")
+					(reference "R101")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:RCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:RCHIP-0603(1608-METRIC)_")
 		(at 129.54 105.41 270)
 		(mirror x)
 		(unit 1)
@@ -23115,7 +23182,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f6412e39-44c4-4174-8b73-f7717d83949f")
-		(property "Reference" "R27"
+		(property "Reference" "R111"
 			(at 132.08 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23234,14 +23301,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "R27")
+					(reference "R111")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:CCHIP-0603(1608-METRIC)_")
+		(lib_id "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_")
 		(at 317.5 199.39 90)
 		(mirror x)
 		(unit 1)
@@ -23252,7 +23319,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f7f8e001-71c1-4c34-81df-eb94debec67f")
-		(property "Reference" "C23"
+		(property "Reference" "C116"
 			(at 314.96 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23393,14 +23460,14 @@
 		(instances
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "C23")
+					(reference "C116")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 317.5 171.45 0)
 		(mirror y)
 		(unit 1)
@@ -23490,7 +23557,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CAN LED Dimmer-eagle-import:GND")
+		(lib_id "CAN_LED_Dimmer:GND")
 		(at 309.88 191.77 0)
 		(mirror y)
 		(unit 1)
@@ -23578,6 +23645,952 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "CAN_LED_Dimmer:RCHIP-0603(1608-METRIC)_")
+		(at 111.76 27.94 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5d740c64-296a-40a8-bb38-7f0325ab9791")
+		(property "Reference" "R103"
+			(at 114.3 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "10k"
+			(at 109.22 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "CAN_LED_Dimmer-layout:R_0603_RESC1608X60"
+			(at 111.76 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 111.76 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 111.76 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 111.76 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CATEGORY" "Resistors"
+			(at 111.76 41.656 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_SIZE" "0603"
+			(at 111.76 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_TYPE" "Surface Mount"
+			(at 111.76 44.704 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "452f5b08-300a-4403-a409-bb65b434ac6e")
+		)
+		(pin "2"
+			(uuid "9a5d096a-c236-4c1b-b7fd-c6ba51188759")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
+					(reference "R103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CAN_LED_Dimmer:RCHIP-0603(1608-METRIC)_")
+		(at 99.06 33.02 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e12aa788-41d6-4d4d-b1d5-ac7e0aa072f6")
+		(property "Reference" "R102"
+			(at 99.06 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "1k"
+			(at 99.06 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "CAN_LED_Dimmer-layout:R_0603_RESC1608X60"
+			(at 99.06 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Serienwiderstand SW1"
+			(at 99.06 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 99.06 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
+			(at 99.06 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CATEGORY" "Resistors"
+			(at 99.06 46.736 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_SIZE" "0603"
+			(at 99.06 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_TYPE" "Surface Mount"
+			(at 99.06 49.784 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4f3c2acf-547d-462f-9c7a-42250747d17e")
+		)
+		(pin "1"
+			(uuid "a4f08aef-8b2b-4055-8940-6fed0c9363c3")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
+					(reference "R102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CAN_LED_Dimmer:CCHIP-0603(1608-METRIC)_")
+		(at 121.92 35.56 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e909466a-5696-499f-b319-069dd3c0149a")
+		(property "Reference" "C104"
+			(at 124.46 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "100nF"
+			(at 115.8 36.322 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "CAN_LED_Dimmer-layout:C_0603_CAPC1608X85"
+			(at 121.92 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 121.92 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 121.92 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 121.92 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CATEGORY" "Capacitor"
+			(at 121.92 52.324 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_SIZE" "0603"
+			(at 121.92 53.848 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE_TYPE" "Surface Mount"
+			(at 121.92 55.372 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SUBCATEGORY" "Ceramic Capacitors"
+			(at 121.92 56.896 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TYPE" "MLCC"
+			(at 121.92 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "65d86a16-d902-4b23-8ea9-da4a9883ce5f")
+		)
+		(pin "1"
+			(uuid "dc8660c2-f8a3-4692-a517-7f7985584978")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
+					(reference "C104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CAN_LED_Dimmer:VCC")
+		(at 111.76 22.86 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ce214da1-11f5-4c91-bbba-f714f0ccf8bc")
+		(property "Reference" "#SUPPLY201"
+			(at 111.76 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 111.76 17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" ""
+			(at 111.76 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 111.76 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CATEGORY" "Supply"
+			(at 111.76 25.908 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "689481af-bd56-4ff0-99e0-66798ce0e138")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
+					(reference "#SUPPLY201")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CAN_LED_Dimmer:GND")
+		(at 121.92 45.72 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1d3481f8-29d3-4d54-88d1-29caadf49afd")
+		(property "Reference" "#SUPPLY202"
+			(at 121.92 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 121.92 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 121.92 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CATEGORY" "Supply"
+			(at 121.92 51.308 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6e0601e1-dbd0-4cc3-8efd-bd2560f90cae")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
+					(reference "#SUPPLY202")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol (lib_id "CAN_LED_Dimmer:RS-282G05A3-SM_RT") (at 78.74 33.02 0) (unit 1)
+ (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "b62839ee-bffb-4799-bdac-23d4917af3ba")
+ (property "Reference" "SW101" (at 78.74 27.940000000000005 0) (effects (font (size 1.27 1.27))))
+			(property "Value" "RS-282G05A3-SM RT" (at 78.74 36.830000000000005 0) (effects (font (size 1.27 1.27))))
+			(property "Footprint" "CAN_LED_Dimmer-layout:SW_RS-282G05A3-SM_RT" (at 78.74 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Datasheet" "https://www.mouser.com/ds/2/60/RS-282G05A-SM_RT-1159762.pdf" (at 78.74 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Description" "Taster, Schliesser, SMD, 6 x 3.6 mm, H=2.5 mm, 250 gf" (at 78.74 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Manufacturer" "C&K" (at 78.74 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "MPN" "RS-282G05A3-SM RT" (at 78.74 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "DigiKey" "CKN10384CT-ND" (at 78.74 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "PACKAGE_TYPE" "Surface Mount" (at 78.74 33.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "f245c36b-595c-41a8-a040-0816052dc0f8")) (pin "2" (uuid "5c2bcf2e-4796-47d2-aa90-015a785f30bf"))
+ (instances (project "CAN LED Dimmer" (path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473" (reference "SW101") (unit 1))))
+ )
+	(wire (pts (xy 73.66 33.02) (xy 63.5 33.02)) (stroke (width 0) (type default)) (uuid "ec4681d4-13f2-4925-98e7-20eddc06a38f"))
+	(wire (pts (xy 63.5 33.02) (xy 63.5 43.18)) (stroke (width 0) (type default)) (uuid "740faa80-ffb1-4770-a840-2532b1694b0b"))
+	(wire (pts (xy 63.5 43.18) (xy 121.92 43.18)) (stroke (width 0) (type default)) (uuid "4a252c91-0622-4181-9ab9-dedcdbe43409"))
+	(wire (pts (xy 83.82 33.02) (xy 93.98 33.02)) (stroke (width 0) (type default)) (uuid "dd3c6f49-32ed-4a07-afc1-6c77e3b163db"))
+	(wire (pts (xy 104.14 33.02) (xy 111.76 33.02)) (stroke (width 0) (type default)) (uuid "42894db1-f11d-4b54-89f0-628194ce817f"))
+	(wire (pts (xy 111.76 33.02) (xy 121.92 33.02)) (stroke (width 0) (type default)) (uuid "73945eb8-72c4-4b60-b47f-88dac91bf25e"))
+	(wire (pts (xy 121.92 33.02) (xy 127 33.02)) (stroke (width 0) (type default)) (uuid "d0d34447-76db-42ce-ab51-5119fbcbc889"))
+	(wire (pts (xy 121.92 38.1) (xy 121.92 43.18)) (stroke (width 0) (type default)) (uuid "a8c71d6b-b874-4ad5-a114-fbfd737d3322"))
+	(wire (pts (xy 295.91 113.03) (xy 299.72 113.03)) (stroke (width 0) (type default)) (uuid "7e91eb7d-ce35-4185-ae4c-61d0c27e7d78"))
+	(junction (at 111.76 33.02) (diameter 0) (color 0 0 0 0) (uuid "3a775bba-7484-464b-a5cb-8890ebeed9c2"))
+	(junction (at 121.92 33.02) (diameter 0) (color 0 0 0 0) (uuid "6fbfe55e-0950-45d6-9f8d-311ff9164ef4"))
+	(junction (at 121.92 43.18) (diameter 0) (color 0 0 0 0) (uuid "71a0a0df-48fc-4a21-800c-ec3a3d6f837c"))
+	(label "GPIO_BTN_LOCAL" (at 127 33.02 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f1cf6216-b5ce-4023-8306-7765140fcb9c"))
+	(label "GPIO_BTN_LOCAL" (at 299.72 113.03 0) (effects (font (size 1.1 1.1)) (justify left)) (uuid "7a48cb32-5f1e-47c0-9ea8-043261ebec3f"))
+	(text "SW101  /  Lokaler Taster an PC4 (U101.24), aktiv LOW\nExterner Pull-up, RC-Filter, Entprellung in Firmware" (at 50 19 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "c18cae40-8cf3-49b1-a719-6decf63f7188"))
+	(no_connect
+		(at 295.91 153.67)
+		(uuid "2f82c155-1564-42fb-a5d1-83aba7051b91")
+	)
+	(no_connect
+		(at 295.91 138.43)
+		(uuid "52732952-b487-45df-80d3-ca59622094ce")
+	)
+	(no_connect
+		(at 295.91 140.97)
+		(uuid "6c35ae88-31af-4dcf-8f13-a2a71763d93c")
+	)
+	(wire
+		(pts
+			(xy 234.95 153.67) (xy 229.87 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ff3673e-221d-4f92-81bf-9f1cf725fe5d")
+	)
+	(global_label "I_SENSE_3"
+		(shape input)
+		(at 229.87 153.67 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0597a1fd-fe79-4672-8c4c-397a63165633")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.87 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 234.95 156.21) (xy 229.87 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d850375-5eab-4330-9140-032528f7c391")
+	)
+	(global_label "I_SENSE_4"
+		(shape input)
+		(at 229.87 156.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f568e3a0-0566-4eef-844a-ce84409d6ca0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.87 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 234.95 151.13) (xy 229.87 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e24fa13f-d3a7-4eb5-966d-0de662392e96")
+	)
+	(global_label "INA_LATCH"
+		(shape output)
+		(at 229.87 151.13 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "006c263e-cbc7-4efe-b323-0f8bc9664b2a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.87 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 234.95 113.03) (xy 229.87 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "568e5265-4684-479e-a893-56f0e9193220")
+	)
+	(global_label "OC_DAC"
+		(shape output)
+		(at 229.87 113.03 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ce8901e2-9056-4fe7-bb12-38c0075884b7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.87 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 234.95 171.45) (xy 229.87 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c690ee3-b5dc-43e2-9d3c-0b118774fbcd")
+	)
+	(global_label "OC_ALERT_1"
+		(shape input)
+		(at 229.87 171.45 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "ea48ed97-40fa-44f8-ba18-e10ae4389697")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.87 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 234.95 173.99) (xy 229.87 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8334c8c7-de00-428d-b4ab-b394d8029b80")
+	)
+	(global_label "OC_ALERT_2"
+		(shape input)
+		(at 229.87 173.99 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "08fcd94c-7172-40a5-b99d-595bafc956c6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.87 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 295.91 135.89) (xy 300.99 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6c42a2c-c097-4463-ae60-d43b4412aa81")
+	)
+	(global_label "OC_ALERT_3"
+		(shape input)
+		(at 300.99 135.89 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0f8f82d4-17fa-413f-b2a9-60455e122024")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 300.99 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 295.91 151.13) (xy 300.99 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbb8aaae-e011-4a1c-9880-3db53cddd1a1")
+	)
+	(global_label "OC_ALERT_4"
+		(shape input)
+		(at 300.99 151.13 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8e82fa62-ac09-4cd0-b8de-56244df778d7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 300.99 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 234.95 168.91) (xy 205.74 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0426072f-eb8c-4316-9903-27eeb4e6ad05")
+	)
+	(label "GPIO_BTN1"
+		(at 205.74 168.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9a85bc1c-ffaa-4dd1-acb0-8b23a8d01328")
 	)
 	(sheet_instances
 		(path "/"

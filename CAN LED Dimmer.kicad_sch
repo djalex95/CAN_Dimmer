@@ -32,6 +32,17 @@
 		)
 		(uuid "cddc521d-f939-4152-8a4a-f55ce9451316")
 	)
+	(text "Bauteilnummern (Rev 0.6, 14.12.2026): je Block ein Hunderterbereich\n1xx  MCU, CAN, Bluetooth, Taster, EEPROM, Status-LEDs  (Blatt MCU - Bluetooth - CAN)\n2xx  Versorgung: Eingaenge, Verpolschutz, LM5166, 3,3-V-Regler  (Blatt Power Supply)\n3xx  Gemeinsamer Teil der Ausgaenge: DAC-Schwellenteiler, Latch-Pull-up  (Blatt LED Outputs)\n4xx  Kanal 1     5xx  Kanal 2     6xx  Kanal 3     7xx  Kanal 4  (Blatt LED Outputs)\nIn den Kanaelen gleiche Endziffern fuer dieselbe Funktion, z. B. R405/R505/R605/R705:\n  U401 INA301A3, R402 Shunt 2 mOhm, Q403 P-FET, Q402 BC846BPN, Q401 BSS138, D401 Abschaltdiode,\n  R405 PWM-Vorwiderstand, R404 PWM-Pull-down, R401 ALERT-Pull-up, J401 Ausgang, D403 PWM-Anzeige\nFehlende Endziffern in einem Kanal: Bauteil nur in jedem zweiten Kanal (z. B. C401/C601 Abblockung V_IN).\nZuordnung alt -> neu (Prototyp Rev 0.5): docs/Umnummerierung_Rev06.csv"
+		(exclude_from_sim no)
+		(at 30 125 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "abae334f-599e-43e8-822e-c7ad19f17a0f")
+	)
 	(sheet
 		(at 190 70)
 		(size 65 35)
