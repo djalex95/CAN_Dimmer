@@ -3947,7 +3947,7 @@
 		)
 		(uuid "c9ae7f2a-f369-4cb0-bfe9-c8f1251cd56e")
 	)
-	(text "F201 / F202: MINI-Sicherungshalter; Bestueckung mit je 10-A-Sicherung."
+	(text "F201 / F202: MINI 15 A laut Bauteilfeld. Je Eingang 2 x 5 A Last."
 		(exclude_from_sim no)
 		(at 30 265 0)
 		(effects

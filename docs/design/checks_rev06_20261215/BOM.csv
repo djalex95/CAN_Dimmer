@@ -39,6 +39,7 @@
 "D206";"1";"D_PMEG4010EP";"";"PMEG4010EP,115";"CAN_LED_Dimmer-layout:SODFL4725X110N_SOD128_D2"
 "D401,D501,D601,D701";"4";"1PS76SB40";"Nexperia";"1PS76SB40,135";"CAN_LED_Dimmer-layout:D_SOD-323"
 "D403";"1";"Green";"Lite-On";"LTST-C190GKT";"CAN_LED_Dimmer-layout:LED_0603_1608Metric_D18"
+"D404,D504,D604,D704";"4";"STPS5L60U";"STMicroelectronics";"STPS5L60U";"CAN_LED_Dimmer-layout:D_SMB_STPS5L60U"
 "D503";"1";"Green";"Lite-On";"LTST-C190GKT";"CAN_LED_Dimmer-layout:LED_0603_1608Metric_D19"
 "D603";"1";"Green";"Lite-On";"LTST-C190GKT";"CAN_LED_Dimmer-layout:LED_0603_1608Metric_D20"
 "D703";"1";"Green";"Lite-On";"LTST-C190GKT";"CAN_LED_Dimmer-layout:LED_0603_1608Metric_D21"

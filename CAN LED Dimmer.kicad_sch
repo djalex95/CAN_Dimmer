@@ -21,7 +21,7 @@
 		)
 		(uuid "1ff0cfd9-caed-4532-9bb7-e65e7d50443d")
 	)
-	(text "12 V nominal / 24 V optional - 4 LED channels - PWM 1 kHz\nSignals and supplies connect through global labels on the sub-sheets."
+	(text "12 V nominal only - 4 LED channels - PWM 1 kHz\nSignals and supplies connect through global labels on the sub-sheets."
 		(exclude_from_sim no)
 		(at 30 43 0)
 		(effects

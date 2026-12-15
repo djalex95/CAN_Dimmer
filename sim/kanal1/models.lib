@@ -48,3 +48,8 @@ Rst st0 st 100
 Cst st 0 10p
 Salert alert 0 st 0 SW_ALERT
 .ends INA301A3
+
+* STPS5L60U (D404): eigene Schottky-Naeherung, kein Herstellermodell.
+* Bezugspunkt ST DS, Tab. 3: typisch 0,47 V bei 5 A und 25 Grad C.
+* Cjo und Verlauf oberhalb 5 A sind Modellannahmen.
+.model STPS5L60U_APPROX D(Is=10u N=1.1 Rs=0.02 Cjo=1n)

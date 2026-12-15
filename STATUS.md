@@ -1,8 +1,37 @@
 # Arbeitsstand CAN LED Dimmer – KiCad
 
-## Aktueller Stand vom 15.12.2026 – Rev. 0.6 mit vier unabhängigen Resetleitungen
+## Aktueller Stand vom 15.12.2026 – Rev. 0.6 mit vier Freilaufdioden und separaten Resetleitungen
 
-Dieser Abschnitt und die offenen Arbeiten beschreiben den aktuellen Stand. Ältere Einträge dokumentieren frühere Revisionen, Bauteilnummern und Zwischenstände. [Ausgangsflächen und Leiterbahnen](docs/design/checks_rev06_20261215/Ausgaenge.png) · [Stückliste](docs/design/checks_rev06_20261215/BOM.csv) · [DRC](docs/design/checks_rev06_20261215/DRC.rpt) · [ERC](docs/design/checks_rev06_20261215/ERC.rpt)
+Dieser Abschnitt und die offenen Arbeiten beschreiben den aktuellen Stand. Ältere Einträge dokumentieren frühere Revisionen, Bauteilnummern und Zwischenstände. [Ausgangsflächen vor Ergänzung der Freilaufdioden](docs/design/checks_rev06_20261215/Ausgaenge.png) · [Stückliste](docs/design/checks_rev06_20261215/BOM.csv) · [DRC](docs/design/checks_rev06_20261215/DRC.rpt) · [ERC](docs/design/checks_rev06_20261215/ERC.rpt)
+
+### Abschlussprüfung mit vier Freilaufdioden am 15.12.2026
+
+**Stand für den 12-V-Prototyp.** Der lokale Commit `a11014d` hält den korrigierten Stand unmittelbar vor der Schaltungsänderung fest. Er enthält bereits die Korrekturen an Bestückungsdruck, Maske, Durchkontaktierungen und J105. Die älteren Abbildungen der Ausgangsflächen zeigen den Stand vor den Freilaufdioden. Die Freigabe für PCB-Renderings, Gerber- und Bohrdaten, Push und Release steht aus.
+
+- D404, D504, D604 und D704 sind [STPS5L60U](https://www.st.com/resource/en/datasheet/stps5l60.pdf#page=10) im SMB-Gehäuse. Symbol, Projektfootprint, Schaltplan, PCB, Stückliste, [Umnummerierung](docs/Umnummerierung_Rev06.csv) und betroffene Schaltplan-SVGs aktualisiert. Pad 1 ist die Kathode an LED_OUT_1 bis LED_OUT_4. Pad 2 liegt an GND. Die Gehäusemarke des vorhandenen D_SMB.step und der Streifen im Druck liegen rechts an Pad 1. Das Landemuster folgt Abb. 18 mit 1,62 × 2,18 mm großen Pads und 2,60 mm Zwischenraum.
+- Alle vier Dioden liegen auf F.Cu bei X = 118,80 mm und Y = 70,55 / 85,55 / 100,55 / 115,55 mm mit 180° Drehung. Alle 184 bisherigen Footprints behalten ihre Position und Orientierung. Die vier F.Cu-Ausgangspolygone sind direkt bis zur Kathode erweitert. Je Anode zwei Massevias Ø 0,60 / 0,30 mm im Abstand von 1,36 mm, vier vorhandene umgesetzt und vier neue ergänzt. Dioden und ihre Via-Paare gehören zur jeweiligen Kanalgruppe. Die GND-Markierungen, die vier Referenzen R409 bis R709 und die Kathodenstriche haben in jedem Kanal die gleiche Anordnung. Der kleinste Hofabstand zum Ausgangs-FET beträgt 0,035 mm. Die Gehäuse liegen eng beieinander, daher beim Muster auch die Bestückbarkeit prüfen.
+- Der alte Hinweis auf 24 V im Hauptblatt entfällt. Der Hinweis auf dem Versorgungsblatt übernimmt die bereits in den Beschreibungen von F201/F202 und im README vorgesehene MINI-Sicherung mit 15 A je Eingang. Die Lastvorgabe beträgt je Eingang 2 × 5 A. Die Stückliste nennt die Halter. Die Sicherungseinsätze separat berücksichtigen und Schutzkoordination, Leitungen, Steckkontakte und Erwärmung vor Inbetriebnahme prüfen.
+- KiCad 10.0.6 nach Neufüllen und Speichern, anschließend direkte Kontrolle der Projektdateien. 188 Footprints, 531 abgedeckte Vias, 134 verbundene GND-Pads und 49 verbundene +3V3-Pads. 0 DRC-Fehler, 0 offene Verbindungen, 0 Schaltplanabweichungen, 0 ERC-Meldungen. Einzige Warnung bleibt die ungespiegelte Lagenziffer „4“ auf B.Cu. Die Prüfregeln bleiben aktiv. Die [Ausgangsprüfung](docs/design/checks_rev06_20261215/output_review.py) und die [Maskenprüfung](docs/design/checks_rev06_20261215/mask_review.py) lassen sich mit KiCad-Python aus dem Projektverzeichnis wiederholen.
+- Druck und Maske beidseitig kontrolliert, keine gemeldete Überlappung. 626 Maskenöffnungen an Pads vorn und 80 hinten, kleinste getrennte Stege 0,135 mm an U102 und 0,314 mm an J102. Gemeinsames GND-Fenster am freiliegenden Pad von U201. Mindestens 0,10475 mm zwischen Bohrung eines Vias und offener Lötfläche. Kleinster Abstand der Öffnungen zu fremdem Via-Kupfer 0,09145 mm. Fertigungsprozess und Lesbarkeit der kleinen Referenzen mit 0,8 mm Höhe und 0,11 mm Strich vor Bestellung im CAM prüfen.
+
+#### Kupfer und Leistungsteil
+
+Stichproben an den gefüllten Flächen summieren die geschnittenen Kupferbreiten je Lage nach Abzug der Bohrungen. Die Werte hängen vom Schnittort ab. Eine thermische Freigabe oder eine Aufteilung des Stroms zwischen den Lagen lässt sich daraus allein nicht ableiten.
+
+| Strompfad | Geprüfte Stelle | Kleinste Summe im Bereich |
+|---|---|---|
+| J201 zu F201 / F202 | X 170,50 bis 178,50 mm | 3,85 / 5,75 mm je Außenlage |
+| F201 zu Q201 | X 156,20 bis 160,70 mm | 3,60 mm je Außenlage |
+| F202 zu Q202 | gleicher X-Bereich | 6,60 mm auf F.Cu |
+| V_IN_A zu Kanal 3 und 4 / V_IN_B zu Kanal 1 und 2 | X 133,90 bis 144,95 mm | 6,73 / 8,42 mm auf B.Cu |
+| Shunt zu Q403 | Y 61,17 bis 62,19 mm | 2,93 mm auf F.Cu |
+| Q403 bis Q703 zum jeweiligen Stecker | X 112,50 bis 115,75 mm | 5,40 mm je Außenlage in allen vier Kanälen |
+
+Die acht Kelvinleitungen sind jeweils 3,561 mm lang, 0,20 mm breit und ohne Via. Alle acht Ausgangsflächen sind zusammenhängend und umfassen je Netz das Drainpad, beide Ausgangskontakte und sechs Vias mit 0,40 mm Bohrung. Die vier Freilaufpfade sind an den vier Ecken jedes der acht Pads und den lokalen Massevias geprüft. Alle 42 gruppierten Massevias liegen in der zusammenhängenden In1.Cu-Fläche.
+
+- [Vier Hauptfälle mit D404](sim/kanal1/results/ergebnisse.md) und [32 Varianten](sim/kanal1/sweep.csv) mit dem angenäherten Diodenmodell in ngspice. Die 49 Vergleichsfälle des Zwischenstands sind bytegleich reproduzierbar. Bei 14,4 V, 5 A Nennlast und 2 µH erreicht Q403 im PWM-Modell mit D404 −15,56 V statt −44,16 V ohne Diode. Die Parameter für den Durchbruch im alten Modell und für D404 sind Näherungen.
+- Bei 14,4 V, 5 A Vorlast und 1 µH ergeben sich im Kurzschlussfall 27,45 A Lastspitze und 26,85 A Spitzenstrom durch D404. Über 0,2 bis 5 µH und 5 bis 20 nH im Freilaufpfad liegen die Maxima der 32 Varianten bei 53,74 A Laststrom und 47,09 A Diodenstrom. Bei 5 µH fällt der Laststrom erst nach bis zu 100,81 µs dauerhaft unter 0,5 A. Die nominelle 6-A-Schwelle startet die Abschaltung. Der Shunt misst den weiterfließenden Freilaufstrom nach dem Sperren des FET nicht.
+- Offen bleiben der reale Spannungsverlauf an Gate, Drain und Eingang, Kurzschlusspulse, Erwärmung unter gleichzeitiger Last aller vier Kanäle und die im Abschnitt „Offene Arbeiten“ genannten Punkte. Keine automatische Wiedereinschaltung. Die Einzelsimulation und der Stoßstromwert für ein einmaliges Ereignis belegen keine wiederholte Kurzschlussfestigkeit. Siehe [Grenzen der Simulation](sim/kanal1/README.md), [ST, Grenzwerte](https://www.st.com/resource/en/datasheet/stps5l60.pdf#page=2) und [Infineon, Betriebsbereich](https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd50p04p4-13-datasheet-en.pdf#page=4).
 
 ### Zwischenstand vor den Freilaufdioden am 15.12.2026
 
@@ -23,7 +52,7 @@ Dieser Abschnitt und die offenen Arbeiten beschreiben den aktuellen Stand. Älte
 - BLE_LED0 und BLE_LED1 auf In2.Cu oberhalb der Führungsbohrungen neu verlegt. Ein Massevia am oberen Rand wurde um 0,35 mm verschoben. Die Beschriftungen J101, SWD BLE, IC101 und C103 liegen frei. Die Antennensperrfläche und alle vier Ausgangskanäle sind unverändert.
 - KiCad 10 nach Neufüllung und Schaltplanvergleich am gespeicherten Projekt geprüft. 0 DRC-Fehler, 0 offene Verbindungen und 0 Schaltplanabweichungen. Die bekannte Warnung zur ungespiegelten Ziffer „4“ auf B.Cu bleibt. Kleinster Abstand zwischen J101-Bohrung und Leiterbahn oder Via beträgt 0,310 mm. Von den Kontaktpads zu fremden Leiterbahnen oder Vias auf F.Cu sind es rund 0,609 mm. Alle 130 GND-Pads und alle 49 +3V3-Pads sind jeweils verbunden. Den Freiraum zum Entriegeln des realen Kabels am Muster prüfen.
 
-### Projekt und Bibliotheken
+### Projekt und Bibliotheken vor dem Abschlussreview
 
 - Git enthielt bereits 134 der 144 Footprint-Dateien. Die fehlenden zehn Dateien für Quarz 2520, SOD-323, LQFP-64, M3-Bohrung, dreipolige Stiftleiste, R2512, WSL2512, SOT-363, Taster und VSSOP-8 sowie `CAN_LED_Dimmer.kicad_sym` und `3dmodels/SW_SPST_CK_RS282G05A3.step` sind lokal in Commit `271ede6` enthalten. Die Bibliothekstabellen verwenden `${KIPRJMOD}`. Für sieben Standardmodelle in der 3D-Ansicht wird die KiCad-10-Modellbibliothek über `${KICAD10_3DMODEL_DIR}` benötigt.
 - [Umnummerierung](docs/Umnummerierung_Rev06.csv) um C121 und R304 bis R306 ergänzt. Diese Bauteile haben keine frühere Nummer. Projekt-README, Schaltplan-SVGs, Stückliste und die in der Historie verlinkten Layoutgrafiken und Prüfprotokolle sind im Repository abgelegt. Sicherungen und alte Fertigungsdaten wurden nicht neu aufgenommen.
@@ -45,7 +74,7 @@ Das gemeinsame Netz `INA_LATCH` entfällt. Auf den Schaltplanblättern MCU und L
 - RESET High speichert eine Auslösung, Low schaltet auf transparent. [TI, INA301 Abschnitt 7.3.2.2](https://www.ti.com/lit/ds/symlink/ina301.pdf#page=15) fordert mindestens 100 ns Low zum Löschen bei unterschrittener Schwelle. Vorgesehen sind mindestens 1 µs Low. Beim Start zuerst alle vier PWM-Ausgänge wirksam abschalten und die DAC-Schwelle einschwingen lassen. Danach alle vier RESET-Eingänge einmal pulsen, wieder auf High bringen und alle ALERTs prüfen. Bei Überstrom alle betroffenen PWM-Ausgänge abschalten, vor der Quittierung den abgeschalteten Zustand bestätigen und nur den ausgewählten Kanal pulsen. Andere Auslösungen bleiben gespeichert. Keine automatische Wiedereinschaltung.
 - Im separaten Firmware-Repository `LED_DIMMER_FW` ist die Ablaufsteuerung `ina301_guard` in Commit `eb46f0d` für Rev. 0.6 vorbereitet. In Debug und Release bestanden jeweils zehn Hosttests einschließlich der 64 Kombinationen von Fehlermaske und Einzelquittierung. Der STM32-Adapter, die Einbindung in die App und der Test am Muster stehen aus. Die aktive Firmware für den Prototyp Rev. 0.5 bleibt unverändert. Kein Flashvorgang.
 
-### Kupfer und Designregeln
+### Kupfer und Designregeln vor dem Abschlussreview
 
 - Acht Zonen für LED_OUT_1 bis LED_OUT_4 neu gezeichnet. F.Cu und B.Cu sind an den beiden Klemmenkontakten 6,1 mm und am Drain 6,6 mm breit. Die alten 5,2-mm-Flächen endeten 0,65 mm vor der unteren Padkante. An Q403, Q503, Q603 und Q703 deckt die neue Kontur das ganze Drainpad ab. Sechs versetzte Durchkontaktierungen je Kanal mit 0,8 mm Außen- und 0,4 mm Bohrdurchmesser liegen außerhalb der Lötflächen zwischen Drain und Stecker. Die Netze sind ausdrücklich zugewiesen. Zonenabstand 0,20 mm, Mindestbreite 0,25 mm und direkte Anbindung ohne Wärmefallen. Die Referenzen der Pull-ups und die GND-Beschriftung bei J106 sind an die Platzierung angepasst.
 - Den Rückknick von INA_LIMIT auf In2.Cu und die rechtwinkligen Ecken von INA_LATCH_1 und OC_ALERT_1 auf B.Cu durch 45°-Übergänge ersetzt. Die elf freien Breitenwechsel sind beseitigt. Die betroffenen Abschnitte von I_SENSE_1 bis I_SENSE_4, PWM_0, PWM_1 und OC_ALERT_1, OC_ALERT_3, OC_ALERT_4 sind jetzt durchgehend 0,22 mm breit, die beiden +3V3-Abschnitte 0,40 mm. Die Zuleitung am vierten Kanal und bei R305 ist angepasst.
@@ -215,7 +244,7 @@ Die Einspeisung über das Versorgungspad des lokalen Kondensators vermeidet hier
 - Die vier INA301 teilen sich weiterhin die DAC-Schwelle an R302, R303 und C301. [TI, Abschnitt 10.1](https://www.ti.com/lit/ds/symlink/ina301.pdf#page=23) empfiehlt bei lokalem Grenzwertwiderstand eine direkte Rückleitung zum jeweiligen GND-Pin. Die gemeinsame Referenz weicht davon ab. Bei gleichzeitiger PWM aller Kanäle den Pegel an LIMIT jeweils gegen den lokalen Pin 4 und die tatsächliche Auslöseschwelle messen. Die entfernten In1-Leiterbahnen waren keine dedizierten Rückleitungen zu R303.
 - Am Muster Spannungsabfall und Temperatur beider Einspeisungen bei bis zu 10 A je Eingang, Strommessung, PWM-Flanken und Überstromabschaltung je Kanal prüfen. Vor der Fertigung die Fertigungsdaten neu erzeugen und kontrollieren. Die Berichte oben betreffen das Layout.
 - Die alten Nummern in einigen projektinternen Footprint-Namen sind kosmetisch.
-- Firmware für Rev 0.6: ADC2 für I_SENSE_3/4 (PB1/PB2), DAC PA4, INA_LATCH_1..4 (PB0, PC5, PA1, PA0), OC_ALERT_1..4 als Eingänge (PB8, PB9, PC13, PD2), BTN1 auf PB7, HSE 16 MHz. Kein TIM8-Break mehr (Abschaltung je Kanal in Hardware). Alte Firmware nicht auf Rev 0.6 flashen (treibt PB7/PB8/PB9/PC13 als Ausgang). Freilaufdioden an den Ausgängen bewusst weggelassen (Alex 14.12.). Flankenmessung am Muster. INA301 IN± absolut max. 40 V: SM6T30CA klemmt bis ca. 41,5 V, für 24-V-Bordnetz prüfen.
+- Firmware für Rev 0.6: ADC2 für I_SENSE_3/4 (PB1/PB2), DAC PA4, INA_LATCH_1..4 (PB0, PC5, PA1, PA0), OC_ALERT_1..4 als Eingänge (PB8, PB9, PC13, PD2), BTN1 auf PB7, HSE 16 MHz. Kein TIM8-Break mehr (Abschaltung je Kanal in Hardware). Alte Firmware nicht auf Rev 0.6 flashen (treibt PB7/PB8/PB9/PC13 als Ausgang). Die am 15.12. ergänzten Freilaufdioden wirken am Ausgang. Die Transienten am Eingang und an den Messpins des INA301 im 12-V-Bordnetz gesondert prüfen. 24-V-Betrieb ist ausgeschlossen.
 
 ## Hardware Rev. 0.6 – Nachtrag vom 13.12.2026
 

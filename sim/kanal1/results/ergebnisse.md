@@ -1,43 +1,23 @@
-# Simulation von Kanal 1, Rev. 0.6
+# Kanal 1 mit D404 · Rev. 0.6
 
-Automatisch mit run_sim.py berechnet. Die Last ist ein Widerstand mit 1 µH Zuleitung. Für die Einordnung der Modellwerte gelten die [Modellgrenzen](../README.md#modellgrenzen).
+Ein einzelner PWM-Puls an ohmscher Last. Alle Werte sind Modellrechnungen. Die [Modellannahmen](../README.md) und der [Vergleich vor Auswahl von D404](../Review_12V.md) erklären die Grenzen.
 
-## 12 V, 2 A Last beim Ein- und Ausschalten
+| Einsatz | Spannung | Last | Leitung | I bei 29 µs | Spitzenstrom Last | Spitzenstrom D404 | U_DS min. Q403 | OUT min. |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| [PWM](d404_12V_pwm.svg) | 12,0 V | 2,40 Ω | 2 µH | 4,95 A | 4,95 A | 3,77 A | -13,18 V | -0,81 V |
+| [PWM](d404_14V4_pwm.svg) | 14,4 V | 2,88 Ω | 2 µH | 4,96 A | 4,96 A | 3,60 A | -15,56 V | -0,82 V |
+| [Kurzschluss](d404_12V_kurzschluss.svg) | 12,0 V | 2,40 Ω | 1 µH | 4,95 A | 23,30 A | 22,81 A | -16,62 V | -1,47 V |
+| [Kurzschluss](d404_14V4_kurzschluss.svg) | 14,4 V | 2,88 Ω | 1 µH | 4,96 A | 27,45 A | 26,85 A | -19,82 V | -1,64 V |
 
-- Q403 hat U_GS = -9.62 V im ersten Puls und -0.59 V davor.
-- Der Spitzenstrom durch R408 beträgt 111 mA.
-- Der Laststrom beträgt 2.01 A.
-- Einschaltverzögerung 0.28 µs, Anstieg von 10 auf 90 % in 0.18 µs.
-- Ausschaltverzögerung 1.35 µs, Abfall von 90 auf 10 % in 0.31 µs.
-- [Diagramm](s1_12V_2A.svg)
+## Abschaltung bei Kurzschluss
 
-## 24 V, 2 A Last beim Ein- und Ausschalten
+Bei 30 µs schließt ein Widerstand von 20 mΩ das ferne Leitungsende kurz. Alle Verzögerungen beziehen sich auf diesen Zeitpunkt. Als abgeschaltet gilt ein Strom, dessen Betrag nach dem letzten Überschreiten dauerhaft unter 0,5 A bleibt.
 
-- Q403 hat U_GS = -14.28 V im ersten Puls und -0.61 V davor.
-- Der Spitzenstrom durch R408 beträgt 159 mA.
-- Der Laststrom beträgt 2.01 A.
-- Einschaltverzögerung 0.24 µs, Anstieg von 10 auf 90 % in 0.10 µs.
-- Ausschaltverzögerung 1.61 µs, Abfall von 90 auf 10 % in 0.35 µs.
-- [Diagramm](s2_24V_2A.svg)
+| Spannung | ALERT unter 1 V | Q403 unter 0,5 A | Last unter 0,5 A | ALERT bei 48 µs | ALERT nach Quittierung |
+|---|---:|---:|---:|---:|---:|
+| 12,0 V | 0,98 µs | 2,27 µs | 32,20 µs | 0,03 V | 3,30 V |
+| 14,4 V | 0,94 µs | 2,33 µs | 35,14 µs | 0,03 V | 3,30 V |
 
-## 24 V, Kurzschluss am Ausgang, Grenze 5 A, Latch und Quittieren
+D404 übernimmt den Leitungsstrom nach dem Abschalten von Q403. Die 6-A-Schwelle löst den Abschaltvorgang aus. Die Verzögerung bis zum Abschalten erlaubt deutlich höhere Spitzenströme. PWM endet bei 50 µs und bleibt aus. RESET wird ab 125 µs für 2 µs auf Low gezogen. Der letzte Tabellenwert wird bei 132 µs abgelesen.
 
-- Q403 hat U_GS = -14.28 V im ersten Puls und -0.61 V davor.
-- Der Spitzenstrom durch R408 beträgt 159 mA.
-- Kurzschluss bei 30 µs, Spitzenstrom im gesamten Lauf 50.2 A.
-- Extremwerte an Q403 über den gesamten Lauf sind U_DS = -44.5 V (Minimum), U_GS = +1.7 V (Maximum) und U_S = 33.8 V (Maximum).
-- OC_ALERT_1 fällt nach 1.01 µs unter 1 V. Am Gate von Q401 liegen 3 µs später 0.29 V an.
-- Der Strom fällt nach 4.52 µs unter 0,5 A.
-- PB0 wird bei 70 µs für 2 µs auf Low gesetzt. Der zweite PWM-Puls beginnt bei 90 µs mit weiter bestehendem Kurzschluss. Der Spitzenstrom erreicht 49.8 A. Nach 10 µs liegt OC_ALERT_1 bei 0.03 V, nach 20 µs der Laststrom bei -0.03 A.
-- [Diagramm](s3_24V_kurzschluss.svg)
-
-## wie 3, BSS138 mit Vth min. 0,8 V (Sperrreserve der Diode)
-
-- Q403 hat U_GS = -14.28 V im ersten Puls und -0.61 V davor.
-- Der Spitzenstrom durch R408 beträgt 160 mA.
-- Kurzschluss bei 30 µs, Spitzenstrom im gesamten Lauf 50.2 A.
-- Extremwerte an Q403 über den gesamten Lauf sind U_DS = -44.5 V (Minimum), U_GS = +1.7 V (Maximum) und U_S = 33.8 V (Maximum).
-- OC_ALERT_1 fällt nach 1.01 µs unter 1 V. Am Gate von Q401 liegen 3 µs später 0.29 V an.
-- Der Strom fällt nach 4.53 µs unter 0,5 A.
-- PB0 wird bei 70 µs für 2 µs auf Low gesetzt. Der zweite PWM-Puls beginnt bei 90 µs mit weiter bestehendem Kurzschluss. Der Spitzenstrom erreicht 49.8 A. Nach 10 µs liegt OC_ALERT_1 bei 0.03 V, nach 20 µs der Laststrom bei 0.08 A.
-- [Diagramm](s4_24V_kurzschluss_vth_min.svg)
+Die angenommene Diodenkennlinie ist bei hohen Pulsströmen unsicher. Den tatsächlichen Strom, die Spannungsspitzen und die Erwärmung am Muster prüfen.

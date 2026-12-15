@@ -1,20 +1,29 @@
 * Kanal 1 CAN LED Dimmer Rev 0.6 (Q403 IPD50P04P4, Q402 BC846BPN, Q401 BSS138, U401 INA301A3)
 * Referenzen aus LED Outputs.kicad_sch. Parameter werden von run_sim.py gesetzt.
 .include models.lib
-.param VSUP=12 RLOAD=6 VLIM=1.0 TSH=1 TON=40u TD=10u TRST=1 TPWM2=1
+.param VSUP=12 RLOAD=2.4 TSH=1 TON=40u TD=10u TRST=60u TPWM2=1
 
-* Ersatzquelle vor V_IN_B. Cbulk und Rcb sind externe Modellannahmen.
+* Ersatzquelle vor V_IN_B. Der externe Puffer ist nur im Vergleich optional.
 Vsup vs 0 {VSUP}
 Rsrc vs vs2 10m
 Lsrc vs2 vin 200n
-Cbulk vin cb 47u
-Rcb cb 0 30m
 C401 vin 0 100n
+* D204 nur fuer positive Spannungen. D206 mit Ersatzlast am Eingang des Reglers.
+Btv vin 0 I=max(0,(V(vin)-31.5)/0.69)
+D206 vin vmcu Dsch
+.model Dsch D(Is=1e-6 N=1.1 Rs=0.1)
+C201 vmcu 0 100n
+C202 vmcu 0 4.7u
+Rmc vmcu 0 470
+R410 pwm ind 1k
+D403 ind 0 Dgreen
+.model Dgreen D(Is=1e-20 N=2 Rs=10)
 
 * Shunt und P-FET
 R402 vin src 2m
 C404 src 0 10n
-MQ403 out g src IPD50P04
+MQ403 drain g src IPD50P04
+Vsense drain out 0
 
 * Gegentakt-Treiber BC846BPN und Gate-Netzwerk
 R409 src g 10k
@@ -35,17 +44,27 @@ D401 g401 alert SB40
 R401 v33 alert 10k
 V33 v33 0 3.3
 
-* U401 mit idealer Vorgabe fuer INA_LIMIT und INA_LATCH_1 an PB0
+* U401 mit nominell 6 A, vier LIMIT-Stromquellen und INA_LATCH_1 an PB0
 XU401 vin src ina_out lim alert ina_latch_1 INA301A3
-Vlim lim 0 {VLIM}
+Vdac dac 0 1.643259259
+R302 dac lim 2550
+R303 lim 0 2430
+Ilim 0 lim 320u
+C301 lim 0 100n
 R301 v33 ina_latch_1 100k
-Vrst ina_latch_1 0 PWL(0 3.3 {TRST} 3.3 {TRST+10n} 0 {TRST+2u} 0 {TRST+2u+10n} 3.3)
+Vrst ina_latch_1 0 PWL(0 3.3 2u 3.3 2.01u 0 4u 0 4.01u 3.3 {TRST} 3.3 {TRST+10n} 0 {TRST+2u} 0 {TRST+2u+10n} 3.3)
 R403 ina_out isense 1k
 C403 isense 0 1n
 
-* Last: Zuleitung 1 uH, LED-Streifen als Widerstand, Kurzschluss ab TSH
-Lcab out out2 1u
+* Last: Zuleitung 2 uH, LED-Streifen als Widerstand, Kurzschluss ab TSH
+Lcab out out2 2u
 Rload out2 0 {RLOAD}
+
+* Lokaler Freilauf. Anode von D404 an GND ueber 5 nH, Kathode an LED_OUT_1.
+L404 0 an 5n
+D404 an out STPS5L60U_APPROX
+
+* Kurzschluss am fernen Leitungsende
 Ssh out2 0 shc 0 SW_SHORT
 Vshc shc 0 PWL(0 0 {TSH} 0 {TSH+10n} 1)
 
