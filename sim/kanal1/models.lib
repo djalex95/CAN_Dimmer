@@ -1,0 +1,50 @@
+* Modelle fuer die Kanal-Simulation CAN LED Dimmer Rev 0.6 (ngspice)
+* Naeherungsmodelle aus Datenblattwerten, KEINE Herstellermodelle.
+* Fuer genauere Ergebnisse die Herstellermodelle (onsemi BSS138, Nexperia BC846BPN,
+* Infineon IPD50P04P4-13, TI INA301) hier ersetzen.
+
+* --- P-FET IPD50P04P4-13 (40 V, 13 mOhm, Vth ca. -3 V, Qg ca. 40 nC) ---
+.model IPD50P04 VDMOS(pchan Vto=-3.0 Kp=30 Rd=4m Rs=3m Rg=1.5 lambda=0.01
++ Cgdmax=1.2n Cgdmin=0.12n Cgs=2.6n a=0.3 Cjo=0.9n m=0.4 Is=1e-11 Rb=5m mtriode=1.2 BV=44 IBV=1m)
+
+* --- N-FET BSS138 (Vth typ. 1,3 V, min. 0,8 V) ---
+.model BSS138 VDMOS(Vto=1.3 Kp=0.8 Rd=0.4 Rs=0.3 Rg=5 lambda=0.02
++ Cgdmax=12p Cgdmin=2p Cgs=25p Cjo=15p Is=1e-13 Rb=0.5)
+.model BSS138_LO VDMOS(Vto=0.8 Kp=0.8 Rd=0.4 Rs=0.3 Rg=5 lambda=0.02
++ Cgdmax=12p Cgdmin=2p Cgs=25p Cjo=15p Is=1e-13 Rb=0.5)
+
+* --- BC846BPN: NPN-Haelfte (BC846B) und PNP-Haelfte (BC856B), Gummel-Poon-Naeherung ---
+.model BC846B NPN(IS=1.8e-14 NF=0.993 ISE=2.9e-16 NE=1.4 BF=320 IKF=0.11 VAF=82 NR=0.993
++ ISC=1e-11 NC=1.76 BR=8.3 IKR=0.09 VAR=18 RB=10 IRB=5e-6 RBM=5 RE=0.65 RC=0.7
++ CJE=12.4p VJE=0.76 MJE=0.37 TF=0.49n XTF=9.5 VTF=2.9 ITF=0.31 CJC=3.3p VJC=0.55 MJC=0.39
++ XCJC=0.62 TR=90n FC=0.98)
+.model BC856B PNP(IS=2e-14 NF=0.997 ISE=6.6e-15 NE=1.6 BF=290 IKF=0.08 VAF=30 NR=0.997
++ ISC=4.4e-13 NC=1.2 BR=10 IKR=0.08 VAR=20 RB=10 IRB=5e-6 RBM=5 RE=0.66 RC=0.78
++ CJE=16p VJE=0.72 MJE=0.36 TF=0.6n CJC=6p VJC=0.5 MJC=0.4 XCJC=0.6 TR=10n FC=0.9)
+
+* --- Z-Diode BZT52C15 (15 V) ---
+.model DZ15 D(IS=1e-14 N=1 RS=8 CJO=45p BV=15 IBV=5m)
+
+* --- Schottky 1PS76SB40 (40 V, Vf ca. 0,25 V bei 1 mA) ---
+.model SB40 D(IS=5e-8 N=1.05 RS=3 CJO=2p M=0.5 BV=40 IBV=1e-6)
+
+* --- Schalter fuer ALERT (Open Drain) und Kurzschluss ---
+.model SW_ALERT SW(Vt=0.5 Vh=0.1 Ron=30 Roff=100Meg)
+.model SW_SHORT SW(Vt=0.5 Vh=0.1 Ron=20m Roff=1G)
+
+* --- INA301A3 als Verhaltensmodell ---
+* Pins: inp inn out lim alert rst
+* Gain 100 (1 Pol, ca. 1 MHz), Komparator OUT > LIMIT mit 100 mV Hysterese,
+* Ansprechzeit ca. 1 us, Latch bei RESET high, Open-Drain-ALERT (aktiv low).
+.subckt INA301A3 inp inn out lim alert rst
+Bamp ampraw 0 V = min(max(100*(V(inp)-V(inn)), 0), 3.25)
+Ramp ampraw out 1k
+Camp out 0 160p
+Btrip tripraw 0 V = max(u(V(out)-V(lim)), u(V(out)-V(lim)+0.1)*u(V(st)-0.5))
+Rtd tripraw tripd 1k
+Ctd tripd 0 1n
+Bst st0 0 V = max(u(V(tripd)-0.5), u(V(st)-0.5)*u(V(rst)-1.65))
+Rst st0 st 100
+Cst st 0 10p
+Salert alert 0 st 0 SW_ALERT
+.ends INA301A3

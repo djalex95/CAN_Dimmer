@@ -1,0 +1,52 @@
+* Kanal 1 CAN LED Dimmer Rev 0.6 (Q403 IPD50P04P4, Q402 BC846BPN, Q401 BSS138, U401 INA301A3)
+* Referenzen aus LED Outputs.kicad_sch. Parameter werden von run_sim.py gesetzt.
+.include models.lib
+.param VSUP=12 RLOAD=6 VLIM=1.0 TSH=1 TON=40u TD=10u TRST=1 TPWM2=1
+
+* Ersatzquelle vor V_IN_B. Cbulk und Rcb sind externe Modellannahmen.
+Vsup vs 0 {VSUP}
+Rsrc vs vs2 10m
+Lsrc vs2 vin 200n
+Cbulk vin cb 47u
+Rcb cb 0 30m
+C401 vin 0 100n
+
+* Shunt und P-FET
+R402 vin src 2m
+C404 src 0 10n
+MQ403 out g src IPD50P04
+
+* Gegentakt-Treiber BC846BPN und Gate-Netzwerk
+R409 src g 10k
+R408 g e 68
+QQ402A src b e BC846B
+QQ402B 0 b e BC856B
+R407 b src 10k
+D402 b src DZ15
+R406 b d401 2.2k
+
+* Pegelwandler BSS138, PWM_0 vom STM32 (PB3) und Abschaltdiode D401
+MQ401 d401 g401 0 BSS138
+R405 pwm g401 4.7k
+R404 pwm 0 4.7k
+Vpwm pwmi 0 PWL(0 0 {TD} 0 {TD+10n} 3.3 {TD+TON} 3.3 {TD+TON+10n} 0 {TPWM2} 0 {TPWM2+10n} 3.3)
+Rpwm pwmi pwm 40
+D401 g401 alert SB40
+R401 v33 alert 10k
+V33 v33 0 3.3
+
+* U401 mit idealer Vorgabe fuer INA_LIMIT und INA_LATCH_1 an PB0
+XU401 vin src ina_out lim alert ina_latch_1 INA301A3
+Vlim lim 0 {VLIM}
+R301 v33 ina_latch_1 100k
+Vrst ina_latch_1 0 PWL(0 3.3 {TRST} 3.3 {TRST+10n} 0 {TRST+2u} 0 {TRST+2u+10n} 3.3)
+R403 ina_out isense 1k
+C403 isense 0 1n
+
+* Last: Zuleitung 1 uH, LED-Streifen als Widerstand, Kurzschluss ab TSH
+Lcab out out2 1u
+Rload out2 0 {RLOAD}
+Ssh out2 0 shc 0 SW_SHORT
+Vshc shc 0 PWL(0 0 {TSH} 0 {TSH+10n} 1)
+
+.end

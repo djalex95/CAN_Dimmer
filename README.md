@@ -4,16 +4,16 @@ KiCad-10-Projekt fuer einen vierkanaligen CAN-/Bluetooth-LED-Dimmer.
 
 ![CAN LED Dimmer – 3D-Ansicht der Oberseite, Rev 0.5](docs/design/assets/pcb_render.png)
 
-## Aktueller Stand – Rev 0.6, 14.12.2026
+## Aktueller Stand – Rev 0.6, 15.12.2026
 
-**Fertigungsdaten Rev 0.6 noch nicht erzeugt.** Schaltplan fertig, Layout in Arbeit (Alex). Details und offene Punkte: `STATUS.md`.
+**Fertigungsdaten Rev 0.6 noch nicht erzeugt.** Die geroutete Platine, der Schaltplan und die offenen Prüfungen sind in [STATUS.md](STATUS.md) dokumentiert.
 
 - Ausgangsstufe neu: BTS7020 entfernt, je Kanal Shunt 2 mΩ, INA301A3 (Gain 100) mit Abschaltschwelle per DAC (PA4), P-FET IPD50P04P4-13 mit Gegentakttreiber BC846BPN, Z-Diode BZT52C15.
-- Überstrom: ALERT je Kanal an die MCU (PB8, PB9, PC13, PD2) und per Schottky 1PS76SB40 direkt ans BSS138-Gate des eigenen Kanals (Abschaltung in Hardware, Latch über INA_LATCH PB0).
+- Die INA301 schalten jeden Kanal über eine eigene Schottky-Diode am BSS138 ab. Die Signale OC_ALERT_1 bis OC_ALERT_4 melden Fehler an PB8, PB9, PC13 und PD2. Die vier Resetleitungen führen in Kanalreihenfolge zu PB0, PC5, PA1 und PA0. Jeder RESET hat einen eigenen 100-kΩ-Pull-up.
 - Quarz 16 MHz (ABM10AIG, 2520), PWM-Pull-downs 4,7 kΩ (PB4-JTAG-Pull-up beim Reset), BTN1 auf PB7.
 - Eine Symbol- und eine Footprint-Bibliothek; Bauteile seit 14.12.2026 nach Block nummeriert (Zuordnung `docs/Umnummerierung_Rev06.csv`).
-- Kanal-Simulation in `sim/kanal1` (ngspice aus KiCad).
-- ERC 0, Parität Schaltplan ↔ PCB 0. PDF: `outputs/Schaltplan_Rev06_INA301A3_DAC.pdf`.
+- [Simulation für Kanal 1](sim/kanal1/README.md) mit ngspice aus KiCad. Die aktive Firmware für den Prototyp Rev. 0.5 ist mit Rev. 0.6 inkompatibel.
+- [Ausgangsflächen und Latch-Leitungen](docs/design/checks_rev06_20261215/Ausgaenge.png) · [Stückliste](docs/design/checks_rev06_20261215/BOM.csv) · [DRC](docs/design/checks_rev06_20261215/DRC.rpt) · [ERC](docs/design/checks_rev06_20261215/ERC.rpt)
 
 Der Export ist für unbestückte Prototyp-Platinen vorgesehen: **100 × 80 mm, 4 Lagen, 1,6 mm**. Betrieb weiterhin nur im **12-V-Bordnetz**. Die alte „24 V optional“-Notiz im Schaltplan ist keine Freigabe. Für die Bestückung D22/R49 in der bisherigen Einkaufs-BOM ergänzen. Sicherungsangaben (10 A im Schaltplan, 15 A in dieser README) vor Inbetriebnahme konsistent festlegen.
 
@@ -43,9 +43,9 @@ Der Export ist für unbestückte Prototyp-Platinen vorgesehen: **100 × 80 mm, 4
 
 Die SVGs sind zoombare Exporte des aktuellen Schaltplans. Vorhandene Textüberlagerungen und historische Beschriftungen sind darin unverändert sichtbar.
 
-## Projekt oeffnen
+## Projekt öffnen
 
-`CAN LED Dimmer.kicad_pro` oeffnen. Bibliotheken und 3D-Modelle sind projektlokal ueber `${KIPRJMOD}` eingebunden.
+Mit KiCad 10 die Datei `CAN LED Dimmer.kicad_pro` öffnen. `sym-lib-table` und `fp-lib-table` verweisen über `${KIPRJMOD}` auf die Projektbibliotheken. Das STEP-Modell des Tasters liegt in `3dmodels/`. Für die vollständige 3D-Ansicht zusätzlich die KiCad-10-Standardmodelle installieren. Sieben verwendete Modelle werden über `${KICAD10_3DMODEL_DIR}` aufgelöst.
 
 ## Dateien
 
@@ -57,8 +57,7 @@ Die SVGs sind zoombare Exporte des aktuellen Schaltplans. Vorhandene Textüberla
 | LED Outputs.kicad_sch | Ausgangsstufen |
 | CAN LED Dimmer.kicad_pcb | Aktueller Layoutstand |
 | CAN LED Dimmer.kicad_dru | Benutzerdefinierte Designregeln |
-| CAN LED Dimmer-eagle-import.kicad_sym | Bauteilbibliothek, aus Import weiterentwickelt |
-| CAN_LED_Dimmer-MCU.kicad_sym | STM32C552RET6_GROUPED |
+| CAN_LED_Dimmer.kicad_sym | Gemeinsame Symbolbibliothek einschließlich STM32, Quarz und INA301 |
 | CAN_LED_Dimmer-layout.pretty | Projekt-Footprints |
 | 3dmodels | Modelle fuer Platine und Bibliotheks-Footprints |
 | sym-lib-table / fp-lib-table | Bibliothekszuordnungen |
@@ -69,7 +68,7 @@ Zielcontroller: STM32C552RET6 im LQFP64. Bibliotheksaenderungen werden nicht aut
 
 Der aktuelle Prototyp-Fertigungsexport und seine Grenzen sind im Review vom 03.12.2026 dokumentiert. Fruehere ERC-/DRC-Ergebnisse gelten nicht automatisch fuer spaetere Aenderungen. Last-, Temperatur- und Transientenpruefungen am bestueckten Prototyp stehen aus.
 
-Vier LED-Kanaele, vorgesehen ca. 5 A je Kanal und 1 kHz PWM; Versorgung **nur 12-V-Bordnetz** (BTS7020-2EPA: VS max. 28 V, TVS SM6T27CA). Sicherungen: Mini-Flachsicherung 15 A je Eingang (Halter 01530008Z, max. 15 A). Transientenfestigkeit, thermische Belastung und Signalqualitaet am fertigen Entwurf verifizieren.
+Vier LED-Kanäle sind für ca. 5 A je Kanal und 1 kHz PWM vorgesehen. Versorgung **nur im 12-V-Bordnetz**. Sicherungen: Mini-Flachsicherung 15 A je Eingang (Halter 01530008Z, max. 15 A). Transientenfestigkeit, thermische Belastung und Signalqualitaet am fertigen Entwurf verifizieren.
 
 Der gemeinsame ACT45B/SRF0504-Footprint hat Kupferpads fuer beide Gehaeuse, aber Pastenfenster fuer TDK. Fuer automatische Bourns-Bestueckung ist die Pastenschablone anzupassen. Die Bauteile sind elektrisch nicht identisch.
 

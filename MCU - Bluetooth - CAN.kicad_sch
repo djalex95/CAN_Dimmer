@@ -7440,10 +7440,6 @@
 		(uuid "fa111f8c-7e1a-4e92-a5fa-9d684fe653be")
 	)
 	(no_connect
-		(at 295.91 115.57)
-		(uuid "d232030e-9952-4bd6-be68-51f186d8d084")
-	)
-	(no_connect
 		(at 95.25 242.57)
 		(uuid "1ab35c3a-8ee4-45d1-bd52-44b9abfcf4ce")
 	)
@@ -7526,16 +7522,8 @@
 		(uuid "7f6280b7-1dbf-42f7-a44a-6748d663ec0a")
 	)
 	(no_connect
-		(at 234.95 102.87)
-		(uuid "85bdbf38-b83b-40f0-8f32-06ddf1a7c4d1")
-	)
-	(no_connect
 		(at 81.28 168.91)
 		(uuid "889c065f-0b62-4161-81be-4e8583a0b641")
-	)
-	(no_connect
-		(at 234.95 105.41)
-		(uuid "8febb038-d3d0-4923-96d0-432998e63c89")
 	)
 	(no_connect
 		(at 95.25 240.03)
@@ -10441,7 +10429,7 @@
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
 		(uuid "0d171bbc-176d-4a87-b281-71359674cf3c")
 	)
@@ -10581,7 +10569,7 @@
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
 		(uuid "71d315bd-2ce8-44b3-8fdb-bcbc8034268c")
 	)
@@ -24378,7 +24366,57 @@
 		)
 		(uuid "e24fa13f-d3a7-4eb5-966d-0de662392e96")
 	)
-	(global_label "INA_LATCH"
+	(wire
+		(pts
+			(xy 295.91 115.57) (xy 299.72 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2284381-8282-53c6-a854-6fdb692cc4a6")
+	)
+	(wire
+		(pts
+			(xy 234.95 105.41) (xy 227.33 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e9f1024-1264-54f9-b1ab-569cef173b65")
+	)
+	(wire
+		(pts
+			(xy 227.33 105.41) (xy 227.33 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41babad0-f4c6-5f8b-a222-b1a7c683c196")
+	)
+	(wire
+		(pts
+			(xy 234.95 102.87) (xy 231.14 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5af5c4ae-99c8-5b3e-96ea-627e62fd70cc")
+	)
+	(wire
+		(pts
+			(xy 231.14 102.87) (xy 231.14 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9f4939a-b14d-577d-80d4-7ddcea460472")
+	)
+	(global_label "INA_LATCH_1"
 		(shape output)
 		(at 229.87 151.13 180)
 		(fields_autoplaced yes)
@@ -24399,6 +24437,78 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "INA_LATCH_2"
+		(shape output)
+		(at 299.72 115.57 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.143 1.143)
+			)
+			(justify left)
+		)
+		(uuid "6aef4f80-87e9-5d3d-8d93-4610a3c86d7e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 299.72 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "INA_LATCH_3"
+		(shape output)
+		(at 227.33 100.33 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "24ccb24e-0fca-5f59-9f81-08742805c16d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 227.33 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "INA_LATCH_4"
+		(shape output)
+		(at 231.14 100.33 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2c653a23-b159-54a7-9567-120659707735")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)

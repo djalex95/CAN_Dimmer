@@ -1,0 +1,21 @@
+** Drc report for CAN LED Dimmer.kicad_pcb **
+** Created on 2026-12-15T00:17:27 **
+** Report includes: Errors, Warnings **
+
+** Found 1 DRC violations **
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(181.2000 mm, 54.4000 mm): PCB text '4' on B.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

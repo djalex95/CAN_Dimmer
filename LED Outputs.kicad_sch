@@ -4183,10 +4183,28 @@
 		(uuid "c8b7ff21-cfc6-4c69-b104-8be02aa63685")
 	)
 	(junction
-		(at 269.24 106.68)
+		(at 245.11 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "52417717-404c-4240-845e-517b4e95adea")
+	)
+	(junction
+		(at 257.81 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "157222ea-43d3-54f5-be5d-6897f9005c65")
+	)
+	(junction
+		(at 270.51 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aa9aeed6-81d1-5571-a78e-87b631456706")
+	)
+	(junction
+		(at 283.21 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bf22057c-227f-5597-be93-dd5e0f7ecd58")
 	)
 	(junction
 		(at 299.72 110.49)
@@ -4476,7 +4494,7 @@
 	)
 	(global_label "+3V3"
 		(shape input)
-		(at 269.24 106.68 270)
+		(at 245.11 110.49 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4486,7 +4504,79 @@
 		)
 		(uuid "5a7fa80d-35a5-4995-9816-7372c1d28188")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 269.24 106.68 0)
+			(at 245.11 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape input)
+		(at 257.81 110.49 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1e771e55-439e-5615-bbeb-3abab8545382")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 257.81 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape input)
+		(at 270.51 110.49 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7f59b250-c479-5ac1-8b14-472f312395d9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 270.51 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape input)
+		(at 283.21 110.49 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "76d51945-33ad-5910-b9e4-5596f5cbb1fe")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.21 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6024,13 +6114,43 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 95.25) (xy 269.24 99.06)
+			(xy 245.11 99.06) (xy 245.11 102.87)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e5bedd37-38c4-4880-9d4f-ce52c4bed515")
+	)
+	(wire
+		(pts
+			(xy 257.81 99.06) (xy 257.81 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b5064cc-0bdb-5e64-b6fc-d0db11402737")
+	)
+	(wire
+		(pts
+			(xy 270.51 99.06) (xy 270.51 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0fbadc0-aa8c-5dbb-9a93-1a470b7bb09d")
+	)
+	(wire
+		(pts
+			(xy 283.21 99.06) (xy 283.21 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d8a4bc7-d067-59e7-a132-da2b4bbe4840")
 	)
 	(wire
 		(pts
@@ -6727,7 +6847,7 @@
 		)
 		(uuid "e685435a-341f-4dd0-837d-bf1bbd50d985")
 	)
-	(text "Ueberstrommeldung: ALERT U401-U701 (Open Drain, aktiv Low) einzeln als OC_ALERT_1..4 an die MCU (PB8, PB9, PC13, PD2), Pull-up R401-R701 10k direkt am ALERT-Pin,\nAbschaltung je Kanal in Hardware: Schottky D401-D701 ziehen bei ALERT Low das Gate des BSS138 im eigenen Kanal (D401-D701 direkt am Gate) auf ca. 0,35 V -> nur dieser P-FET aus.\nR2/R505/R605/R705 4,7k begrenzen den Strom aus dem PWM-Pin auf 0,7 mA. INA_LATCH per R301 100k High: Latch ab Einschalten.\nQuittieren: PWM des Kanals 0, INA_LATCH >= 1 us Low, dann High (ein noch anliegender Ueberstrom bleibt gelatcht)."
+	(text "OC_ALERT_1..4 melden Ueberstrom einzeln an PB8, PB9, PC13, PD2 (Open Drain, aktiv Low, R401/R501/R601/R701 je 10k).\nBei ALERT Low zieht D401/D501/D601/D701 das jeweilige BSS138-Gate auf ca. 0,35 V. Nur der P-FET dieses Kanals schaltet ab.\nR405/R505/R605/R705 (4,7k) begrenzen den Strom aus dem PWM-Pin auf 0,7 mA. R301/R304/R305/R306 (100k) halten RESET beim Start High.\nNur den betroffenen Kanal quittieren. PWM = 0, Strom unter Schwelle, INA_LATCH_n >= 1 us Low, dann High. PWM erst bei OC_ALERT_n High freigeben."
 		(exclude_from_sim no)
 		(at 243.84 228.6 0)
 		(effects
@@ -6738,7 +6858,7 @@
 		)
 		(uuid "f046ea4f-5494-4d5a-b713-b83932d71263")
 	)
-	(text "OC_ALERT_1..4: ALERT U401-U701 einzeln -> PB8, PB9, PC13, PD2; D401-D701 (direkt am BSS138-Gate) sperren je Kanal den BSS138.\nINA_LATCH: RESET U401-U701 -> MCU PB0. Low = transparent, High = Latch (ALERT bleibt bis RESET-Puls); R301 Pull-up -> Standard Latch.\nI_SENSE_1..4 -> PC2 (ADC12_IN10), PC3 (ADC12_IN11), PB1 (ADC2_IN7), PB2 (ADC2_IN8).\nOC_DAC: DAC1_OUT1 (PA4) -> R302/R303 -> INA_LIMIT (LIMIT U401-U701 gemeinsam)."
+	(text "OC_ALERT_1..4 von U401/U501/U601/U701 an PB8, PB9, PC13, PD2. D401/D501/D601/D701 sperren jeweils den BSS138.\nINA_LATCH_1..4 von PB0, PC5, PA1, PA0 an RESET des jeweiligen INA301. High speichert den Fehler, Low schaltet auf transparent.\nI_SENSE_1..4 -> PC2 (ADC12_IN10), PC3 (ADC12_IN11), PB1 (ADC2_IN7), PB2 (ADC2_IN8).\nOC_DAC von DAC1_OUT1 (PA4) ueber R302/R303 an INA_LIMIT (gemeinsame Schwelle fuer alle vier INA301)."
 		(exclude_from_sim no)
 		(at 243.84 74.93 0)
 		(effects
@@ -6784,7 +6904,7 @@
 			)
 		)
 	)
-	(global_label "INA_LATCH"
+	(global_label "INA_LATCH_1"
 		(shape input)
 		(at 33.02 53.34 180)
 		(fields_autoplaced yes)
@@ -6934,7 +7054,7 @@
 			)
 		)
 	)
-	(global_label "INA_LATCH"
+	(global_label "INA_LATCH_2"
 		(shape input)
 		(at 33.02 114.3 180)
 		(fields_autoplaced yes)
@@ -7084,7 +7204,7 @@
 			)
 		)
 	)
-	(global_label "INA_LATCH"
+	(global_label "INA_LATCH_3"
 		(shape input)
 		(at 33.02 175.26 180)
 		(fields_autoplaced yes)
@@ -7234,7 +7354,7 @@
 			)
 		)
 	)
-	(global_label "INA_LATCH"
+	(global_label "INA_LATCH_4"
 		(shape input)
 		(at 33.02 236.22 180)
 		(fields_autoplaced yes)
@@ -7592,9 +7712,9 @@
 			)
 		)
 	)
-	(global_label "INA_LATCH"
+	(global_label "INA_LATCH_1"
 		(shape input)
-		(at 269.24 95.25 90)
+		(at 245.11 99.06 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7604,7 +7724,79 @@
 		)
 		(uuid "64f86b30-9445-4e40-b6d1-faaa9e0e1c7a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 269.24 95.25 0)
+			(at 245.11 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "INA_LATCH_2"
+		(shape input)
+		(at 257.81 99.06 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5689eeb3-655f-5213-aadd-40eaa18d5e02")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 257.81 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "INA_LATCH_3"
+		(shape input)
+		(at 270.51 99.06 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d8ca9844-ea7f-53e8-a1a5-1b340f490c34")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 270.51 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "INA_LATCH_4"
+		(shape input)
+		(at 283.21 99.06 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9b0a3485-95c9-5c06-b9d3-834a72efe081")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.21 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21808,7 +22000,7 @@
 	)
 	(symbol
 		(lib_id "CAN_LED_Dimmer:R")
-		(at 269.24 102.87 0)
+		(at 245.11 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21818,7 +22010,7 @@
 		(dnp no)
 		(uuid "6ac44883-acd7-49be-99ce-c8561b7ce722")
 		(property "Reference" "R301"
-			(at 271.78 101.6 0)
+			(at 247.65 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21829,7 +22021,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 271.78 104.14 0)
+			(at 247.65 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21840,7 +22032,7 @@
 			)
 		)
 		(property "Footprint" "CAN_LED_Dimmer-layout:R_0603_RESC1608X60"
-			(at 269.24 102.87 0)
+			(at 245.11 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21851,7 +22043,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 269.24 102.87 0)
+			(at 245.11 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21862,7 +22054,7 @@
 			)
 		)
 		(property "Description" "Pull-up INA_LATCH: INA301 ab Einschalten im Latch-Modus (RESET high); Quittieren: PWM 0, INA_LATCH >= 1 us Low"
-			(at 269.24 102.87 0)
+			(at 245.11 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21873,7 +22065,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1003T5E"
-			(at 269.24 102.87 0)
+			(at 245.11 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21893,6 +22085,282 @@
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
 					(reference "R301")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CAN_LED_Dimmer:R")
+		(at 257.81 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fe0a42d0-b6b5-5dd4-b88e-fcfa8439acdb")
+		(property "Reference" "R304"
+			(at 260.35 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 260.35 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "CAN_LED_Dimmer-layout:R_0603_RESC1608X60"
+			(at 257.81 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Pull-up INA_LATCH: INA301 ab Einschalten im Latch-Modus (RESET high); Quittieren: PWM 0, INA_LATCH >= 1 us Low"
+			(at 257.81 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 257.81 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "80c25dd1-198a-54ac-bc7e-67024d8ff466")
+		)
+		(pin "2"
+			(uuid "8c126cd3-0b23-572f-94a8-9d8875976915")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
+					(reference "R304")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CAN_LED_Dimmer:R")
+		(at 270.51 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "62d4e8c3-2a3f-5631-8076-75c55fecf115")
+		(property "Reference" "R305"
+			(at 273.05 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 273.05 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "CAN_LED_Dimmer-layout:R_0603_RESC1608X60"
+			(at 270.51 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Pull-up INA_LATCH: INA301 ab Einschalten im Latch-Modus (RESET high); Quittieren: PWM 0, INA_LATCH >= 1 us Low"
+			(at 270.51 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 270.51 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0c23de60-6005-591d-95c0-853f2cd99a10")
+		)
+		(pin "2"
+			(uuid "1f408c7a-4b87-5974-8313-95327f21272f")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
+					(reference "R305")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CAN_LED_Dimmer:R")
+		(at 283.21 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "91f01e59-2632-5624-84b1-e88792775480")
+		(property "Reference" "R306"
+			(at 285.75 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 285.75 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "CAN_LED_Dimmer-layout:R_0603_RESC1608X60"
+			(at 283.21 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 283.21 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Pull-up INA_LATCH: INA301 ab Einschalten im Latch-Modus (RESET high); Quittieren: PWM 0, INA_LATCH >= 1 us Low"
+			(at 283.21 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 283.21 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "618dda55-b9c7-5ef4-ba99-48b13a3ad827")
+		)
+		(pin "2"
+			(uuid "ad815d69-8e7f-5be7-a0cd-f141593ef727")
+		)
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/08c076b9-9d13-4e19-8504-130ed3a014e2"
+					(reference "R306")
 					(unit 1)
 				)
 			)
