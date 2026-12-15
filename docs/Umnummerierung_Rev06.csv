@@ -20,12 +20,12 @@ C117;C24;100nF;MCU - Bluetooth - CAN
 C118;C3;12pF;MCU - Bluetooth - CAN
 C119;C4;12pF;MCU - Bluetooth - CAN
 C120;C15;100nF;MCU - Bluetooth - CAN
+C121;;4.7u/25V;MCU - Bluetooth - CAN
 C201;C26;100n/50V;Power Supply
 C202;C5;4.7u/50V;Power Supply
 C203;C6;100u/10V;Power Supply
 C204;C7;4.7u/25V;Power Supply
 C205;C8;4.7u/25V;Power Supply
-C121;;4.7u/25V;MCU - Bluetooth - CAN
 C301;C42;100nF;LED Outputs
 C401;C27;100n/50V;LED Outputs
 C402;C34;100nF;LED Outputs
