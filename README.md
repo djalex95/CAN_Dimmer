@@ -2,13 +2,15 @@
 
 KiCad-10-Projekt fuer einen vierkanaligen CAN-/Bluetooth-LED-Dimmer.
 
-![CAN LED Dimmer – 3D-Ansicht der Oberseite, Rev 0.5](docs/design/assets/pcb_render.png)
+![CAN LED Dimmer – 3D-Ansicht der Oberseite, Rev 0.6](docs/design/assets/pcb_render.png)
 
 ## Aktueller Stand – Rev 0.6, 15.12.2026
 
-**Fertigungsdaten Rev 0.6 noch nicht erzeugt.** Die geroutete Platine, der Schaltplan und die offenen Prüfungen sind in [STATUS.md](STATUS.md) dokumentiert.
+**[Hardware-Release hw-v0.6](https://github.com/djalex95/CAN_Dimmer/releases/tag/hw-v0.6) für den 12-V-Prototyp** · [Gerber und Bohrdaten als ZIP](manufacturing/2026-12-15_rev06/CAN_LED_Dimmer_Rev06_Gerber.zip) · [Fertigungshinweise](manufacturing/2026-12-15_rev06/README.md) · [Prüfsummen](manufacturing/2026-12-15_rev06/manifest.json) · [Prüfstand und offene Arbeiten](STATUS.md)
 
 - **Eingang A** an J201.7/8 versorgt Kanal 1/2 über F202 und Q202 (`V_IN_A`, Messung `VIN2_ADC` an PC1). **Eingang B** an J201.1/2 versorgt Kanal 3/4 über F201 und Q201 (`V_IN_B`, Messung `VIN1_ADC` an PC0). J201.3–6 sind GND. Ältere Revisionen und die frühere CubeMX-Tabelle verwenden die umgekehrten Buchstaben.
+- **VE.Can an J102 und J103** führt CAN-H (7), CAN-L (8) und die Busmasse (3) durch. Die auftrennbare Kupferbrücke JP101 auf der Unterseite verbindet beide Pins 3 ab Werk mit Platinenmasse. Bei offener Brücke bleiben die beiden Pins 3 miteinander verbunden. Die Busversorgung wird an den Buchsen unterbrochen. Pins 1, 2 und 6 sind jeweils offen. [Pinbelegung und Prüfergebnis](STATUS.md) · [Victron, Q19](https://www.victronenergy.com/upload/documents/Technical-Information-Data-communication-with-Victron-Energy-products_EN.pdf#page=6)
+- Alle 24 Lötpins der Ein- und Ausgangsklemmen haben vier Wärmestege je angeschlossener Lage mit 0,35 mm Freistellung. Stegbreite 1,00 mm am Eingangsplus und 0,80 mm an allen übrigen Klemmenpads. [Prüfung der Stege](docs/design/checks_rev06_20261215/terminal_review.py) · [Prüfung des Kupferstegs an JP101](docs/design/checks_rev06_20261215/bridge_review.py)
 - Je Kanal Shunt 2 mΩ, INA301A3 (Gain 100) mit Abschaltschwelle per DAC (PA4), P-FET IPD50P04P4-13 mit Gegentakttreiber BC846BPN, Z-Diode BZT52C15.
 - D404, D504, D604 und D704 sind als STPS5L60U direkt an den Ausgängen platziert. Kathode an LED+, Anode an Masse. Die [Simulation mit Freilaufdiode](sim/kanal1/results/ergebnisse.md) zeigt bei 14,4 V, 5 A Nennlast und 2 µH im Modell −15,56 V am FET. In den [Kurzschlussvarianten](sim/kanal1/sweep.csv) treten bis zu 53,74 A auf. Die Abschaltung sowie die thermische Belastung am Muster prüfen.
 - Die INA301 schalten jeden Kanal über eine eigene Schottky-Diode am BSS138 ab. Die Signale OC_ALERT_1 bis OC_ALERT_4 melden Fehler an PB8, PB9, PC13 und PD2. Die vier Resetleitungen führen in Kanalreihenfolge zu PB0, PC5, PA1 und PA0. Jeder RESET hat einen eigenen 100-kΩ-Pull-up.
@@ -22,7 +24,7 @@ Vorgesehen sind unbestückte Prototyp-Platinen mit **100 × 80 mm, 4 Lagen und 1
 <details>
 <summary>Rendering der Unterseite</summary>
 
-![CAN LED Dimmer – Unterseite](docs/design/assets/pcb_bottom.png)
+![CAN LED Dimmer – Unterseite, Rev 0.6](docs/design/assets/pcb_bottom.png)
 
 </details>
 
@@ -68,7 +70,7 @@ Mit KiCad 10 die Datei `CAN LED Dimmer.kicad_pro` öffnen. `sym-lib-table` und `
 
 Zielcontroller: STM32C552RET6 im LQFP64. Bibliotheksaenderungen werden nicht automatisch in bereits platzierte Symbole und Footprints uebernommen. Aktualisierungen gezielt aus den Bibliotheken uebernehmen, danach Verbindungen sowie ERC/DRC pruefen.
 
-Der Fertigungsexport für Rev. 0.5 und seine Grenzen sind im Review vom 03.12.2026 dokumentiert. Fruehere ERC-/DRC-Ergebnisse gelten nicht automatisch fuer spaetere Aenderungen. Last-, Temperatur- und Transientenpruefungen am bestueckten Prototyp stehen aus.
+Der [Fertigungsexport für Rev. 0.6](manufacturing/2026-12-15_rev06/README.md) wurde mit dem PCB abgeglichen. Die Messungen unter Last und die thermische Prüfung am bestückten Prototyp stehen noch aus.
 
 Vier LED-Kanäle sind für ca. 5 A je Kanal und 1 kHz PWM vorgesehen. Versorgung **nur im 12-V-Bordnetz**. Transientenfestigkeit, thermische Belastung und Signalqualitaet am fertigen Entwurf verifizieren.
 

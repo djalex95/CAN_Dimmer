@@ -1,0 +1,93 @@
+{
+  "revision": "0.6",
+  "date": "2026-12-15",
+  "tag": "hw-v0.6",
+  "tool": "KiCad 10.0.6",
+  "target": "12-V-Prototyp",
+  "board": {
+    "width_mm": 100,
+    "height_mm": 80,
+    "thickness_mm": 1.6,
+    "copper_um": [
+      35,
+      17.5,
+      17.5,
+      35
+    ],
+    "layers": [
+      "F.Cu",
+      "In1.Cu",
+      "In2.Cu",
+      "B.Cu"
+    ],
+    "finish": "HAL lead-free",
+    "vias": 535,
+    "pth_including_vias": 591,
+    "npth": 24
+  },
+  "validation": {
+    "erc_errors": 0,
+    "erc_warnings": 0,
+    "drc_errors": 0,
+    "drc_warnings": 1,
+    "drc_warning": "nonmirrored_text_on_back_layer: 4 on B.Cu",
+    "unconnected": 0,
+    "parity_errors": 0,
+    "terminal_spokes": 288,
+    "verified_through_hole_copper_flashes": 2364,
+    "gerber_check": "docs/design/checks_rev06_20261215/gerber_review.py"
+  },
+  "source_hash_scope": "Original bytes of the KiCad release ZIP entries. Git checkouts may use other line endings. The LF hashes normalize CRLF to LF for the listed text sources.",
+  "source_sha256": {
+    "CAN LED Dimmer.kicad_pcb": "95b2f7f6fba39cb5bce0e05f112c2e39a32a12f9db66e4f66dbffd62792cd1c3",
+    "CAN LED Dimmer.kicad_sch": "8bbcf5261262d7dfa7978edab4cd6055df565ba4ef7aa067025f030deca68c1a",
+    "CAN LED Dimmer.kicad_pro": "c72ffb0bdf440ed63c894ced7658846edc47e9e88049b1637acc561da2821576",
+    "CAN LED Dimmer.kicad_dru": "9e901cd0a801c820217511cb03c6636fdd116e586978f1f238a998b0745f15b4",
+    "MCU - Bluetooth - CAN.kicad_sch": "42b5cd70b6bfbe198120bd4d8a2d612f4df0a317b1392b8c2cd3dc10974cee9e",
+    "Power Supply.kicad_sch": "869f55523f0453eecc42afd77dc8b61e2d9ffb0073ef219edf629e79ecf5f598",
+    "LED Outputs.kicad_sch": "dc7cf5d9b7745f5db641852f0137da61284a31a1f5bf4de8550bf9385709c9dc",
+    "CAN_LED_Dimmer.kicad_sym": "5de18923cfe9fd9d66853d50b3da94cbc2cdbd4ca755e08127922ad43b2c015d",
+    "fp-lib-table": "1cc8666fb63bca169c0445e134087fbeb299a7ca7ccb0c4a74087cd166cd2053",
+    "sym-lib-table": "897de717a166d82d3708efc8b884639a4edb31076efa8202244eec44c700ee7d"
+  },
+  "source_lf_sha256": {
+    "CAN LED Dimmer.kicad_pcb": "6e452aab71739d2e8258f76ce816492674ba62d807ca2da30e2237041052864e",
+    "CAN LED Dimmer.kicad_sch": "8bbcf5261262d7dfa7978edab4cd6055df565ba4ef7aa067025f030deca68c1a",
+    "CAN LED Dimmer.kicad_pro": "c72ffb0bdf440ed63c894ced7658846edc47e9e88049b1637acc561da2821576",
+    "CAN LED Dimmer.kicad_dru": "9fac6129c9213b98364bfd199c12346deb560af989c9726ad05add2cdcbb1e67",
+    "MCU - Bluetooth - CAN.kicad_sch": "42b5cd70b6bfbe198120bd4d8a2d612f4df0a317b1392b8c2cd3dc10974cee9e",
+    "Power Supply.kicad_sch": "869f55523f0453eecc42afd77dc8b61e2d9ffb0073ef219edf629e79ecf5f598",
+    "LED Outputs.kicad_sch": "dc7cf5d9b7745f5db641852f0137da61284a31a1f5bf4de8550bf9385709c9dc",
+    "CAN_LED_Dimmer.kicad_sym": "5de18923cfe9fd9d66853d50b3da94cbc2cdbd4ca755e08127922ad43b2c015d",
+    "fp-lib-table": "55da05418e87c225321a68e6a86a005fb5e5fc7d88c05fe4ba5e18d2cb62ddd1",
+    "sym-lib-table": "897de717a166d82d3708efc8b884639a4edb31076efa8202244eec44c700ee7d"
+  },
+  "files_sha256": {
+    "gerbers/CAN LED Dimmer-B_Cu.gbl": "d6b075d4a122d85a1a8330f9704acbfeaafee768ea7f72cc653dcb659e8407cf",
+    "gerbers/CAN LED Dimmer-B_Mask.gbs": "bbeacd9b2f2b7d3672b2b0f9a6c9998ee036ccf1798d5828a9287dabc3d044de",
+    "gerbers/CAN LED Dimmer-B_Silkscreen.gbo": "38666123927c7b408ad7b3bd3298587e0deb9a4c425249be8235980e7631e1dc",
+    "gerbers/CAN LED Dimmer-Edge_Cuts.gm1": "19292a79059ea10a7cf6568b6ee2d224545a45ac0f7ba5cc05a470b658a607e6",
+    "gerbers/CAN LED Dimmer-F_Cu.gtl": "7e997cde631fa8e882f3d1098303557e58c17820372b77d6a72aaffd0ad5b147",
+    "gerbers/CAN LED Dimmer-F_Mask.gts": "0f42afcf824798109230b83bca8d484709e97a69e734bde75f942bdaa94387fe",
+    "gerbers/CAN LED Dimmer-F_Silkscreen.gto": "c2b2b545d192decbfbaebe3473453c672cfce1078eb0601ad906c53ed0dd20eb",
+    "gerbers/CAN LED Dimmer-In1_Cu.g1": "e42f2d76342436251b4971c7b2a209f300ca4132caf07c14cc46419487300201",
+    "gerbers/CAN LED Dimmer-In2_Cu.g2": "f531b288c4bae6c74c9b1b46c72b17a0ddae30805a3bddec769f3708eed95abd",
+    "gerbers/CAN LED Dimmer-NPTH.drl": "f3c3be0e705a7592107e85aae979a6c0764a21cf971a050fff081c05aacb5a39",
+    "gerbers/CAN LED Dimmer-PTH.drl": "468d05d5602ad7838eaaf47081fae3d025498920e8d92c6186eda7b8a76126ee",
+    "gerbers/CAN LED Dimmer-job.gbrjob": "700cc0d06cd0a90e6799bd018d2b13b6f03723f562e353e4778cdf922e8c4c88"
+  },
+  "zip": "CAN_LED_Dimmer_Rev06_Gerber.zip",
+  "zip_sha256": "e8acfc24ffcbbb7d2f1dc56756e0d5157c98156173471ad45a3d1dd2b249f04a",
+  "github_assets_sha256": {
+    "CAN_LED_Dimmer_Rev06_BOM.csv": "3f73fae14915638ab3b5643c635702f72755b8e06e5e77fcfb52cd664d233813",
+    "CAN_LED_Dimmer_Rev06_Bestueckung.pdf": "a433dfee2d7302e1c34f55c4ff0a9a86e261cc763ddbda88814eafc5b82d2a1a",
+    "CAN_LED_Dimmer_Rev06_DRC.rpt": "99320d51ff5bba0d8c9172eda64a4b8b077e34b280ca9073608391f5dba57a6a",
+    "CAN_LED_Dimmer_Rev06_ERC.rpt": "cc9a459c76f928612e492a52fb36e44573d84d4f8f3f49c5dcad151bb5cee524",
+    "CAN_LED_Dimmer_Rev06_Gerber.zip": "e8acfc24ffcbbb7d2f1dc56756e0d5157c98156173471ad45a3d1dd2b249f04a",
+    "CAN_LED_Dimmer_Rev06_KiCad.zip": "c9290d7f7abea154b4db05e972c81300c58d860775c066fc1dc5365df209534b",
+    "CAN_LED_Dimmer_Rev06_Oberseite.png": "5d939f64c1181e54b04aa2c857ebed57771a3a7b924d40a7d4409682c5060845",
+    "CAN_LED_Dimmer_Rev06_Schaltplan.pdf": "e054ee502393cc72a4eb24224cbc63d834460111aa350248ced2a126b375baa6",
+    "CAN_LED_Dimmer_Rev06_Unterseite.png": "1a38f50b9170e9d461e2070c7563fd30cbb8edee730c8ced62dd9144a73093f7",
+    "RELEASE_TEXT.md": "eee014bbb6c7d1437cc21fc60a93ed024d9bf72bee04a87a05be381206024321"
+  }
+}

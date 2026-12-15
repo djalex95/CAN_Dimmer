@@ -9,6 +9,35 @@
 		(rev "0.6")
 	)
 	(lib_symbols
+		(symbol "CAN_LED_Dimmer:VE_CAN_GND_Bridge_NC"
+			(pin_names (offset 0) (hide yes))
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP" (at 0 3.81 0) (effects (font (size 1.27 1.27))))
+			(property "Value" "VE_CAN_GND_NC" (at 0 -3.81 0) (effects (font (size 1.27 1.27))))
+			(property "Footprint" "CAN_LED_Dimmer-layout:VE_CAN_GND_Bridge_NC" (at 0 0 0) (effects (font (size 1.27 1.27))) (hide yes))
+			(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27))) (hide yes))
+			(property "Description" "VE.Can-Massebrücke aus Kupfer, geschlossen, auf B.Cu auftrennbar" (at 0 0 0) (effects (font (size 1.27 1.27))) (hide yes))
+			(symbol "VE_CAN_GND_Bridge_NC_0_1"
+				(rectangle (start -2.54 1.27) (end -0.635 -1.27) (stroke (width 0.254) (type default)) (fill (type outline)))
+				(rectangle (start 0.635 1.27) (end 2.54 -1.27) (stroke (width 0.254) (type default)) (fill (type outline)))
+				(polyline (pts (xy -0.635 0) (xy 0.635 0)) (stroke (width 0.508) (type default)) (fill (type none)))
+			)
+			(symbol "VE_CAN_GND_Bridge_NC_1_1"
+				(pin passive line (at -5.08 0 0) (length 2.54)
+					(name "VE_CAN_GND" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line (at 5.08 0 180) (length 2.54)
+					(name "GND" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "CAN_LED_Dimmer:RS-282G05A3-SM_RT"
  (pin_names (offset 0) (hide yes))
  (exclude_from_sim no) (in_bom yes) (on_board yes)
@@ -3471,7 +3500,7 @@
 					)
 				)
 			)
-			(property "Description" "RJ45 ohne Magnetics, VE.Can (7=CAN-H, 8=CAN-L, 3=GND)"
+			(property "Description" "RJ45 ohne Magnetics, VE.Can (7=CAN-H, 8=CAN-L, 3=VE_CAN_GND)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7006,7 +7035,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Schirm: R101 1M || C101 4,7nF"
+	(text "Schirm über R101 und C101 an GND"
 		(exclude_from_sim no)
 		(at 21.59 246.38 0)
 		(effects
@@ -7028,7 +7057,7 @@
 		)
 		(uuid "191e3177-13ce-40eb-91d1-ab9ad9d422a9")
 	)
-	(text "VE.Can RJ45 (Victron): 7 = CAN-H,\n8 = CAN-L, 3 = GND"
+	(text "VE.Can Pin 7 = CAN-H, Pin 8 = CAN-L\nPin 3 beider Buchsen an VE_CAN_GND"
 		(exclude_from_sim no)
 		(at 21.59 238.76 0)
 		(effects
@@ -7050,7 +7079,7 @@
 		)
 		(uuid "98504adc-f5a7-42ae-acfa-494a55b74180")
 	)
-	(text "J102/J103 parallel, ohne Magnetics"
+	(text "J102/J103 Pins 1, 2, 4, 5 und 6 offen"
 		(exclude_from_sim no)
 		(at 21.59 243.84 0)
 		(effects
@@ -7898,7 +7927,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 212.09) (xy 99.06 212.09)
+			(xy 95.25 212.09) (xy 97.79 212.09)
 		)
 		(stroke
 			(width 0)
@@ -9852,7 +9881,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 245.11) (xy 99.06 245.11)
+			(xy 95.25 245.11) (xy 97.79 245.11)
 		)
 		(stroke
 			(width 0)
@@ -13645,7 +13674,7 @@
 	)
 	(symbol
 		(lib_id "CAN_LED_Dimmer:GND")
-		(at 99.06 214.63 0)
+		(at 54.61 222.25 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -13656,7 +13685,7 @@
 		(dnp no)
 		(uuid "3e71dafb-b71d-4050-a100-c75110f49f63")
 		(property "Reference" "#SUPPLY083"
-			(at 99.06 214.63 0)
+			(at 54.61 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13667,7 +13696,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 99.06 217.17 0)
+			(at 54.61 224.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13678,7 +13707,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 99.06 214.63 0)
+			(at 54.61 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13689,7 +13718,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 214.63 0)
+			(at 54.61 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13700,7 +13729,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 99.06 214.63 0)
+			(at 54.61 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13711,7 +13740,7 @@
 			)
 		)
 		(property "CATEGORY" "Supply"
-			(at 99.06 220.218 0)
+			(at 54.61 227.838 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20359,7 +20388,7 @@
 				)
 			)
 		)
-		(property "Description" "RJ45 ohne Magnetics, VE.Can (7=CAN-H, 8=CAN-L, 3=GND)"
+		(property "Description" "RJ45 ohne Magnetics, VE.Can (7=CAN-H, 8=CAN-L, 3=VE_CAN_GND)"
 			(at 86.36 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -20643,7 +20672,7 @@
 				)
 			)
 		)
-		(property "Description" "RJ45 ohne Magnetics, VE.Can (7=CAN-H, 8=CAN-L, 3=GND)"
+		(property "Description" "RJ45 ohne Magnetics, VE.Can (7=CAN-H, 8=CAN-L, 3=VE_CAN_GND)"
 			(at 86.36 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -20887,96 +20916,6 @@
 			(project "CAN LED Dimmer"
 				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
 					(reference "#SUPPLY57")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CAN_LED_Dimmer:GND")
-		(at 99.06 247.65 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d7bc9fa6-8207-4965-8a78-069f52ec6e75")
-		(property "Reference" "#SUPPLY084"
-			(at 99.06 247.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 99.06 250.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify top)
-			)
-		)
-		(property "Footprint" ""
-			(at 99.06 247.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 99.06 247.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 99.06 247.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "CATEGORY" "Supply"
-			(at 99.06 253.238 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4c800be8-47b4-4196-967f-7a52be5fc5ff")
-		)
-		(instances
-			(project "CAN LED Dimmer"
-				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
-					(reference "#SUPPLY084")
 					(unit 1)
 				)
 			)
@@ -24701,6 +24640,64 @@
 			(justify right bottom)
 		)
 		(uuid "9a85bc1c-ffaa-4dd1-acb0-8b23a8d01328")
+	)
+	(wire
+		(pts (xy 21.59 219.71) (xy 35.56 219.71))
+		(stroke (width 0) (type default))
+		(uuid "8a9f80d0-165b-49f2-aff8-ff158bfc98e6")
+	)
+	(wire
+		(pts (xy 45.72 219.71) (xy 54.61 219.71))
+		(stroke (width 0) (type default))
+		(uuid "696307cf-406c-4d94-a931-115649d39de3")
+	)
+	(label "VE_CAN_GND"
+		(at 21.59 219.71 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "3e0fcd26-4f18-4c4c-97eb-aef13847e946")
+	)
+	(label "VE_CAN_GND"
+		(at 97.79 212.09 0)
+		(effects (font (size 1 1)) (justify left bottom))
+		(uuid "ecb2fe42-e602-43e4-825f-0f132df62177")
+	)
+	(label "VE_CAN_GND"
+		(at 97.79 245.11 0)
+		(effects (font (size 1 1)) (justify left bottom))
+		(uuid "56bf7eb6-360a-4c3a-98cb-3a36d1308d3f")
+	)
+	(text "JP101 auf B.Cu ab Werk geschlossen.\nSteg trennen, zum Schließen verlöten."
+		(exclude_from_sim no)
+		(at 21.59 232.41 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "951ac2b6-e0c3-4c54-955c-2e78fc2f0ea4")
+	)
+	(symbol
+		(lib_id "CAN_LED_Dimmer:VE_CAN_GND_Bridge_NC")
+		(at 40.64 219.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "5373d1fb-e3c0-423d-a9b3-ab8cef85b33c")
+		(property "Reference" "JP101" (at 40.64 215.9 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "VE_CAN_GND_NC" (at 40.64 223.52 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "CAN_LED_Dimmer-layout:VE_CAN_GND_Bridge_NC" (at 40.64 219.71 0) (effects (font (size 1.27 1.27))) (hide yes))
+		(property "Datasheet" "" (at 40.64 219.71 0) (effects (font (size 1.27 1.27))) (hide yes))
+		(property "Description" "VE.Can-Massebrücke aus Kupfer, geschlossen, auf B.Cu auftrennbar" (at 40.64 219.71 0) (effects (font (size 1.27 1.27))) (hide yes))
+		(pin "1" (uuid "692c4c6d-8437-46f4-b708-3d3783090a2b"))
+		(pin "2" (uuid "3c3984ae-521e-466d-96a1-ba9e6aed257a"))
+		(instances
+			(project "CAN LED Dimmer"
+				(path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/dafd71c7-cbce-4965-a265-1c9f6ed6f473"
+					(reference "JP101")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(sheet_instances
 		(path "/"

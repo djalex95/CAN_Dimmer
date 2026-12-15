@@ -45,7 +45,17 @@ def check_channel(board, layer_zones, vias, number):
         zone, = layer_zones[net, layer]
         assert zone.GetFilledPolysList(layer).OutlineCount() == 1
         assert all(filled(net, layer, p) for p in points(drain))
-        assert all(filled(net, layer, t.GetPosition()) for t in links + contacts)
+        assert all(filled(net, layer, t.GetPosition()) for t in links)
+        # Connector holes lie in thermal clearances. Check each spoke, then
+        # check the actual electrical connection to both pins below.
+        for terminal in contacts:
+            assert terminal.GetLocalZoneConnection() == pcb.ZONE_CONNECTION_THERMAL
+            for dx, dy in ((1, 0), (0, 1), (-1, 0), (0, -1)):
+                for dist in (1.025, 1.15, 1.285, 1.36):
+                    offset = pcb.VECTOR2I(dx * pcb.FromMM(dist), dy * pcb.FromMM(dist))
+                    assert filled(net, layer, terminal.GetPosition() + offset)
+    connected = {uid(t) for t in board.GetConnectivity().GetConnectedItems(drain)}
+    assert all(uid(t) in connected for t in contacts + links)
 
     # All four diodes have the same orientation and local return path.
     diode = part("D04")
