@@ -3,7 +3,7 @@
 .include models.lib
 .param VSUP=12 RLOAD=2.4 TSH=1 TON=40u TD=10u TRST=60u TPWM2=1
 
-* Ersatzquelle vor V_IN_B. Der externe Puffer ist nur im Vergleich optional.
+* Ersatzquelle vor V_IN_A. Der externe Puffer ist nur im Vergleich optional.
 Vsup vs 0 {VSUP}
 Rsrc vs vs2 10m
 Lsrc vs2 vin 200n

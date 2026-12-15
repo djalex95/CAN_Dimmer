@@ -1839,7 +1839,7 @@
 			(at 2.2 0 180)
 			(size 2.2 2.15)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "V_IN_A")
+			(net "V_IN_B")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(solder_mask_margin 0.1016)
@@ -2444,7 +2444,7 @@
 			(at -4.525 2.28)
 			(size 2.1367 0.9415)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "V_IN_B")
+			(net "V_IN_A")
 			(pinfunction "S_2")
 			(pintype "bidirectional")
 			(solder_mask_margin 0.025)
@@ -3202,7 +3202,7 @@
 			(at -4.525 2.28)
 			(size 2.1367 0.9415)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "V_IN_A")
+			(net "V_IN_B")
 			(pinfunction "S_2")
 			(pintype "bidirectional")
 			(solder_mask_margin 0.1016)
@@ -6093,7 +6093,7 @@
 			(size 1.625 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "V_IN_A")
+			(net "V_IN_B")
 			(pinfunction "IN+_8")
 			(pintype "input")
 			(uuid "62c499f6-dc62-4a30-8fe3-7f448c2c374e")
@@ -8237,7 +8237,7 @@
 			(at 2.2 0 180)
 			(size 2.2 2.15)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "V_IN_B")
+			(net "V_IN_A")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(solder_mask_margin 0.1016)
@@ -8301,7 +8301,7 @@
 				)
 			)
 		)
-		(property "Description" "MLCC 100 nF 50 V X7R 0603; Abblockung V_IN_B am Shunt-Eingang (ersetzt CVS BTS7020)"
+		(property "Description" "MLCC 100 nF 50 V X7R 0603; Abblockung V_IN_A am Shunt-Eingang (ersetzt CVS BTS7020)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8503,7 +8503,7 @@
 			(at 0.7746 0 180)
 			(size 0.9209 0.9702)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "V_IN_B")
+			(net "V_IN_A")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(solder_mask_margin 0.1016)
@@ -10387,7 +10387,7 @@
 			(at 1.7923 0 180)
 			(size 1.8265 1.9219)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "V_IN_A")
+			(net "V_IN_B")
 			(pinfunction "A_A")
 			(pintype "passive")
 			(solder_mask_margin 0.1016)
@@ -11449,7 +11449,7 @@
 			(size 1.625 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "V_IN_B")
+			(net "V_IN_A")
 			(pinfunction "IN+_8")
 			(pintype "input")
 			(uuid "c484c1fe-84de-4086-aebd-708a45ef2680")
@@ -18895,7 +18895,7 @@
 			(size 3.05 3.68)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.04)
-			(net "V_IN_B")
+			(net "V_IN_A")
 			(pintype "passive")
 			(uuid "9b165175-1999-41ad-bd80-96fb95eda27b")
 		)
@@ -22715,7 +22715,7 @@
 			(at 1.7923 0 180)
 			(size 1.8265 1.9219)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "V_IN_B")
+			(net "V_IN_A")
 			(pinfunction "A_A")
 			(pintype "passive")
 			(solder_mask_margin 0.1016)
@@ -23453,7 +23453,7 @@
 			(at -0.8152 0 270)
 			(size 0.7987 0.9739)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "V_IN_A")
+			(net "V_IN_B")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(solder_mask_margin 0.1016)
@@ -31026,7 +31026,7 @@
 			(size 3.05 3.68)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.04)
-			(net "V_IN_A")
+			(net "V_IN_B")
 			(pintype "passive")
 			(uuid "09fa523b-a708-40f3-85ca-ba5fafc9bd0b")
 		)
@@ -33567,7 +33567,7 @@
 				)
 			)
 		)
-		(property "Description" "MLCC 100 nF 50 V X7R 0603; Abblockung V_IN_A am Shunt-Eingang (ersetzt CVS BTS7020)"
+		(property "Description" "MLCC 100 nF 50 V X7R 0603; Abblockung V_IN_B am Shunt-Eingang (ersetzt CVS BTS7020)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33769,7 +33769,7 @@
 			(at 0.7746 0 180)
 			(size 0.9209 0.9702)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "V_IN_A")
+			(net "V_IN_B")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(solder_mask_margin 0.1016)
@@ -40805,7 +40805,7 @@
 			(size 0.9 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "V_IN_A")
+			(net "V_IN_B")
 			(pinfunction "K_C")
 			(pintype "bidirectional")
 			(uuid "0cac449a-e4a8-4395-94d0-3efd18e4439a")
@@ -41498,7 +41498,7 @@
 			(size 3.05 3.68)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.04)
-			(net "V_IN_B")
+			(net "V_IN_A")
 			(pintype "passive")
 			(uuid "42a4319a-1ed7-4f36-acd0-cb2adf23eee5")
 		)
@@ -42964,7 +42964,7 @@
 			(size 3.05 3.68)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.04)
-			(net "V_IN_A")
+			(net "V_IN_B")
 			(pintype "passive")
 			(uuid "6b0bf1ed-ca4f-4712-9fec-c7702d75d751")
 		)
@@ -46128,7 +46128,7 @@
 			(size 1.625 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "V_IN_A")
+			(net "V_IN_B")
 			(pinfunction "IN+_8")
 			(pintype "input")
 			(uuid "2d1b5023-2344-450a-ae4c-0004e75822af")
@@ -46726,7 +46726,7 @@
 			(size 0.9 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "V_IN_B")
+			(net "V_IN_A")
 			(pinfunction "K_C")
 			(pintype "bidirectional")
 			(uuid "17b1e2d0-381e-4630-b272-4362090c61c0")
@@ -47480,7 +47480,7 @@
 			(at 0.8152 0)
 			(size 0.7987 0.9739)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "V_IN_B")
+			(net "V_IN_A")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(solder_mask_margin 0.1016)
@@ -50326,7 +50326,7 @@
 			(size 1.625 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "V_IN_B")
+			(net "V_IN_A")
 			(pinfunction "IN+_8")
 			(pintype "input")
 			(uuid "0c1bdbba-9e88-4ef4-82e4-7ad0afb1c5fa")
@@ -51887,7 +51887,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "53b8b661-6268-4f62-9d1f-99301f64bdd1")
 	)
 	(gr_poly
@@ -51901,7 +51901,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "50e402f9-702d-4050-b23e-dc6ec5a97536")
 	)
 	(gr_poly
@@ -51915,7 +51915,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "c802a5c6-4b4f-4761-98e4-e7473a829706")
 	)
 	(gr_poly
@@ -51929,7 +51929,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "20430254-1658-4a1a-9262-2c6c0e1c368a")
 	)
 	(gr_poly
@@ -52000,7 +52000,7 @@
 		)
 		(fill yes)
 		(layer "B.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "ebc054a8-17f6-4deb-a1b5-e5bb13743b6d")
 	)
 	(gr_poly
@@ -52014,7 +52014,7 @@
 		)
 		(fill yes)
 		(layer "B.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "839f69f2-4f15-4106-91d7-edf86e131467")
 	)
 	(gr_poly
@@ -52028,7 +52028,7 @@
 		)
 		(fill yes)
 		(layer "B.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "7dffdac2-8465-4b58-aac6-115afe0fb3da")
 	)
 	(gr_poly
@@ -52042,7 +52042,7 @@
 		)
 		(fill yes)
 		(layer "B.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "fb221838-5269-4223-af63-47beafbeab05")
 	)
 	(gr_line
@@ -52677,7 +52677,7 @@
 			)
 		)
 	)
-	(gr_text "+12B"
+	(gr_text "+12V A"
 		(at 194.92 106.0036 90)
 		(layer "F.SilkS")
 		(uuid "fe61fb40-b920-413b-b31e-20e7c193c43a")
@@ -52710,7 +52710,7 @@
 			)
 		)
 	)
-	(gr_text "+12A"
+	(gr_text "+12V B"
 		(at 194.92 121.0036 90)
 		(layer "F.SilkS")
 		(uuid "1cba7e45-8778-402c-ba6e-eeb1c90e406d")
@@ -53167,7 +53167,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "+12V B"
+	(gr_text "+12V A"
 		(at 183.6 106.004 0)
 		(layer "B.SilkS")
 		(uuid "abc15bcf-19c5-4bf9-b38f-58caf7d87da3")
@@ -53203,7 +53203,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "+12V A"
+	(gr_text "+12V B"
 		(at 183.6 121.004 0)
 		(layer "B.SilkS")
 		(uuid "79096269-98b4-41ac-807f-30361683d8cb")
@@ -58660,7 +58660,7 @@
 		(end 166.75 122.7536)
 		(width 1)
 		(layer "F.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "0ac57753-ff26-49de-b829-671c82eeb81f")
 	)
 	(segment
@@ -58668,7 +58668,7 @@
 		(end 130.235 92.475)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "15386271-99cc-4038-ac23-f723c133b66b")
 	)
 	(segment
@@ -58676,7 +58676,7 @@
 		(end 129.925 92.785)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "3a878145-367c-4a49-b320-f84a15e20f70")
 	)
 	(segment
@@ -58684,7 +58684,7 @@
 		(end 155.8475 122.75)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "3b815979-d266-4751-9bd7-daba13593cba")
 	)
 	(segment
@@ -58692,7 +58692,7 @@
 		(end 130.235 107.475)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "61e632f3-a65f-4f56-a14b-2af48662215e")
 	)
 	(segment
@@ -58700,7 +58700,7 @@
 		(end 129.925 92.93)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "a4ce4514-d147-4b65-9177-bdfaac787636")
 	)
 	(segment
@@ -58708,7 +58708,7 @@
 		(end 129.925 107.93)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "b9339a81-3c6b-4869-a1da-38132e80167a")
 	)
 	(segment
@@ -58716,7 +58716,7 @@
 		(end 148.6022 121.9384)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "c458e3ae-e10c-4419-96cb-e38063874dcc")
 	)
 	(segment
@@ -58724,7 +58724,7 @@
 		(end 129.925 107.785)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "d6839055-7546-4785-b348-1770ef6e8ad8")
 	)
 	(segment
@@ -58732,7 +58732,7 @@
 		(end 157.75 122.7536)
 		(width 1)
 		(layer "F.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "edfa4feb-8fe8-48f0-9266-cea0dbfcd149")
 	)
 	(segment
@@ -58740,7 +58740,7 @@
 		(end 155.8511 122.7536)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "f598ef0f-1686-472e-a882-ff85e3c17a1e")
 	)
 	(segment
@@ -58748,7 +58748,7 @@
 		(end 148.8761 121.6645)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "fea959d3-1d98-41f7-9933-a7ee2db76d8c")
 	)
 	(via
@@ -58757,7 +58757,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "082d73df-4c4e-5c71-89db-3977ca7afdf6")
 	)
 	(via
@@ -58766,7 +58766,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "08dbf491-21d4-4069-aa91-2c93b75052d8")
 	)
 	(via
@@ -58774,7 +58774,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "0f0f19a2-a35c-4736-8423-4243f307a440")
 	)
 	(via
@@ -58783,7 +58783,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "42bd0742-91b1-4bf8-b358-15064a023ce0")
 	)
 	(via
@@ -58792,7 +58792,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "48c5552b-8ffa-55e1-b693-b59f3f2c4b5c")
 	)
 	(via
@@ -58800,7 +58800,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "565e7278-e928-4785-a68f-031bd03ceb87")
 	)
 	(via
@@ -58809,7 +58809,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "57ddf4bb-ca41-52dd-b302-cafd29a32173")
 	)
 	(via
@@ -58817,7 +58817,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "64bc5bca-7ecf-44ab-9351-d3c4a7c79cf1")
 	)
 	(via
@@ -58825,7 +58825,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "70adf66f-85fc-499e-8a59-41814661ac50")
 	)
 	(via
@@ -58834,7 +58834,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "726706ee-7f3b-5710-a15c-490e147a70da")
 	)
 	(via
@@ -58842,7 +58842,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "726c95ee-3e45-4259-92a4-7a2ec2689284")
 	)
 	(via
@@ -58850,7 +58850,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "7f75d28d-08a7-4414-b0ff-81bcd90dc07d")
 	)
 	(via
@@ -58858,7 +58858,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "82d92b3e-701d-44ed-8679-6adb6506c32c")
 	)
 	(via
@@ -58866,7 +58866,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "93b978e2-ce8c-4b78-84cd-468fbbbfe7d0")
 	)
 	(via
@@ -58875,7 +58875,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "947c542c-0044-5036-af42-40efedbac566")
 	)
 	(via
@@ -58883,7 +58883,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "972b4873-17a8-4bfc-8f9d-b7d644d9105a")
 	)
 	(via
@@ -58891,7 +58891,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "99469731-c9db-4b2f-a346-4662be59bc3a")
 	)
 	(via
@@ -58900,7 +58900,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "9fafccf4-afdc-4c0f-86da-a226f8689f24")
 	)
 	(via
@@ -58909,7 +58909,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "a75644c7-7148-4ce3-a559-39c16e4c7107")
 	)
 	(via
@@ -58917,7 +58917,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "a911c4e3-f302-4ac1-8bc2-e40a829f5199")
 	)
 	(via
@@ -58925,7 +58925,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "b720a30a-5265-4c06-ac3d-478b53430083")
 	)
 	(via
@@ -58933,7 +58933,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "bd39ca96-dde8-4b46-b367-1ef57476f41b")
 	)
 	(via
@@ -58941,7 +58941,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "c2b03190-f4c6-46b6-865e-f0b537a0b71b")
 	)
 	(via
@@ -58950,7 +58950,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "cc609874-e57d-4ffb-82e5-95173fc78a32")
 	)
 	(via
@@ -58959,7 +58959,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "cea28c8e-81cc-4889-a1ba-09da58ad02e2")
 	)
 	(via
@@ -58967,7 +58967,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "d47e1b37-a115-481f-85bc-857de1a11ce2")
 	)
 	(via
@@ -58976,7 +58976,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "e89a15c6-b9c3-5fe8-bece-5a8b512ce632")
 	)
 	(via
@@ -58985,7 +58985,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "f0417394-547e-57b1-9404-91fc25c40d5c")
 	)
 	(via
@@ -58993,7 +58993,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "f1900edf-b48f-4ff9-bc5e-fa636f7706d0")
 	)
 	(via
@@ -59001,7 +59001,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(uuid "f7bd0f67-d1de-4759-8354-90962cef0595")
 	)
 	(segment
@@ -59049,7 +59049,7 @@
 		(end 148.0761 97.5297)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "1f9041d5-bf41-42bb-bbc8-20a6a8a03e4f")
 	)
 	(segment
@@ -59057,7 +59057,7 @@
 		(end 150.0522 96.4036)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "244496ff-3149-43c4-830b-1576dbd312e2")
 	)
 	(segment
@@ -59065,7 +59065,7 @@
 		(end 129.925 62.93)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "2f2e6e90-6b4c-46f7-8619-591602629799")
 	)
 	(segment
@@ -59073,7 +59073,7 @@
 		(end 149.2022 96.4036)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "3df7af6a-6ea1-4495-ad06-ecbf40709aca")
 	)
 	(segment
@@ -59081,7 +59081,7 @@
 		(end 129.925 77.93)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "444e0f0e-7f2c-4a67-a612-a2c571de07c4")
 	)
 	(segment
@@ -59089,7 +59089,7 @@
 		(end 130.235 62.475)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "5d89ca8a-4e99-421b-928b-7b1d4f2f39c1")
 	)
 	(segment
@@ -59097,7 +59097,7 @@
 		(end 129.925 77.785)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "61d4affa-65c5-4c74-90c7-dda4107397d4")
 	)
 	(segment
@@ -59105,7 +59105,7 @@
 		(end 149.6541 107.25)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "7dbfd639-bdb5-4bfb-84b9-7b2961bf6d51")
 	)
 	(segment
@@ -59113,7 +59113,7 @@
 		(end 150.1541 106.75)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "876a8b95-c349-4dd0-841a-873e475afb75")
 	)
 	(segment
@@ -59121,7 +59121,7 @@
 		(end 157.55 108.75)
 		(width 1)
 		(layer "F.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "8962434a-9779-454b-85fa-e83ad6f7a67c")
 	)
 	(segment
@@ -59129,7 +59129,7 @@
 		(end 150.1541 106.75)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "afe8eff7-74c1-4ff5-8e0a-f5b191e980de")
 	)
 	(segment
@@ -59137,7 +59137,7 @@
 		(end 150.1541 105.608)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "ba4fba26-b513-4974-85b3-c39f1e83be94")
 	)
 	(segment
@@ -59145,7 +59145,7 @@
 		(end 150.1541 105.518)
 		(width 0.18)
 		(layer "F.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "c2a6d426-60bb-432f-94d2-c1847ef55764")
 	)
 	(segment
@@ -59153,7 +59153,7 @@
 		(end 129.925 62.785)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "d00f36e4-d848-4a91-bf76-18b9f205f43b")
 	)
 	(segment
@@ -59161,7 +59161,7 @@
 		(end 166.75 108.7536)
 		(width 1)
 		(layer "F.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "ebeacb09-bf0d-41b5-979b-7a69828ca447")
 	)
 	(segment
@@ -59169,7 +59169,7 @@
 		(end 130.235 77.475)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "f71da554-47fb-46c7-ab16-cccc8d4a4376")
 	)
 	(via
@@ -59178,7 +59178,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "0c45077c-81ff-5c95-ad89-d9cc56c0353c")
 	)
 	(via
@@ -59186,7 +59186,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "12d3455e-aa03-4aa9-bd36-d3a30fb76a8f")
 	)
 	(via
@@ -59195,7 +59195,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "1480d7fa-2508-5338-bb30-b17900b83684")
 	)
 	(via
@@ -59203,7 +59203,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "16cb998f-f33e-45c7-9125-9efc0b1ac27d")
 	)
 	(via
@@ -59212,7 +59212,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "1b5c10ce-c4ce-4b99-bea2-f4db285c1001")
 	)
 	(via
@@ -59220,7 +59220,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "28a0b0a2-50ef-4766-b512-2ff54f11c6ce")
 	)
 	(via
@@ -59229,7 +59229,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "310d847c-dbca-4df3-915e-9b238b7e7bbe")
 	)
 	(via
@@ -59238,7 +59238,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "359a6f36-8697-40d4-be54-dd13b8a22d73")
 	)
 	(via
@@ -59246,7 +59246,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "36a772c8-1346-4e12-ae2e-dd9b79718df6")
 	)
 	(via
@@ -59255,7 +59255,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "37230f2a-f67d-4642-971d-85e6af139f1e")
 	)
 	(via
@@ -59263,7 +59263,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "3e91dbd1-0189-4aad-86a7-5fd98732c5f4")
 	)
 	(via
@@ -59271,7 +59271,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "5a9bf95d-16e2-4594-8efe-5a45a29273c0")
 	)
 	(via
@@ -59279,7 +59279,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "67c576ab-23d2-4f94-b386-0d9683ba4c2a")
 	)
 	(via
@@ -59288,7 +59288,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "69a08829-8ffe-4942-8572-8a2e896c0574")
 	)
 	(via
@@ -59296,7 +59296,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "79771e0d-a25d-466d-9842-89bb57cd2d77")
 	)
 	(via
@@ -59305,7 +59305,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "a128b995-20d3-5914-a6a7-4a6a535cd7cc")
 	)
 	(via
@@ -59314,7 +59314,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "a7ef08ef-bf39-40be-aee4-d41ac5509a41")
 	)
 	(via
@@ -59322,7 +59322,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "addf7cd2-6137-43e2-b74d-7b11471b7d8e")
 	)
 	(via
@@ -59330,7 +59330,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "af0b616c-dee8-4181-b0b1-dfb13110bde6")
 	)
 	(via
@@ -59339,7 +59339,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "b6411d49-c5d3-4308-9f6f-590e880a7725")
 	)
 	(via
@@ -59347,7 +59347,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "bab82e2d-7872-4ae4-88bc-9c7c3284ad53")
 	)
 	(via
@@ -59355,7 +59355,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "bee0bf7f-4bf5-44ae-931d-81698eb2b721")
 	)
 	(via
@@ -59364,7 +59364,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "c391e034-0415-49f6-a75e-6fee8af9d91c")
 	)
 	(via
@@ -59372,7 +59372,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "c61cc7c5-c74f-48bc-bb5e-2407ebc8838f")
 	)
 	(via
@@ -59381,7 +59381,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "c8d78042-d0f2-4e24-b01c-71d48057ced7")
 	)
 	(via
@@ -59390,7 +59390,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "ca51457f-fb90-5953-abfe-010bc3903117")
 	)
 	(via
@@ -59398,7 +59398,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "dc5abb50-0e5b-4a8b-88f3-645745385462")
 	)
 	(via
@@ -59406,7 +59406,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "fa8113a7-cb33-4c4d-aec0-ca898f86f878")
 	)
 	(via
@@ -59414,7 +59414,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(uuid "fb2fbc09-e7b3-4129-9370-d6f089feda81")
 	)
 	(segment
@@ -75608,10 +75608,10 @@
 		)
 	)
 	(zone
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(layer "F.Cu")
 		(uuid "95be51ed-6b12-44a8-8335-ac5db134da7a")
-		(name "Power V_IN_A")
+		(name "Power V_IN_B")
 		(hatch edge 0.5)
 		(priority 10)
 		(connect_pads yes
@@ -75713,10 +75713,10 @@
 		)
 	)
 	(zone
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(layer "F.Cu")
 		(uuid "a185c58e-c8c3-4279-a81b-0d355c34e309")
-		(name "Power V_IN_B TVS/D2 top")
+		(name "Power V_IN_A TVS/D2 top")
 		(hatch edge 0.5)
 		(priority 12)
 		(connect_pads yes
@@ -75812,10 +75812,10 @@
 		)
 	)
 	(zone
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(layer "F.Cu")
 		(uuid "dc2c6211-bf71-4ef6-9d76-d5b2733d84bd")
-		(name "Power V_IN_B")
+		(name "Power V_IN_A")
 		(hatch edge 0.5)
 		(priority 10)
 		(connect_pads yes
@@ -76187,10 +76187,10 @@
 		)
 	)
 	(zone
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(layer "B.Cu")
 		(uuid "2faa58a0-3cbc-4677-80e4-c0805d7ddca8")
-		(name "Power V_IN_B TVS/D2")
+		(name "Power V_IN_A TVS/D2")
 		(hatch edge 0.5)
 		(priority 11)
 		(connect_pads yes
@@ -76253,7 +76253,7 @@
 		)
 	)
 	(zone
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(layer "B.Cu")
 		(uuid "4151bf78-6272-5f4c-9482-951c9580b813")
 		(name "Q201 - Kanal 3 und 4")
@@ -76564,7 +76564,7 @@
 		)
 	)
 	(zone
-		(net "V_IN_B")
+		(net "V_IN_A")
 		(layer "B.Cu")
 		(uuid "9261433b-4070-5839-b6bd-0bd90cb47ded")
 		(name "Q202 - Kanal 1 und 2")
@@ -76815,10 +76815,10 @@
 		)
 	)
 	(zone
-		(net "V_IN_A")
+		(net "V_IN_B")
 		(layer "B.Cu")
 		(uuid "a4d20bb3-4cf3-4bb3-b399-2480591db5fb")
-		(name "Power V_IN_A TVS/D1")
+		(name "Power V_IN_B TVS/D1")
 		(hatch edge 0.5)
 		(priority 11)
 		(connect_pads yes

@@ -8,6 +8,7 @@ KiCad-10-Projekt fuer einen vierkanaligen CAN-/Bluetooth-LED-Dimmer.
 
 **Fertigungsdaten Rev 0.6 noch nicht erzeugt.** Die geroutete Platine, der Schaltplan und die offenen Prüfungen sind in [STATUS.md](STATUS.md) dokumentiert.
 
+- **Eingang A** an J201.7/8 versorgt Kanal 1/2 über F202 und Q202 (`V_IN_A`, Messung `VIN2_ADC` an PC1). **Eingang B** an J201.1/2 versorgt Kanal 3/4 über F201 und Q201 (`V_IN_B`, Messung `VIN1_ADC` an PC0). J201.3–6 sind GND. Ältere Revisionen und die frühere CubeMX-Tabelle verwenden die umgekehrten Buchstaben.
 - Je Kanal Shunt 2 mΩ, INA301A3 (Gain 100) mit Abschaltschwelle per DAC (PA4), P-FET IPD50P04P4-13 mit Gegentakttreiber BC846BPN, Z-Diode BZT52C15.
 - D404, D504, D604 und D704 sind als STPS5L60U direkt an den Ausgängen platziert. Kathode an LED+, Anode an Masse. Die [Simulation mit Freilaufdiode](sim/kanal1/results/ergebnisse.md) zeigt bei 14,4 V, 5 A Nennlast und 2 µH im Modell −15,56 V am FET. In den [Kurzschlussvarianten](sim/kanal1/sweep.csv) treten bis zu 53,74 A auf. Die Abschaltung sowie die thermische Belastung am Muster prüfen.
 - Die INA301 schalten jeden Kanal über eine eigene Schottky-Diode am BSS138 ab. Die Signale OC_ALERT_1 bis OC_ALERT_4 melden Fehler an PB8, PB9, PC13 und PD2. Die vier Resetleitungen führen in Kanalreihenfolge zu PB0, PC5, PA1 und PA0. Jeder RESET hat einen eigenen 100-kΩ-Pull-up.

@@ -7127,7 +7127,7 @@
 				)
 			)
 		)
-		(property "Value" "V_IN_B"
+		(property "Value" "V_IN_A"
 			(at 215.9 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8316,7 +8316,7 @@
 				)
 			)
 		)
-		(property "Value" "V_IN_A"
+		(property "Value" "V_IN_B"
 			(at 215.9 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)

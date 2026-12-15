@@ -4,6 +4,20 @@
 
 Dieser Abschnitt und die offenen Arbeiten beschreiben den aktuellen Stand. Ältere Einträge dokumentieren frühere Revisionen, Bauteilnummern und Zwischenstände. [Ausgangsflächen vor Ergänzung der Freilaufdioden](docs/design/checks_rev06_20261215/Ausgaenge.png) · [Stückliste](docs/design/checks_rev06_20261215/BOM.csv) · [DRC](docs/design/checks_rev06_20261215/DRC.rpt) · [ERC](docs/design/checks_rev06_20261215/ERC.rpt)
 
+### Bezeichnungen der Eingänge am 15.12.2026
+
+| Eingang | J201 | Sicherung und Verpolschutz | Netz und Shunts | LED-Kanäle | Messung am STM32 |
+|---|---|---|---|---|---|
+| A | 7 und 8 | F202 → Q202 | `V_IN_A` → R402 und R502 | 1 und 2 | `VIN2_ADC` an PC1, U101.9 |
+| B | 1 und 2 | F201 → Q201 | `V_IN_B` → R602 und R702 | 3 und 4 | `VIN1_ADC` an PC0, U101.8 |
+
+J201.3 bis J201.6 bleiben GND. Gegenüber `416437b` sind nur die Buchstaben der Eingänge getauscht. Auf beiden Platinenseiten steht jetzt „+12V A“ bei CH1/2 und „+12V B“ bei CH3/4. Die bisherige Kurzform „+12A“ auf der Vorderseite konnte wie eine Stromangabe aussehen. Die Positionen der Texte und die Kanalnummern bleiben gleich.
+
+- Beide Versorgungssymbole auf „Power Supply“ und die vier auf „LED Outputs“, der Kanalhinweis, die Beschreibungen von C401 und C601, die PCB-Netzzuweisungen und fünf Zonennamen sind angepasst. Beide Netze gehören weiterhin zu `Input_10A`. STM32-Pins, ADC-Namen und Firmware bleiben unverändert.
+- Abgleich der KiCad-Netzlisten vor und nach dem Tausch über 159 Netze und 600 Anschlüsse. Nach Rückübersetzung der beiden Namen sind die Anschlusslisten einschließlich Netzklassen identisch. Im PCB-Dateivergleich unterscheiden sich nur Netz- und Zonennamen, zwei Beschreibungsfelder und vier Drucktexte. Alle 188 Footprintpositionen, 1.243 Leiterbahnsegmente, 531 Vias, 41 Zonengeometrien einschließlich gespeicherter Füllungen sowie Bohrungen und Masken bleiben unverändert.
+- [DRC](docs/design/checks_rev06_20261215/DRC.rpt) mit neu berechneten Flächen und Schaltplanvergleich sowie [ERC](docs/design/checks_rev06_20261215/ERC.rpt) erneut ausgeführt. 0 Fehler, 0 offene Verbindungen und 0 Abweichungen. Einzige Warnung bleibt die ungespiegelte Kupferziffer „4“ auf B.Cu. Druck an J201 beidseitig visuell geprüft. Ausgangs- und Maskenprüfung bestanden.
+- Schaltplan-SVGs der beiden Blätter, README, die Bezeichnungen in den Layoutnotizen unten und die Simulationsdokumentation aktualisiert. In der SPICE-Datei ändert sich nur ein Kommentar. Die ältere Datei `STM32_CubeMX_Pinbelegung.xlsx` und historische Berichte enthalten noch die frühere Buchstabenzuordnung. Für Rev. 0.6 gilt die Tabelle oben. Keine Fertigungsdaten erzeugt.
+
 ### Abschlussprüfung mit vier Freilaufdioden am 15.12.2026
 
 **Stand für den 12-V-Prototyp.** Der lokale Commit `a11014d` hält den korrigierten Stand unmittelbar vor der Schaltungsänderung fest. Er enthält bereits die Korrekturen an Bestückungsdruck, Maske, Durchkontaktierungen und J105. Die älteren Abbildungen der Ausgangsflächen zeigen den Stand vor den Freilaufdioden. Die Freigabe für PCB-Renderings, Gerber- und Bohrdaten, Push und Release steht aus.
@@ -23,7 +37,7 @@ Stichproben an den gefüllten Flächen summieren die geschnittenen Kupferbreiten
 | J201 zu F201 / F202 | X 170,50 bis 178,50 mm | 3,85 / 5,75 mm je Außenlage |
 | F201 zu Q201 | X 156,20 bis 160,70 mm | 3,60 mm je Außenlage |
 | F202 zu Q202 | gleicher X-Bereich | 6,60 mm auf F.Cu |
-| V_IN_A zu Kanal 3 und 4 / V_IN_B zu Kanal 1 und 2 | X 133,90 bis 144,95 mm | 6,73 / 8,42 mm auf B.Cu |
+| V_IN_A zu Kanal 1 und 2 / V_IN_B zu Kanal 3 und 4 | X 133,90 bis 144,95 mm | 8,42 / 6,73 mm auf B.Cu |
 | Shunt zu Q403 | Y 61,17 bis 62,19 mm | 2,93 mm auf F.Cu |
 | Q403 bis Q703 zum jeweiligen Stecker | X 112,50 bis 115,75 mm | 5,40 mm je Außenlage in allen vier Kanälen |
 
@@ -111,16 +125,16 @@ Das gemeinsame Netz `INA_LATCH` entfällt. Auf den Schaltplanblättern MCU und L
 
 - Gruppe **Kanal 1 - Ausgangsstufe** bei X 57–86 mm / Y 40–55 mm, links der Platine. Die Courtyards belegen zusammen 29,00 × 14,52 mm. 21 Bauteile, 100 Leiterbahnsegmente, 15 Vias, der Text D403 CH1 und eine Sperrfläche sind gemeinsam verschiebbar. D403 und R410 standen bei Arbeitsbeginn bereits außerhalb der Platine. Beide samt neu geführter LED_IND_1 und Beschriftung integriert, alle Referenzen ausgerichtet. J401, Platinenkontur, vorhandene Leistungsflächen und Kanäle 2–4 unverändert. [KiCad-Vorschau mit markierten Messleitungen](outputs/Kanal1_Rev06.png).
 - **R402** (WSL25122L000FEA, 2 mΩ) hat einen eigenen Projekt-Footprint `CAN_LED_Dimmer-layout:R_Vishay_WSL2512_2m` in der .pretty-Bibliothek, in `LED Outputs.kicad_sch` und auf dem PCB. Pads je 3,05 × 3,68 mm mit 1,27 mm Zwischenraum nach [Vishay 30100, S. 2](https://www.vishay.com/docs/30100/wsl.pdf#page=2). Der bisherige generische 2512-Footprint bleibt erhalten. Keine Änderung der elektrischen Schaltung.
-- **U401 und R402** nach [TI INA301, Abschnitt 10, Abb. 44](https://www.ti.com/lit/gpn/ina301#page=23) angeordnet. Separate Kelvin-Abgriffe mittig an den Innenkanten der beiden Anschlüsse des Zweipol-Shunts. Pad 1 V_IN_B → IN+ (8), Pad 2 SRC_1 → IN− (7). Beide auf F.Cu ohne Vias, 0,20 mm breit, 0,65 mm Mittenabstand im parallelen Abschnitt. Je 3,56 mm gezeichnet einschließlich der Überdeckung der Pads, ca. 2,60 mm freie Strecke zwischen den Padkanten. Die F.Cu-Sperrfläche `K1 Kelvin R402 - U401` sperrt nur Kupferfüllungen im Messbereich. Beim Einbau V_IN_B breit von außen an Pad 1 führen und keine Leistungsabzweige an die Messleitungen legen.
-- Lastpfad R402 → Source Q403 auf F.Cu mit 3,2 mm Breite. C404 am Source-Anschluss, C401 an V_IN_B, R408/R409 dicht am Gate. C402 (100 nF) direkt an U401.1, eigener Masseanschluss an U401.4. R401 als ALERT-Pull-up und R403/C403 am Ausgang. Treiber, Abschaltung und Anzeige intern verbunden. B.Cu führt die Source-Anbindung des Treibers und OC_ALERT_1, In1.Cu die lokalen Masseverbindungen.
+- **U401 und R402** nach [TI INA301, Abschnitt 10, Abb. 44](https://www.ti.com/lit/gpn/ina301#page=23) angeordnet. Separate Kelvin-Abgriffe mittig an den Innenkanten der beiden Anschlüsse des Zweipol-Shunts. Pad 1 V_IN_A → IN+ (8), Pad 2 SRC_1 → IN− (7). Beide auf F.Cu ohne Vias, 0,20 mm breit, 0,65 mm Mittenabstand im parallelen Abschnitt. Je 3,56 mm gezeichnet einschließlich der Überdeckung der Pads, ca. 2,60 mm freie Strecke zwischen den Padkanten. Die F.Cu-Sperrfläche `K1 Kelvin R402 - U401` sperrt nur Kupferfüllungen im Messbereich. Beim Einbau V_IN_A breit von außen an Pad 1 führen und keine Leistungsabzweige an die Messleitungen legen.
+- Lastpfad R402 → Source Q403 auf F.Cu mit 3,2 mm Breite. C404 am Source-Anschluss, C401 an V_IN_A, R408/R409 dicht am Gate. C402 (100 nF) direkt an U401.1, eigener Masseanschluss an U401.4. R401 als ALERT-Pull-up und R403/C403 am Ausgang. Treiber, Abschaltung und Anzeige intern verbunden. B.Cu führt die Source-Anbindung des Treibers und OC_ALERT_1, In1.Cu die lokalen Masseverbindungen.
 - **Prüfung mit KiCad 10** ergab 0 ERC-Meldungen und 0 Paritätsprobleme. Intern keine offenen Kanalverbindungen. Alle 138 Gruppenelemente folgten im Verschiebetest. Zusätzlicher DRC in einer Kopie mit temporärer Kontur um den Kanal und Test mit zweiter Gruppe im 15-mm-Raster ohne zusätzliche Geometrie- oder Silk-Konflikte. Gesamtprojekt 197 → 159 unverbundene Elemente gegenüber dem eingelesenen Stand. 38 weitere Meldungen außerhalb der Gruppe (3 verwaiste LED_IND_2…4-Segmente, 15 Silk-Überlappungen, 14 Silk/Kupfer-Konflikte, 5 Texthöhen, 1 Spiegelung). Zonen nur für die Prüfung neu gefüllt.
-- **Einbau offen.** V_IN_B, LED_OUT_1 zu J401, GND, +3V3, PWM_0, I_SENSE_1, OC_ALERT_1, INA_LIMIT und INA_LATCH anschließen. Bei der Übernahme in die reale Platine mit vorhandenen Vias und Flächen abgleichen. Nach dem Füllen die Kelvin-Trennung im Kupferbild prüfen, Strommessung und Erwärmung am Muster verifizieren. Kein Fertigungsstand.
+- **Einbau offen.** V_IN_A, LED_OUT_1 zu J401, GND, +3V3, PWM_0, I_SENSE_1, OC_ALERT_1, INA_LIMIT und INA_LATCH anschließen. Bei der Übernahme in die reale Platine mit vorhandenen Vias und Flächen abgleichen. Nach dem Füllen die Kelvin-Trennung im Kupferbild prüfen, Strommessung und Erwärmung am Muster verifizieren. Kein Fertigungsstand.
 
 ### Kanal 1 – Leistungspolygone und Einbauprüfung (14.12.2026)
 
 Die [aktualisierte Layoutansicht](outputs/Kanal1_Rev06.png) zeigt die geparkte Gruppe, den B.Cu-Anschluss und die offenen Enden. Im KiCad-Editor über IPC geprüft. Beim Verschiebetest folgten alle 179 Elemente (21 Footprints, 130 Segmente, 23 Vias, 3 Kupferpolygone, Kelvin-Sperrfläche und Kanaltext).
 
-- **Lastpfad** bei 5 A je Kanal und 10 A je Eingang als Projektvorgabe. Die drei 3,2-mm-Segmente von R402.2 nach Q403.2 wurden durch ein festes, netzgebundenes F.Cu-Polygon SRC_1 ersetzt. Es bindet C404.2 und das Source-Via zum Treiber ein. Für R402.1 ersetzen zwei feste V_IN_B-Polygone auf F.Cu und B.Cu den bisherigen schmalen Anschluss an C401.2. Flächige Anbindung ohne Wärmefallen. Die Polygone bleiben beim Parken außerhalb der Kontur erhalten.
+- **Lastpfad** bei 5 A je Kanal und 10 A je Eingang als Projektvorgabe. Die drei 3,2-mm-Segmente von R402.2 nach Q403.2 wurden durch ein festes, netzgebundenes F.Cu-Polygon SRC_1 ersetzt. Es bindet C404.2 und das Source-Via zum Treiber ein. Für R402.1 ersetzen zwei feste V_IN_A-Polygone auf F.Cu und B.Cu den bisherigen schmalen Anschluss an C401.2. Flächige Anbindung ohne Wärmefallen. Die Polygone bleiben beim Parken außerhalb der Kontur erhalten.
 - **Viafeld** an der Außenseite von R402.1 mit sechs durchkontaktierten Vias, Ø 0,8 mm / Bohrung 0,4 mm, X 69,05 bis 74,05 mm im 1-mm-Raster, Y 48,87 mm. Bohrungen außerhalb der Lötflächen. Der spätere Eingang kann auf B.Cu breit am Viafeld anschließen. Für die spätere Sammelleitung die Summe der beiden Kanalströme berücksichtigen. Stromaufteilung und Erwärmung am Aufbau prüfen.
 - **Messung und Treiber** mit unveränderten Kelvin-Abgriffen von den inneren Padkanten zu U401.7 und U401.8. Source-Zweig des Treibers auf B.Cu um das Viafeld geführt. Internen ALERT-Zweig auf In2.Cu verlegt, damit B.Cu für die Einspeisung frei bleibt. R408, R401, R403 und C403, zugehörige Leiterbahnen, Massevias und Beschriftungen an die Platzverhältnisse angepasst.
 
@@ -135,7 +149,7 @@ Alle folgenden Leitungen enden zum Weiterrouten am rechten Rand bei X = 86,00 mm
 | OC_ALERT_1 | B.Cu | 49,550 | 0,22 |
 | PWM_0 | F.Cu | 51,900 | 0,22 |
 
-**Einbauprüfung in einer Kopie.** Vier Gruppen mit den jeweiligen Kanalnetzen, je 15 mm Raster, V_IN_B für 1/2 und V_IN_A für 3/4, C401 und C601 nur bei 1/3. Für Kanal 1 beträgt der Versatz +58,375 / +17,45 mm. Die vier P-FETs liegen damit bei X 121,375 und Y 64,95 / 79,95 / 94,95 / 109,95 mm. Das Bauteilraster passt. Mit den bisherigen GND-Vias und Beschriftungen entstehen beim Einsetzen Kurzschlüsse, Abstandskonflikte und Silk-Überlappungen.
+**Einbauprüfung in einer Kopie.** Vier Gruppen mit den jeweiligen Kanalnetzen, je 15 mm Raster, V_IN_A für 1/2 und V_IN_B für 3/4, C401 und C601 nur bei 1/3. Für Kanal 1 beträgt der Versatz +58,375 / +17,45 mm. Die vier P-FETs liegen damit bei X 121,375 und Y 64,95 / 79,95 / 94,95 / 109,95 mm. Das Bauteilraster passt. Mit den bisherigen GND-Vias und Beschriftungen entstehen beim Einsetzen Kurzschlüsse, Abstandskonflikte und Silk-Überlappungen.
 
 - In der Testkopie 29 alte GND-Vias aus dem Einbaubereich genommen. Darunter liegen vier unmittelbar auf späteren Shunt-Pads. Die betroffenen Stellen beim Einbau freiräumen und GND-Stitching nach dem Füllen ergänzen. Koordinaten X/Y in mm mit Dezimalpunkt folgen in aufsteigender Y-Reihenfolge.
 
@@ -159,10 +173,10 @@ Alle vier KiCad-Gruppen sitzen jetzt rechts neben den zugehörigen Ausgangsklemm
 
 | Kanal | Klemme | FET | Y des FET in mm | Shunt / INA301 | Eingang | Y des Viafelds in mm | PWM |
 | --- | --- | --- | ---: | --- | --- | ---: | --- |
-| 1 | J401 | Q403 | 64,95 | R402 / U401 | V_IN_B | 66,32 | PWM_0 |
-| 2 | J501 | Q503 | 79,95 | R502 / U501 | V_IN_B | 81,32 | PWM_1 |
-| 3 | J601 | Q603 | 94,95 | R602 / U601 | V_IN_A | 96,32 | PWM_2 |
-| 4 | J701 | Q703 | 109,95 | R702 / U701 | V_IN_A | 111,32 | PWM_3 |
+| 1 | J401 | Q403 | 64,95 | R402 / U401 | V_IN_A | 66,32 | PWM_0 |
+| 2 | J501 | Q503 | 79,95 | R502 / U501 | V_IN_A | 81,32 | PWM_1 |
+| 3 | J601 | Q603 | 94,95 | R602 / U601 | V_IN_B | 96,32 | PWM_2 |
+| 4 | J701 | Q703 | 109,95 | R702 / U701 | V_IN_B | 111,32 | PWM_3 |
 
 - **Gruppen** 1 und 3 enthalten je 21 Bauteile, 130 Segmente und 23 Vias. Die Gruppen 2 und 4 haben je 20 Bauteile, 128 Segmente und 22 Vias. C401 und C601 samt Masseanschluss gibt es nur einmal pro Eingang. Jede Gruppe enthält zusätzlich drei netzgebundene Kupferpolygone, eine Kelvin-Sperrfläche und einen Kanaltext. D503/D603/D703 und R510/R610/R710 sind integriert. Die drei alten LED_IND-Segmente sind durch die örtlichen Verbindungen ersetzt.
 - **Strommessung** R502, R602 und R702 verwenden in `LED Outputs.kicad_sch` und auf der Platine wie R402 den Projekt-Footprint `R_Vishay_WSL2512_2m`. Bauteilwerte und elektrische Netze blieben gleich. Pro Kanal zwei direkte Kelvin-Leitungen von den inneren Padkanten zu INA301 Pin 8 und 7, je 3,56 mm lang und 0,20 mm breit auf F.Cu, ohne Vias. Die Sperrflächen halten die Kupferfüllung aus dem Messbereich.
@@ -188,10 +202,10 @@ Die [Layoutübersicht mit B.Cu-Detail](outputs/Routing_Rev06.png) zeigt das voll
 
 **Leistungsführung**
 
-- Q202 speist über die neue B.Cu-Zone `V_IN_B` die Shunts R402 und R502. Q201 speist über `V_IN_A` die Shunts R602 und R702. Die Zonen haben Priorität 15, 0,20 mm Freistellung und direkten Anschluss an die Viafelder. Pro Shunt bleiben sechs Vias mit 0,8 mm Durchmesser und 0,4 mm Bohrung. Lastpfad und Kelvin-Abgriffe auf F.Cu sind unverändert.
-- Die F.Cu-Polygone an den Source-Pads von Q201/Q202 sind vergrößert. Dort hat jetzt jeder Eingang 13 fest dem Netz zugeordnete Vias mit 0,6 mm Durchmesser und 0,3 mm Bohrung außerhalb der Lötpads. Die bisherigen kurzen Verbindungsstücke im Viafeld entfallen. Die Abzweige zu den TVS-Dioden sind bei V_IN_B auf F.Cu und bei V_IN_A auf B.Cu verbreitert.
+- Q202 speist über die neue B.Cu-Zone `V_IN_A` die Shunts R402 und R502. Q201 speist über `V_IN_B` die Shunts R602 und R702. Die Zonen haben Priorität 15, 0,20 mm Freistellung und direkten Anschluss an die Viafelder. Pro Shunt bleiben sechs Vias mit 0,8 mm Durchmesser und 0,4 mm Bohrung. Lastpfad und Kelvin-Abgriffe auf F.Cu sind unverändert.
+- Die F.Cu-Polygone an den Source-Pads von Q201/Q202 sind vergrößert. Dort hat jetzt jeder Eingang 13 fest dem Netz zugeordnete Vias mit 0,6 mm Durchmesser und 0,3 mm Bohrung außerhalb der Lötpads. Die bisherigen kurzen Verbindungsstücke im Viafeld entfallen. Die Abzweige zu den TVS-Dioden sind bei V_IN_A auf F.Cu und bei V_IN_B auf B.Cu verbreitert.
 - Die vier Source-Leitungen **zum Treiber** verlaufen mit unveränderter Breite auf In2.Cu. VIN1_ADC, VIN2_ADC und GPIO_BTN2 sind um die neuen Kupferflächen und Viafelder geführt. Drei frei stehende GND-Vias bei 147,2011 / 92,7036, 136 / 87 und 127 / 85,5 mm wurden entfernt. Der Lagenwechsel von VIN2_ADC liegt jetzt bei 151,55 / 90,6786 mm.
-- Die gefüllten B.Cu-Flächen wurden in 0,01-mm-Schritten quer zur Stromrichtung geprüft. In den geraden Abschnitten für beide Kanäle zusammen beträgt die kleinste summierte Kupferbreite bei V_IN_A etwa 6,73 mm (X 136–144 mm), bei V_IN_B etwa 6,84 mm (Y 90–101 mm). Teilbreiten neben Aussparungen wurden addiert. Das beschreibt die Geometrie in diesen Abschnitten. Für die Vorgabe von 5 A je Kanal und 10 A je Eingang sind die Stromaufteilung und die Erwärmung am Aufbau zu prüfen.
+- Die gefüllten B.Cu-Flächen wurden in 0,01-mm-Schritten quer zur Stromrichtung geprüft. In den geraden Abschnitten für beide Kanäle zusammen beträgt die kleinste summierte Kupferbreite bei V_IN_B etwa 6,73 mm (X 136–144 mm), bei V_IN_A etwa 6,84 mm (Y 90–101 mm). Teilbreiten neben Aussparungen wurden addiert. Das beschreibt die Geometrie in diesen Abschnitten. Für die Vorgabe von 5 A je Kanal und 10 A je Eingang sind die Stromaufteilung und die Erwärmung am Aufbau zu prüfen.
 
 **Signalführung und Platzierung**
 

@@ -7172,7 +7172,7 @@
 		)
 		(uuid "25ca8e78-84b2-49b5-a840-15bbc9505a36")
 	)
-	(text "Ausgangsstufe Rev 0.6 (13.12.2026): BTS7020-2EPA (Q1/Q2) entfernt, je Kanal Shunt + INA301A3 + P-FET.\nLeistungspfad: V_IN -> Shunt 2 mOhm (R402-R702, Vishay WSL2512) -> P-FET IPD50P04P4-13 (Source) -> Drain -> LED_OUT -> Klemme.\nKanal 1/2 an V_IN_B, Kanal 3/4 an V_IN_A (wie bisher ueber Q1 bzw. Q2).\n\nStrommessung (dauerhaft, auch im PWM-Puls): INA301A3, Gain 100 V/V, VS = 3,3 V.\n  U_OUT = I x 2 mOhm x 100 = 0,2 V/A -> 5 A = 1,0 V, 10 A = 2,0 V, Messbereich bis ca. 16 A (3,25 V).\n  Offset max. 35 uV = 17,5 mA. Shunt-Verlust 10 A: 0,2 W. Filter R403-R703 1k / C403-C703 1 nF (tau 1 us) vor dem ADC.\nHardware-Abschaltung: Komparator der INA301, Schwelle INA_LIMIT gemeinsam fuer U401-U701 (4 x 80 uA = 320 uA).\n  INA_LIMIT = 0,488 x U_DAC + 0,40 V (R302 2,55k / R303 2,43k, Ri 1,24k) -> DAC 0,2...3,1 V = 0,50...1,91 V = ca. 2,5...9,5 A.\n  Obergrenze ca. 2,0 V = 10 A auch bei Vollausschlag, ohne DAC (Reset, PA4 hochohmig) 0,78 V = 3,9 A.\n  Hysterese A3: 100 mV = 0,5 A. Reaktion < 1 us, ALERT sperrt ueber D401-D701 nur den BSS138 des eigenen Kanals, die anderen laufen weiter;\n  ausloesender Kanal einzeln an OC_ALERT_1..4 lesbar.\n  Grenzen unter ca. 2,5 A bleiben in der Firmware (ADC).\nGatetreiber: BSS138 (Q501/Q401/Q601/Q701) zieht ueber R_dn 2,2k den Basisknoten, R_pu 10k nach Source,\n  Z-Diode 15 V BZT52C15 SOD-123 (D402-D702) klemmt den Basisknoten (Gate = Basis +- U_BE, |U_GS| <= ca. 14,4 V).\n  Gegentaktstufe BC846BPN (Q402-Q702, A = NPN, B = PNP) treibt das Gate ueber 68 Ohm; R409-R709 10k Gate-Source.\n  U_GS ein: 12 V -> ca. -9,8 V, 24 V -> ca. -14,4 V (Klemmung). Spitzenstrom ca. 0,2 A, Flanken am Muster messen.\nGrenzen: INA301 IN+/IN- Gleichtakt 0-36 V, absolut max. 40 V. SM6T30CA (D203/D204) klemmt bei Spitzenstrom\n  bis ca. 41,5 V -> fuer 24-V-Bordnetz Klemmspannung pruefen (ggf. SM6T27CA oder Eingangs-RC)."
+	(text "Ausgangsstufe Rev 0.6 (13.12.2026): BTS7020-2EPA (Q1/Q2) entfernt, je Kanal Shunt + INA301A3 + P-FET.\nLeistungspfad: V_IN -> Shunt 2 mOhm (R402-R702, Vishay WSL2512) -> P-FET IPD50P04P4-13 (Source) -> Drain -> LED_OUT -> Klemme.\nKanal 1/2 an V_IN_A (F202, Q202), Kanal 3/4 an V_IN_B (F201, Q201).\n\nStrommessung (dauerhaft, auch im PWM-Puls): INA301A3, Gain 100 V/V, VS = 3,3 V.\n  U_OUT = I x 2 mOhm x 100 = 0,2 V/A -> 5 A = 1,0 V, 10 A = 2,0 V, Messbereich bis ca. 16 A (3,25 V).\n  Offset max. 35 uV = 17,5 mA. Shunt-Verlust 10 A: 0,2 W. Filter R403-R703 1k / C403-C703 1 nF (tau 1 us) vor dem ADC.\nHardware-Abschaltung: Komparator der INA301, Schwelle INA_LIMIT gemeinsam fuer U401-U701 (4 x 80 uA = 320 uA).\n  INA_LIMIT = 0,488 x U_DAC + 0,40 V (R302 2,55k / R303 2,43k, Ri 1,24k) -> DAC 0,2...3,1 V = 0,50...1,91 V = ca. 2,5...9,5 A.\n  Obergrenze ca. 2,0 V = 10 A auch bei Vollausschlag, ohne DAC (Reset, PA4 hochohmig) 0,78 V = 3,9 A.\n  Hysterese A3: 100 mV = 0,5 A. Reaktion < 1 us, ALERT sperrt ueber D401-D701 nur den BSS138 des eigenen Kanals, die anderen laufen weiter;\n  ausloesender Kanal einzeln an OC_ALERT_1..4 lesbar.\n  Grenzen unter ca. 2,5 A bleiben in der Firmware (ADC).\nGatetreiber: BSS138 (Q501/Q401/Q601/Q701) zieht ueber R_dn 2,2k den Basisknoten, R_pu 10k nach Source,\n  Z-Diode 15 V BZT52C15 SOD-123 (D402-D702) klemmt den Basisknoten (Gate = Basis +- U_BE, |U_GS| <= ca. 14,4 V).\n  Gegentaktstufe BC846BPN (Q402-Q702, A = NPN, B = PNP) treibt das Gate ueber 68 Ohm; R409-R709 10k Gate-Source.\n  U_GS ein: 12 V -> ca. -9,8 V, 24 V -> ca. -14,4 V (Klemmung). Spitzenstrom ca. 0,2 A, Flanken am Muster messen.\nGrenzen: INA301 IN+/IN- Gleichtakt 0-36 V, absolut max. 40 V. SM6T30CA (D203/D204) klemmt bei Spitzenstrom\n  bis ca. 41,5 V -> fuer 24-V-Bordnetz Klemmspannung pruefen (ggf. SM6T27CA oder Eingangs-RC)."
 		(exclude_from_sim no)
 		(at 243.84 128.27 0)
 		(effects
@@ -8245,7 +8245,7 @@
 				)
 			)
 		)
-		(property "Value" "V_IN_B"
+		(property "Value" "V_IN_A"
 			(at 17.78 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8367,7 +8367,7 @@
 				)
 			)
 		)
-		(property "Description" "MLCC 100 nF 50 V X7R 0603; Abblockung V_IN_B am Shunt-Eingang (ersetzt CVS BTS7020)"
+		(property "Description" "MLCC 100 nF 50 V X7R 0603; Abblockung V_IN_A am Shunt-Eingang (ersetzt CVS BTS7020)"
 			(at 25.4 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -11396,7 +11396,7 @@
 				)
 			)
 		)
-		(property "Value" "V_IN_B"
+		(property "Value" "V_IN_A"
 			(at 17.78 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14222,7 +14222,7 @@
 				)
 			)
 		)
-		(property "Value" "V_IN_A"
+		(property "Value" "V_IN_B"
 			(at 17.78 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14344,7 +14344,7 @@
 				)
 			)
 		)
-		(property "Description" "MLCC 100 nF 50 V X7R 0603; Abblockung V_IN_A am Shunt-Eingang (ersetzt CVS BTS7020)"
+		(property "Description" "MLCC 100 nF 50 V X7R 0603; Abblockung V_IN_B am Shunt-Eingang (ersetzt CVS BTS7020)"
 			(at 25.4 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -17373,7 +17373,7 @@
 				)
 			)
 		)
-		(property "Value" "V_IN_A"
+		(property "Value" "V_IN_B"
 			(at 17.78 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
