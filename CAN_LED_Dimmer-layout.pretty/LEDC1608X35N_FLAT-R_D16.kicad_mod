@@ -59,8 +59,8 @@
 	(sheetfile "CAN_LED_Dimmer_MCU.kicad_sch")
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -1.4099 -0.7699)
-		(end -1.4099 0.7699)
+		(start -1.4099 -0.7499)
+		(end -1.4099 0.7499)
 		(stroke
 			(width 0.12)
 			(type default)
@@ -69,8 +69,8 @@
 		(uuid "ec7fc32d-6c7c-4aff-b732-526e97233e18")
 	)
 	(fp_line
-		(start -1.3099 0.7699)
-		(end 0.8 0.7699)
+		(start -1.3099 0.7499)
+		(end 0.8 0.7499)
 		(stroke
 			(width 0.12)
 			(type default)

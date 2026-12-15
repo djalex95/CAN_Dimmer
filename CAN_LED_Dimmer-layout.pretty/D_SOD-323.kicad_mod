@@ -67,7 +67,7 @@
 	)
 	(fp_line
 		(start -1.61 -0.85)
-		(end 1.05 -0.85)
+		(end 0.83 -0.85)
 		(stroke
 			(width 0.12)
 			(type solid)

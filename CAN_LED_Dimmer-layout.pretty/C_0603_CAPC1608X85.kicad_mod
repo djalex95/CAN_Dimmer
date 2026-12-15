@@ -57,26 +57,6 @@
 	)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start 0.235645 0.7991)
-		(end -0.875 0.7991)
-		(stroke
-			(width 0.12)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "38f4e821-7892-4dd3-b8c1-b0152323b743")
-	)
-	(fp_line
-		(start 0.875 -0.7991)
-		(end -0.875 -0.7991)
-		(stroke
-			(width 0.12)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "dbe85454-4160-426e-9ed9-c250c3b207d7")
-	)
-	(fp_line
 		(start -0.875 0.474999)
 		(end -0.874999 -0.475)
 		(stroke

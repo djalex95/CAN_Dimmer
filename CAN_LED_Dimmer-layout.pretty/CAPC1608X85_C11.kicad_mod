@@ -59,26 +59,6 @@
 	(sheetfile "CAN_LED_Dimmer_MCU.kicad_sch")
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start 0.875 -0.7991)
-		(end -0.875 -0.7991)
-		(stroke
-			(width 0.12)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "5a4e7676-c22f-424a-a896-5d2546d88935")
-	)
-	(fp_line
-		(start 0.875 0.7991)
-		(end -0.875 0.7991)
-		(stroke
-			(width 0.12)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "b8ca63f1-5b18-4e0e-a16a-ad85a4f80fec")
-	)
-	(fp_line
 		(start -0.875 -0.475)
 		(end 0.875 -0.475)
 		(stroke
@@ -142,7 +122,7 @@
 		(at -0.7746 0)
 		(size 0.9209 0.9702)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(solder_mask_margin 0.1016)
+		(solder_mask_margin 0.025)
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
 		(uuid "d73e7048-cde4-4c86-ae1c-98b9cb6a1a38")
@@ -151,7 +131,7 @@
 		(at 0.7746 0)
 		(size 0.9209 0.9702)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(solder_mask_margin 0.1016)
+		(solder_mask_margin 0.025)
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
 		(uuid "0d7e8e5c-ff35-4fd5-8445-55b9c0c465a4")

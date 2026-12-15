@@ -91,8 +91,8 @@
 	)
 	(pad "" np_thru_hole circle
 		(at -2.54 0)
-		(size 0.889 0.889)
-		(drill 0.889)
+		(size 0.991 0.991)
+		(drill 0.991)
 		(layers "*.Cu" "*.Mask")
 		(uuid "ea63de3e-6e9d-426e-a308-2959954ea129")
 	)
@@ -119,15 +119,15 @@
 	)
 	(pad "" np_thru_hole circle
 		(at 2.54 -1.016)
-		(size 0.889 0.889)
-		(drill 0.889)
+		(size 0.991 0.991)
+		(drill 0.991)
 		(layers "*.Cu" "*.Mask")
 		(uuid "c34e1e19-68c9-4957-acf2-ced266fb9c2f")
 	)
 	(pad "" np_thru_hole circle
 		(at 2.54 1.016)
-		(size 0.889 0.889)
-		(drill 0.889)
+		(size 0.991 0.991)
+		(drill 0.991)
 		(layers "*.Cu" "*.Mask")
 		(uuid "af3fe963-0514-45b6-960e-95d7d8af18d0")
 	)
@@ -190,6 +190,68 @@
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
 		(uuid "b4fb3e8d-f8db-4448-a031-a25c42dd9a42")
+	)
+	(zone
+		(layer "F.Cu")
+		(uuid "215d83bb-2aaa-5f64-9975-c5ecbf2112de")
+		(name "TC2030 - Kontaktfeld")
+		(hatch edge 0.4)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.1)
+		(keepout
+			(tracks allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.3)
+			(thermal_bridge_width 0.3)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -2.25 -1.56) (xy 2.25 -1.56) (xy 2.25 1.56) (xy -2.25 1.56)
+			)
+		)
+	)
+	(zone
+		(layer "F.Cu")
+		(uuid "078fa441-2513-5270-941e-7636338ee6d1")
+		(name "TC2030 - Zwischenraum")
+		(hatch edge 0.4)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.1)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.3)
+			(thermal_bridge_width 0.3)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -0.381 -0.254) (xy 0.381 -0.254) (xy 0.381 -0.6477) (xy 0.889 -0.6477) (xy 0.889 -0.254) (xy 1.2827 -0.254) (xy 1.2827 0.254) (xy 0.889 0.254) (xy 0.889 0.6477) (xy 0.381 0.6477) (xy 0.381 0.254) (xy -0.381 0.254) (xy -0.381 0.6477) (xy -0.889 0.6477) (xy -0.889 0.254) (xy -1.2827 0.254) (xy -1.2827 -0.254) (xy -0.889 -0.254) (xy -0.889 -0.6477) (xy -0.381 -0.6477)
+			)
+		)
 	)
 	(embedded_fonts no)
 )

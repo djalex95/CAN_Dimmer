@@ -69,8 +69,8 @@
 		(uuid "f2bcae18-33f6-4ca0-9c04-6cbb77aa8d42")
 	)
 	(fp_line
-		(start -0.7 1.5663)
-		(end 0.7 1.5663)
+		(start -0.7 1.4163)
+		(end 0.7 1.4163)
 		(stroke
 			(width 0.12)
 			(type default)
@@ -89,7 +89,7 @@
 		(uuid "e5539cd9-0317-4514-ac8f-343d25c46ebd")
 	)
 	(fp_line
-		(start 0.7 1.5663)
+		(start 0.7 1.4163)
 		(end 0.7 0.6139)
 		(stroke
 			(width 0.12)
@@ -204,7 +204,7 @@
 		(at -1.0598 -0.95)
 		(size 1.2328 0.6046)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(solder_mask_margin 0.1016)
+		(solder_mask_margin 0.025)
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
 		(uuid "0d68d213-6ec2-4016-b462-38c717faa427")
@@ -213,7 +213,7 @@
 		(at -1.0598 0.95)
 		(size 1.2328 0.6046)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(solder_mask_margin 0.1016)
+		(solder_mask_margin 0.025)
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
 		(uuid "7125e237-b093-4254-9053-ba487f92868b")
@@ -222,7 +222,7 @@
 		(at 1.0598 0)
 		(size 1.2328 0.6046)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(solder_mask_margin 0.1016)
+		(solder_mask_margin 0.025)
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
 		(uuid "873b8438-23d0-40ca-b97f-5b71f907713b")

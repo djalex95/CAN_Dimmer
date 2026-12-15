@@ -59,16 +59,6 @@
 	(sheetfile "CAN_LED_Dimmer_2.kicad_sch")
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start 0.022189 0.8469)
-		(end -0.85 0.8469)
-		(stroke
-			(width 0.12)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "a1311cf9-6fc0-4a3c-95a1-3cf94c68dd07")
-	)
-	(fp_line
 		(start 0.85 -0.8469)
 		(end -0.85 -0.8469)
 		(stroke
