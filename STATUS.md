@@ -4,6 +4,16 @@
 
 Dieser Abschnitt und die offenen Arbeiten beschreiben den aktuellen Stand. Ältere Einträge dokumentieren frühere Revisionen, Bauteilnummern und Zwischenstände. [Ausgangsflächen und Leiterbahnen](docs/design/checks_rev06_20261215/Ausgaenge.png) · [Stückliste](docs/design/checks_rev06_20261215/BOM.csv) · [DRC](docs/design/checks_rev06_20261215/DRC.rpt) · [ERC](docs/design/checks_rev06_20261215/ERC.rpt)
 
+### BLE-Programmieranschluss J101 am 15.12.2026
+
+[Leiterbahnen auf Vorder- und Rückseite](docs/design/checks_rev06_20261215/J101.png) · [Aktueller DRC-Bericht](docs/design/checks_rev06_20261215/DRC.rpt)
+
+- Die neue Position von J101 bei X = 148,3011 mm und Y = 57,48215 mm auf F.Cu mit 90° beibehalten. Nach der Verschiebung lagen vier offene Verbindungen und ein Kurzschluss zwischen BLE_RST und +3V3 vor. Alle 184 Bauteilpositionen sind gegenüber dem verschobenen Stand unverändert.
+- Die drei unplattierten Führungsbohrungen von J101 im PCB und im [Projektfootprint TC2030_J2](CAN_LED_Dimmer-layout.pretty/TC2030_J2.kicad_mod) auf Ø 0,991 mm geändert. Die vier Haltebohrungen bleiben bei Ø 2,3748 mm. J105 verwendet einen separaten Footprint und bleibt unverändert. Zwei in den J101-Footprint integrierte Sperrflächen halten Vias und Kupferfüllungen aus dem Kontaktfeld und Leiterbahnen aus den Zwischenräumen auf F.Cu fern. Alle sechs Kontaktflächen bleiben ohne Pastenöffnung. Grundlage ist die [Herstellerzeichnung für den TC2030 mit Haltefüßen](https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/2026/10/Legged-TC2030-Footprints.pdf#page=1).
+- SWDIO von J101.2 nach IC101.5 und SWCLK von J101.4 nach IC101.4 mit 0,15 mm Breite auf F.Cu und B.Cu neu geführt. Beide SWD-Vias am Stecker sitzen außerhalb des Kontaktfelds. BLE_RST verbindet J101.3 auf F.Cu mit IC101.6 und bleibt mit U101.50 verbunden. Den +3V3-Abzweig an Pin 1 samt Via und Anschluss auf B.Cu verlegt. Pin 5 hat ein eigenes Massevia zur In1.Cu-Fläche. Pin 6 bleibt unbeschaltet.
+- BLE_LED0 und BLE_LED1 auf In2.Cu oberhalb der Führungsbohrungen neu verlegt. Ein Massevia am oberen Rand wurde um 0,35 mm verschoben. Die Beschriftungen J101, SWD BLE, IC101 und C103 liegen frei. Die Antennensperrfläche und alle vier Ausgangskanäle sind unverändert.
+- KiCad 10 nach Neufüllung und Schaltplanvergleich am gespeicherten Projekt geprüft. 0 DRC-Fehler, 0 offene Verbindungen und 0 Schaltplanabweichungen. Die bekannte Warnung zur ungespiegelten Ziffer „4“ auf B.Cu bleibt. Kleinster Abstand zwischen J101-Bohrung und Leiterbahn oder Via beträgt 0,310 mm. Von den Kontaktpads zu fremden Leiterbahnen oder Vias auf F.Cu sind es rund 0,609 mm. Alle 130 GND-Pads und alle 49 +3V3-Pads sind jeweils verbunden. Den Freiraum zum Entriegeln des realen Kabels am Muster prüfen.
+
 ### Projekt und Bibliotheken
 
 - Git enthielt bereits 134 der 144 Footprint-Dateien. Die fehlenden zehn Dateien für Quarz 2520, SOD-323, LQFP-64, M3-Bohrung, dreipolige Stiftleiste, R2512, WSL2512, SOT-363, Taster und VSSOP-8 sowie `CAN_LED_Dimmer.kicad_sym` und `3dmodels/SW_SPST_CK_RS282G05A3.step` sind lokal in Commit `271ede6` enthalten. Die Bibliothekstabellen verwenden `${KIPRJMOD}`. Für sieben Standardmodelle in der 3D-Ansicht wird die KiCad-10-Modellbibliothek über `${KICAD10_3DMODEL_DIR}` benötigt.
