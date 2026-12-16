@@ -5,10 +5,175 @@
 	(uuid "5e0fb540-bb49-41a4-9d99-82c3175da94f")
 	(paper "User" 425.45 298.6024)
 	(title_block
-		(date "2026-12-06")
-		(rev "0.6")
+		(date "2026-12-16")
+		(rev "0.6.1")
 	)
 	(lib_symbols
+		(symbol "CAN_LED_Dimmer:Polyfuse_1206L"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PPTC 350mA vorl."
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "CAN_LED_Dimmer-layout:Polyfuse_1206L_3216Metric"
+				(at 1.27 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://www.littelfuse.com/assetdocs/resettable-ptcs-1206l-datasheet?assetguid=2b6a1515-d4ee-4c83-8bd4-152b4901b8f5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "resettable fuse PTC PPTC polyfuse polyswitch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*polyfuse* *PTC*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Polyfuse_1206L_0_1"
+				(polyline
+					(pts
+						(xy -1.524 2.54) (xy -1.524 1.524) (xy 1.524 -1.524) (xy 1.524 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.762 2.54)
+					(end 0.762 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Polyfuse_1206L_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "CAN_LED_Dimmer:01530008Z"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4025,7 +4190,7 @@
 		(uuid "397b200d-5e9d-485b-a4ed-1980a2564ccb")
 	)
 	(junction
-		(at 208.28 76.2)
+		(at 233.68 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "401fd88c-1893-4bdf-87c8-75901abe5a71")
@@ -4557,14 +4722,44 @@
 		(uuid "4e6a8149-9d73-4269-95d8-2f10f01af1bc")
 	)
 	(wire
-		(pts
-			(xy 208.28 76.2) (xy 215.9 76.2)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "57391767-b8f7-4246-9dc0-0a2d896f8fec")
+		(pts (xy 233.68 76.2) (xy 241.3 76.2))
+		(stroke (width 0.1524) (type solid))
+		(uuid "18b957a0-de27-4e7b-bf0d-894c148e8a29")
+	)
+	(wire
+		(pts (xy 241.3 76.2) (xy 246.38 76.2))
+		(stroke (width 0.1524) (type solid))
+		(uuid "b21dced2-20d7-483b-b108-27b267b8f93c")
+	)
+	(wire
+		(pts (xy 208.28 73.66) (xy 220.98 73.66))
+		(stroke (width 0.1524) (type solid))
+		(uuid "0d7cab3d-985d-42d0-b808-1a7f1ebed02a")
+	)
+	(wire
+		(pts (xy 228.6 73.66) (xy 233.68 73.66))
+		(stroke (width 0.1524) (type solid))
+		(uuid "c2abfc20-4c18-47f3-a20a-fced852d2fc1")
+	)
+	(wire
+		(pts (xy 233.68 73.66) (xy 233.68 76.2))
+		(stroke (width 0.1524) (type solid))
+		(uuid "9b82d684-738f-4409-b9dd-0bc9cef1ff12")
+	)
+	(wire
+		(pts (xy 208.28 78.74) (xy 220.98 78.74))
+		(stroke (width 0.1524) (type solid))
+		(uuid "4fee3153-19f5-4cc4-9ee3-5d9146ac32b5")
+	)
+	(wire
+		(pts (xy 228.6 78.74) (xy 233.68 78.74))
+		(stroke (width 0.1524) (type solid))
+		(uuid "11c786a7-c376-495d-8ad0-29731571cf2c")
+	)
+	(wire
+		(pts (xy 233.68 78.74) (xy 233.68 76.2))
+		(stroke (width 0.1524) (type solid))
+		(uuid "62ea6f54-f6fa-42e9-b449-1a354b854dc3")
 	)
 	(wire
 		(pts
@@ -4615,16 +4810,6 @@
 			(type solid)
 		)
 		(uuid "7736c9f6-b60d-4ed2-926e-f664e5f2eb75")
-	)
-	(wire
-		(pts
-			(xy 208.28 76.2) (xy 208.28 73.66)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "7813245f-0682-4561-9a83-1d6ad38397e5")
 	)
 	(wire
 		(pts
@@ -4745,16 +4930,6 @@
 			(type solid)
 		)
 		(uuid "8feaa0c2-7144-4a4a-8149-08cc2a623499")
-	)
-	(wire
-		(pts
-			(xy 208.28 78.74) (xy 208.28 76.2)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "9173916b-9501-4d4f-9557-86cad96e176f")
 	)
 	(wire
 		(pts
@@ -5135,16 +5310,6 @@
 			(type solid)
 		)
 		(uuid "da3ba67e-d6e6-4b87-a291-1b47ff12adb3")
-	)
-	(wire
-		(pts
-			(xy 215.9 76.2) (xy 220.98 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc8140bb-a744-4c00-8b40-fba5055a2eac")
 	)
 	(wire
 		(pts
@@ -7818,7 +7983,7 @@
 	)
 	(symbol
 		(lib_id "CAN_LED_Dimmer:VCC")
-		(at 215.9 76.2 0)
+		(at 241.3 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7828,7 +7993,7 @@
 		(dnp no)
 		(uuid "5a34ee04-5243-4bd4-bf75-1b399d32766f")
 		(property "Reference" "#SUPPLY27"
-			(at 215.9 76.2 0)
+			(at 241.3 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7839,7 +8004,7 @@
 			)
 		)
 		(property "Value" "V_MCU"
-			(at 215.9 71.12 0)
+			(at 241.3 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7850,7 +8015,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 215.9 76.2 0)
+			(at 241.3 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7861,7 +8026,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 76.2 0)
+			(at 241.3 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7872,7 +8037,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 215.9 76.2 0)
+			(at 241.3 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7883,7 +8048,7 @@
 			)
 		)
 		(property "CATEGORY" "Supply"
-			(at 215.9 79.248 0)
+			(at 241.3 79.248 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10078,7 +10243,7 @@
 	)
 	(symbol
 		(lib_id "CAN_LED_Dimmer:PWR_FLAG")
-		(at 220.98 76.2 0)
+		(at 246.38 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10088,7 +10253,7 @@
 		(dnp no)
 		(uuid "bbcb70a9-dc4c-4598-a543-00cf24d76626")
 		(property "Reference" "#FLG05"
-			(at 220.98 74.295 0)
+			(at 246.38 74.295 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10099,7 +10264,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 220.98 72.39 0)
+			(at 246.38 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10110,7 +10275,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 220.98 76.2 0)
+			(at 246.38 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10121,7 +10286,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 220.98 76.2 0)
+			(at 246.38 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10132,7 +10297,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 220.98 76.2 0)
+			(at 246.38 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11001,6 +11166,100 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "CAN_LED_Dimmer:Polyfuse_1206L")
+		(at 224.79 73.66 90)
+		(unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
+		(uuid "86cd46c6-a68b-4df6-adb6-e8ddf6bafed2")
+		(property "Reference" "F203"
+			(at 224.79 69.215 90)
+			(effects (font (size 1.27 1.10)))
+		)
+		(property "Value" "PPTC 350mA vorl."
+			(at 224.79 71.12 90)
+			(effects (font (size 1.27 1.10)))
+		)
+		(property "Footprint" "CAN_LED_Dimmer-layout:Polyfuse_1206L_3216Metric"
+			(at 224.79 73.66 90)
+			(hide yes)
+			(effects (font (size 1.27 1.10)))
+		)
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/resettable-ptcs-1206l-datasheet?assetguid=2b6a1515-d4ee-4c83-8bd4-152b4901b8f5"
+			(at 224.79 73.66 90)
+			(hide yes)
+			(effects (font (size 1.27 1.10)))
+		)
+		(property "Description" "Rueckstellende Sicherung fuer V_MCU. Typ vorlaeufig, Freigabe offen"
+			(at 224.79 73.66 90)
+			(hide yes)
+			(effects (font (size 1.27 1.10)))
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 224.79 73.66 90)
+			(hide yes)
+			(effects (font (size 1.27 1.10)))
+		)
+		(property "MPN" "1206L035/30WR"
+			(at 224.79 73.66 90)
+			(hide yes)
+			(effects (font (size 1.27 1.10)))
+		)
+		(property "Freigabe" "Vorläufig – Strom, Temperatur und Transienten prüfen"
+			(at 224.79 73.66 90)
+			(hide yes)
+			(effects (font (size 1.27 1.10)))
+		)
+		(pin "1" (uuid "9c822859-d75f-4d93-bbf1-05f1e8b54583"))
+		(pin "2" (uuid "22f66b39-10e4-4207-9807-e6360fdb12ee"))
+		(instances (project "CAN LED Dimmer" (path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/8170491a-fb32-44a3-b2d5-7fdd090eb7d9" (reference "F203") (unit 1))))
+	)
+	(symbol
+		(lib_id "CAN_LED_Dimmer:Polyfuse_1206L")
+		(at 224.79 78.74 90)
+		(unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
+		(uuid "a63abf8d-02b7-4b13-aa69-ba5c3dff3d94")
+		(property "Reference" "F204"
+			(at 224.79 83.185 90)
+			(effects (font (size 1.27 1.10)))
+		)
+		(property "Value" "PPTC 350mA vorl."
+			(at 224.79 81.28 90)
+			(effects (font (size 1.27 1.10)))
+		)
+		(property "Footprint" "CAN_LED_Dimmer-layout:Polyfuse_1206L_3216Metric"
+			(at 224.79 78.74 90)
+			(hide yes)
+			(effects (font (size 1.27 1.10)))
+		)
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/resettable-ptcs-1206l-datasheet?assetguid=2b6a1515-d4ee-4c83-8bd4-152b4901b8f5"
+			(at 224.79 78.74 90)
+			(hide yes)
+			(effects (font (size 1.27 1.10)))
+		)
+		(property "Description" "Rueckstellende Sicherung fuer V_MCU. Typ vorlaeufig, Freigabe offen"
+			(at 224.79 78.74 90)
+			(hide yes)
+			(effects (font (size 1.27 1.10)))
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 224.79 78.74 90)
+			(hide yes)
+			(effects (font (size 1.27 1.10)))
+		)
+		(property "MPN" "1206L035/30WR"
+			(at 224.79 78.74 90)
+			(hide yes)
+			(effects (font (size 1.27 1.10)))
+		)
+		(property "Freigabe" "Vorläufig – Strom, Temperatur und Transienten prüfen"
+			(at 224.79 78.74 90)
+			(hide yes)
+			(effects (font (size 1.27 1.10)))
+		)
+		(pin "1" (uuid "a4e8c3c9-0bf7-445a-ad02-585b84bc8837"))
+		(pin "2" (uuid "e04789ca-9458-4cb9-9601-cef098e62fc0"))
+		(instances (project "CAN LED Dimmer" (path "/a168f1dc-c10d-4e08-bf2f-acc100395e2c/8170491a-fb32-44a3-b2d5-7fdd090eb7d9" (reference "F204") (unit 1))))
 	)
 	(sheet_instances
 		(path "/"

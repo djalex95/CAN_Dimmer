@@ -2,11 +2,19 @@
 
 KiCad-10-Projekt fuer einen vierkanaligen CAN-/Bluetooth-LED-Dimmer.
 
-![CAN LED Dimmer – 3D-Ansicht der Oberseite, Rev 0.6](docs/design/assets/pcb_render.png)
+![CAN LED Dimmer – 3D-Ansicht der Oberseite, Rev 0.6.1](docs/design/assets/pcb_render.png)
 
-## Aktueller Stand – Rev 0.6, 15.12.2026
+## Hardware Rev. 0.6.1 vom 16.12.2026
 
-**[Hardware-Release hw-v0.6](https://github.com/djalex95/CAN_Dimmer/releases/tag/hw-v0.6) für den 12-V-Prototyp** · [Gerber und Bohrdaten als ZIP](manufacturing/2026-12-15_rev06/CAN_LED_Dimmer_Rev06_Gerber.zip) · [Fertigungshinweise](manufacturing/2026-12-15_rev06/README.md) · [Prüfsummen](manufacturing/2026-12-15_rev06/manifest.json) · [Prüfstand und offene Arbeiten](STATUS.md)
+**[Release hw-v0.6.1](https://github.com/djalex95/CAN_Dimmer/releases/tag/hw-v0.6.1)** · [Gerber und Bohrdaten](manufacturing/2026-12-16_rev061/CAN_LED_Dimmer_Rev061_Gerber.zip) · [Fertigungshinweise](manufacturing/2026-12-16_rev061/README.md) · [Prüfsummen](manufacturing/2026-12-16_rev061/manifest.json)
+
+Eingang A versorgt die Logik über D206 und F204, Eingang B über D205 und F203. Beide Zweige treffen sich erst hinter den Polyfuses auf V_MCU. Der ältere Stand Rev. 0.6 enthält die beiden Sicherungen noch nicht.
+
+**12-V-Prototyp mit vorläufiger Bauteilauswahl.** Den Typ Littelfuse 1206L035/30WR vor der Fertigung anhand der lokalen Temperatur, der Spannungsspitzen und des möglichen Kurzschlussstroms prüfen. Bei einem anderen Typ kann sich der Footprint ändern.
+
+[Schaltung](docs/design/checks_rev061_20261216/PPTC_Schaltung.png) · [Positionen](docs/design/checks_rev061_20261216/PPTC_Positionen.png) · [Stückliste](docs/design/checks_rev061_20261216/BOM.csv) · [DRC](docs/design/checks_rev061_20261216/DRC.rpt) · [ERC](docs/design/checks_rev061_20261216/ERC.rpt) · [Prüfergebnisse und Auswahlkriterien](STATUS.md)
+
+### Versorgung, Anschlüsse und Ausgangsstufen
 
 - **Eingang A** an J201.7/8 versorgt Kanal 1/2 über F202 und Q202 (`V_IN_A`, Messung `VIN2_ADC` an PC1). **Eingang B** an J201.1/2 versorgt Kanal 3/4 über F201 und Q201 (`V_IN_B`, Messung `VIN1_ADC` an PC0). J201.3–6 sind GND. Ältere Revisionen und die frühere CubeMX-Tabelle verwenden die umgekehrten Buchstaben.
 - **VE.Can an J102 und J103** führt CAN-H (7), CAN-L (8) und die Busmasse (3) durch. Die auftrennbare Kupferbrücke JP101 auf der Unterseite verbindet beide Pins 3 ab Werk mit Platinenmasse. Bei offener Brücke bleiben die beiden Pins 3 miteinander verbunden. Die Busversorgung wird an den Buchsen unterbrochen. Pins 1, 2 und 6 sind jeweils offen. [Pinbelegung und Prüfergebnis](STATUS.md) · [Victron, Q19](https://www.victronenergy.com/upload/documents/Technical-Information-Data-communication-with-Victron-Energy-products_EN.pdf#page=6)
@@ -16,15 +24,15 @@ KiCad-10-Projekt fuer einen vierkanaligen CAN-/Bluetooth-LED-Dimmer.
 - Die INA301 schalten jeden Kanal über eine eigene Schottky-Diode am BSS138 ab. Die Signale OC_ALERT_1 bis OC_ALERT_4 melden Fehler an PB8, PB9, PC13 und PD2. Die vier Resetleitungen führen in Kanalreihenfolge zu PB0, PC5, PA1 und PA0. Jeder RESET hat einen eigenen 100-kΩ-Pull-up.
 - Quarz 16 MHz (ABM10AIG, 2520), PWM-Pull-downs 4,7 kΩ (PB4-JTAG-Pull-up beim Reset), BTN1 auf PB7.
 - Eine Symbol- und eine Footprint-Bibliothek. Bauteile seit 14.12.2026 nach Block nummeriert (Zuordnung `docs/Umnummerierung_Rev06.csv`).
-- [Simulation für Kanal 1](sim/kanal1/README.md) mit ngspice aus KiCad. Die aktive Firmware für den Prototyp Rev. 0.5 ist mit Rev. 0.6 inkompatibel.
-- [Ausgangsflächen vor Ergänzung der Freilaufdioden](docs/design/checks_rev06_20261215/Ausgaenge.png) · [Stückliste](docs/design/checks_rev06_20261215/BOM.csv) · [DRC](docs/design/checks_rev06_20261215/DRC.rpt) · [ERC](docs/design/checks_rev06_20261215/ERC.rpt)
+- [Simulation für Kanal 1](sim/kanal1/README.md) mit ngspice aus KiCad. Die aktive Firmware für den Prototyp Rev. 0.5 ist mit Rev. 0.6.1 inkompatibel.
+- [Früherer Stand hw-v0.6](https://github.com/djalex95/CAN_Dimmer/releases/tag/hw-v0.6) vom 15.12.2026 ohne F203 und F204.
 
 Vorgesehen sind unbestückte Prototyp-Platinen mit **100 × 80 mm, 4 Lagen und 1,6 mm Dicke** für das **12-V-Bordnetz**. F201 und F202 sind die Halter für separat zu beschaffende MINI-Sicherungen. Vorgesehen sind 15 A pro Sicherung bei 2 × 5 A Nennlast je Eingang. D108 und R115 sind in der aktuellen Stückliste enthalten. Die [Prüfung der Ausgänge](docs/design/checks_rev06_20261215/output_review.py) und die [Maskenprüfung](docs/design/checks_rev06_20261215/mask_review.py) lassen sich mit KiCad-Python wiederholen.
 
 <details>
 <summary>Rendering der Unterseite</summary>
 
-![CAN LED Dimmer – Unterseite, Rev 0.6](docs/design/assets/pcb_bottom.png)
+![CAN LED Dimmer – Unterseite, Rev 0.6.1](docs/design/assets/pcb_bottom.png)
 
 </details>
 
@@ -49,7 +57,7 @@ Die SVGs sind zoombare Exporte des aktuellen Schaltplans. Vorhandene Textüberla
 
 ## Projekt öffnen
 
-Mit KiCad 10 die Datei `CAN LED Dimmer.kicad_pro` öffnen. `sym-lib-table` und `fp-lib-table` verweisen über `${KIPRJMOD}` auf die Projektbibliotheken. Das STEP-Modell des Tasters liegt in `3dmodels/`. Für die vollständige 3D-Ansicht zusätzlich die KiCad-10-Standardmodelle installieren. Sieben verwendete Modelle werden über `${KICAD10_3DMODEL_DIR}` aufgelöst.
+Mit KiCad 10 die Datei `CAN LED Dimmer.kicad_pro` öffnen. `sym-lib-table` und `fp-lib-table` verweisen über `${KIPRJMOD}` auf die Projektbibliotheken. Das STEP-Modell des Tasters liegt in `3dmodels/`. Für die vollständige 3D-Ansicht zusätzlich die KiCad-10-Standardmodelle installieren. Acht verwendete Modelle werden über `${KICAD10_3DMODEL_DIR}` aufgelöst.
 
 ## Dateien
 
@@ -70,7 +78,7 @@ Mit KiCad 10 die Datei `CAN LED Dimmer.kicad_pro` öffnen. `sym-lib-table` und `
 
 Zielcontroller: STM32C552RET6 im LQFP64. Bibliotheksaenderungen werden nicht automatisch in bereits platzierte Symbole und Footprints uebernommen. Aktualisierungen gezielt aus den Bibliotheken uebernehmen, danach Verbindungen sowie ERC/DRC pruefen.
 
-Der [Fertigungsexport für Rev. 0.6](manufacturing/2026-12-15_rev06/README.md) wurde mit dem PCB abgeglichen. Die Messungen unter Last und die thermische Prüfung am bestückten Prototyp stehen noch aus.
+Der [Fertigungsexport für Rev. 0.6.1](manufacturing/2026-12-16_rev061/README.md) wurde mit dem PCB abgeglichen. Die Messungen unter Last und die thermische Prüfung am bestückten Prototyp stehen noch aus.
 
 Vier LED-Kanäle sind für ca. 5 A je Kanal und 1 kHz PWM vorgesehen. Versorgung **nur im 12-V-Bordnetz**. Transientenfestigkeit, thermische Belastung und Signalqualitaet am fertigen Entwurf verifizieren.
 

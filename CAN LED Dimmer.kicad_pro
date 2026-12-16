@@ -669,6 +669,14 @@
       {
         "netclass": "LogicPower",
         "pattern": "V_MCU"
+      },
+      {
+        "netclass": "LogicPower",
+        "pattern": "Net-(D205-K)"
+      },
+      {
+        "netclass": "LogicPower",
+        "pattern": "Net-(D206-K)"
       }
     ]
   },

@@ -1,0 +1,123 @@
+{
+  "revision": "0.6.1",
+  "date": "2026-12-16",
+  "tag": "hw-v0.6.1",
+  "tool": "KiCad 10.0.6",
+  "target": "12-V-Prototyp",
+  "board": {
+    "width_mm": 100,
+    "height_mm": 80,
+    "thickness_mm": 1.6,
+    "copper_um": [
+      35,
+      17.5,
+      17.5,
+      35
+    ],
+    "layers": [
+      "F.Cu",
+      "In1.Cu",
+      "In2.Cu",
+      "B.Cu"
+    ],
+    "finish": "HAL lead-free",
+    "vias": 535,
+    "pth_including_vias": 591,
+    "npth": 24
+  },
+  "validation": {
+    "erc_errors": 0,
+    "erc_warnings": 0,
+    "drc_errors": 0,
+    "drc_warnings": 1,
+    "drc_warning": "nonmirrored_text_on_back_layer: 4 on B.Cu",
+    "unconnected": 0,
+    "parity_errors": 0,
+    "terminal_spokes": 288,
+    "verified_through_hole_copper_flashes": 2364,
+    "gerber_check": "docs/design/checks_rev061_20261216/gerber_review.py",
+    "pptc_paths": [
+      [
+        "Net-(D205-K)",
+        "D205.C",
+        "F203.1"
+      ],
+      [
+        "Net-(D206-K)",
+        "D206.C",
+        "F204.1"
+      ],
+      [
+        "V_MCU",
+        "C201.2",
+        "C202.2",
+        "F203.2",
+        "F204.2",
+        "U201.2",
+        "U201.7"
+      ]
+    ],
+    "pptc_pad_mm": [
+      1,
+      1.8
+    ],
+    "pptc_mask_opening_mm": [
+      1.05,
+      1.85
+    ],
+    "pptc_part_status": "1206L035/30WR vorläufig. Schutzwirkung noch zu prüfen."
+  },
+  "source_hash_scope": "Original bytes of the KiCad release ZIP entries. Git checkouts may use other line endings. The LF hashes normalize CRLF to LF for the listed text sources.",
+  "source_sha256": {
+    "CAN LED Dimmer.kicad_pcb": "2f13c417092fc8b46a0ed4b798672db200312783c87da751e4c7aaa7af018aad",
+    "CAN LED Dimmer.kicad_sch": "2b59c51bf33916a3b532c6f11ac35596a352a02c329004d455bc9aff9bbd24b6",
+    "Power Supply.kicad_sch": "d0ad6442ed5f640ab72648e13827ffdf02a1b83f9e500b2af1b5b430b4834e59",
+    "MCU - Bluetooth - CAN.kicad_sch": "a405d40534b0846b8521628eac8e1fa18f835681b220050aa342c3b0ae65b8af",
+    "LED Outputs.kicad_sch": "d97675512dd874632848af44bfd0113af6ee98a0f0ce90244628577f23872a38",
+    "CAN LED Dimmer.kicad_pro": "2a451549752980ceb7526a6e1d267d033de8c967b5706f80925bba06974fa767",
+    "CAN LED Dimmer.kicad_dru": "9e901cd0a801c820217511cb03c6636fdd116e586978f1f238a998b0745f15b4",
+    "CAN_LED_Dimmer.kicad_sym": "2c68ef15f2f38934bd651f7cbb0939f2ba4adaeffaf528df2b73e13e9ff31c13",
+    "fp-lib-table": "1cc8666fb63bca169c0445e134087fbeb299a7ca7ccb0c4a74087cd166cd2053",
+    "sym-lib-table": "897de717a166d82d3708efc8b884639a4edb31076efa8202244eec44c700ee7d"
+  },
+  "source_lf_sha256": {
+    "CAN LED Dimmer.kicad_pcb": "401d99db00f8e1bc22fa581f9f59894ad4ec41b7fffa3616b25c090ae889eb30",
+    "CAN LED Dimmer.kicad_sch": "2b59c51bf33916a3b532c6f11ac35596a352a02c329004d455bc9aff9bbd24b6",
+    "Power Supply.kicad_sch": "d0ad6442ed5f640ab72648e13827ffdf02a1b83f9e500b2af1b5b430b4834e59",
+    "MCU - Bluetooth - CAN.kicad_sch": "a405d40534b0846b8521628eac8e1fa18f835681b220050aa342c3b0ae65b8af",
+    "LED Outputs.kicad_sch": "d97675512dd874632848af44bfd0113af6ee98a0f0ce90244628577f23872a38",
+    "CAN LED Dimmer.kicad_pro": "2a451549752980ceb7526a6e1d267d033de8c967b5706f80925bba06974fa767",
+    "CAN LED Dimmer.kicad_dru": "9fac6129c9213b98364bfd199c12346deb560af989c9726ad05add2cdcbb1e67",
+    "CAN_LED_Dimmer.kicad_sym": "2c68ef15f2f38934bd651f7cbb0939f2ba4adaeffaf528df2b73e13e9ff31c13",
+    "fp-lib-table": "55da05418e87c225321a68e6a86a005fb5e5fc7d88c05fe4ba5e18d2cb62ddd1",
+    "sym-lib-table": "897de717a166d82d3708efc8b884639a4edb31076efa8202244eec44c700ee7d"
+  },
+  "files_sha256": {
+    "gerbers/CAN LED Dimmer-B_Cu.gbl": "5d40b18615cc4f2cbab51491aeaf3c5cdb4abc9814b67f618b7a39483a1ba5cd",
+    "gerbers/CAN LED Dimmer-B_Mask.gbs": "9dec3b1826071b9425f31ac2d9eea7bfc56214ed7a5e7357c733d9fa38dc33fa",
+    "gerbers/CAN LED Dimmer-B_Silkscreen.gbo": "266ed2c32071b7be07707f54eae69708a442a3cfc6d0057e23eea32170d0e8ac",
+    "gerbers/CAN LED Dimmer-Edge_Cuts.gm1": "a70e5ed74093643d88193813734fdf696a72f1f9fd37cb95bdf210e2dae2738d",
+    "gerbers/CAN LED Dimmer-F_Cu.gtl": "df844f63b009ca29fed9c27391dc0efc970ef9abce8ae05687d141ec29921f92",
+    "gerbers/CAN LED Dimmer-F_Mask.gts": "198449b3948e4c13bd6f0468a092452f8a684352dddfdd621e1dbaae999a7207",
+    "gerbers/CAN LED Dimmer-F_Silkscreen.gto": "9eb95d2f6143150d1af34a86654169b838e1b201485806fc15cdace0c0ff1006",
+    "gerbers/CAN LED Dimmer-In1_Cu.g1": "1d892d7c56c9bab31c02ab9066435e019544adcaf9f4a0740565d7badd09ee0e",
+    "gerbers/CAN LED Dimmer-In2_Cu.g2": "e8d0f5e24d571aa55eb911ddaa18cd6fb36bb3ae3d40e4e0f928769873e023db",
+    "gerbers/CAN LED Dimmer-NPTH.drl": "d8e14da50e44b309ecc4049b6e6f81d303029e5f5930ab10409e718fdf0182ce",
+    "gerbers/CAN LED Dimmer-PTH.drl": "caa79bc76e8eb998143cd82cbf7d6448e753cf1ab0f20a94702a26b902a364b6",
+    "gerbers/CAN LED Dimmer-job.gbrjob": "43a60434fb62d1994b566c98a7688b97a806337709991637f2e0d0f933c1e00a"
+  },
+  "zip": "CAN_LED_Dimmer_Rev061_Gerber.zip",
+  "zip_sha256": "b356ac4988a32e9fa9ec05bbfce3dd146fec8f0cb1cb942d795109005154d2b9",
+  "github_assets_sha256": {
+    "CAN_LED_Dimmer_Rev061_BOM.csv": "db7cc9436b9e1263fe8310dbf1919ff596f6912eeae635bea85c81bc8323d522",
+    "CAN_LED_Dimmer_Rev061_Bestueckung.pdf": "aad48549557f92eb54966e24988bafc66aae44d42e208fff390fca1d4bbe629d",
+    "CAN_LED_Dimmer_Rev061_DRC.rpt": "4b461391bc407738d3826004b6ca5985b0082e7a098ac3fab66d862d9c4fa5d9",
+    "CAN_LED_Dimmer_Rev061_ERC.rpt": "17420e4a83811ee4b1b8965a15de4df86ae64dc045c2fa0505ee7d2a57a5399e",
+    "CAN_LED_Dimmer_Rev061_Gerber.zip": "b356ac4988a32e9fa9ec05bbfce3dd146fec8f0cb1cb942d795109005154d2b9",
+    "CAN_LED_Dimmer_Rev061_KiCad.zip": "62340e138df0a2a26c0a5b9e09d454782dfda08b31d4441057f2689dafecaa64",
+    "CAN_LED_Dimmer_Rev061_Oberseite.png": "cbfdf64b1142f5e8fca732b5150c10a13b0d9606dc38ec96b4ceb0f24bb79067",
+    "CAN_LED_Dimmer_Rev061_Schaltplan.pdf": "c16629bff64d5230a2fe44dc96114bbb80f003b6e30c8485bbf95cc9b7fc3dad",
+    "CAN_LED_Dimmer_Rev061_Unterseite.png": "b0629508d9f8e0967d5fb09ccd81ecc3825e4512b4d0134a08c1445de06fbeb0",
+    "RELEASE_TEXT.md": "c24829426847d7e7000c316de1446f0def269fa0aad3d3037871018bb7a86a5b"
+  }
+}

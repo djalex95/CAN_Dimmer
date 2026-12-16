@@ -5,8 +5,8 @@
 	(uuid "5cb787b3-8fae-427a-81c7-5749a6a016fa")
 	(paper "User" 425.45 298.6024)
 	(title_block
-		(date "2026-12-06")
-		(rev "0.6")
+		(date "2026-12-16")
+		(rev "0.6.1")
 	)
 	(lib_symbols
 		(symbol "CAN_LED_Dimmer:VE_CAN_GND_Bridge_NC"

@@ -73,6 +73,8 @@ D703;D21;Green;LED Outputs
 D704;;STPS5L60U;LED Outputs
 F201;F1;01530008Z;Power Supply
 F202;F2;01530008Z;Power Supply
+F203;;PPTC 350mA vorl.;Power Supply
+F204;;PPTC 350mA vorl.;Power Supply
 I201;I1;22uH 2.6A;Power Supply
 IC101;IC1;2621011024000;MCU - Bluetooth - CAN
 J101;J2;CON_TC2030_SWD;MCU - Bluetooth - CAN
